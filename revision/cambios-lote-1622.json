@@ -251,15 +251,15 @@
         "id": 8415,
         "bloque": 0,
         "tema": 0,
-        "texto": "Según las Consideraciones Técnicas para el diseño e implementación de Infraestructuras e Instalaciones en centros de la AGE, ¿qué categoría y clase deben tener las rosetas de un puesto de usuario en un nuevo centro?",
+        "texto": "En el Reglamento de infraestructuras comunes de telecomunicaciones aprobado por el Real Decreto 346/2011, ¿qué especificación mínima se indica para el cable no apantallado de cuatro pares trenzados de cobre que forma cada acometida al dimensionar la red de distribución?",
         "opciones": [
-          "Categoría 5 / Clase E",
-          "Categoría 5 / Clase D",
-          "Categoría 6 / Clase E",
-          "Categoría 6 / Clase A"
+          "Clase D (categoría 5).",
+          "Clase E (categoría 6).",
+          "Clase Eₐ (categoría 6A).",
+          "Clase F (categoría 7)."
         ],
-        "respuesta_correcta": 2,
-        "comentarios": "Pendiente de fuente. Falta localizar la edición y la tabla de la guía de la AGE que sustentan la clave original. La categoría del componente y la clase del enlace o canal deben distinguirse.",
+        "respuesta_correcta": 1,
+        "comentarios": "El anexo II prescribe para esa acometida un cable no apantallado de cuatro pares trenzados de cobre de clase E (categoría 6) o superior. Las clases superiores pueden satisfacer el mínimo exigido.",
         "clasificacion": {
           "A1": [
             "A1-118"
@@ -272,16 +272,25 @@
           "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
         },
         "etiquetas": [
-          "cableado estructurado",
-          "AGE",
-          "categoría",
-          "clase"
+          "cableado de telecomunicaciones",
+          "acometida",
+          "categoría 6",
+          "Real Decreto 346/2011"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-11-26",
-          "fuentes": [],
-          "observaciones": "Pendiente de fuente. Falta localizar la edición y la tabla de la guía de la AGE que sustentan la clave original. La categoría del componente y la clase del enlace o canal deben distinguirse."
+          "estado": "corregida",
+          "fecha": "2026-12-12",
+          "fuentes": [
+            {
+              "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834",
+              "referencia": "Real Decreto 346/2011, anexo II, dimensionamiento de la red de distribución de pares trenzados."
+            },
+            {
+              "url": "https://www.examenes-oposiciones.com/wp-content/uploads/2021/05/Cuestionario-y-plantilla-de-respuestas-Ingeniero-Telecomunicaciones.pdf#page=15",
+              "referencia": "Copia del cuestionario de Ingenieros Superiores de Telecomunicaciones, 27 de marzo de 2021, pregunta 62, que cita la guía de Castilla y León."
+            }
+          ],
+          "observaciones": "El antecedente localizado cita una guía de la Junta de Castilla y León, mientras que el ítem heredado la atribuye a la AGE. Se conserva el original y se plantea un requisito acreditado de la ICT en su propio ámbito."
         }
       }
     }
