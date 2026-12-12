@@ -188,15 +188,15 @@
         "id": 8594,
         "bloque": 0,
         "tema": 0,
-        "texto": "¿Qué es Forma2?",
+        "texto": "¿Para qué puso en marcha el INAP la plataforma Forma2 en 2015?",
         "opciones": [
-          "Una plataforma de formación online del INAP en materias sobre la Administración Pública",
-          "Una herramienta de e-learning de código abierto española",
-          "Una herramienta de e-learning propietaria centrada en la formación de formadores",
-          "Ninguna de las anteriores"
+          "Para gestionar cursos masivos abiertos en línea (MOOC).",
+          "Para registrar solicitudes de ingreso en cuerpos de la Administración.",
+          "Para publicar las convocatorias de empleo público.",
+          "Para tramitar electrónicamente los contratos del sector público."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "Pendiente. Falta una referencia oficial del INAP que acredite el nombre Forma2 y el período de uso.",
+        "comentarios": "El INAP puso en producción Forma2 en 2015 para gestionar cursos masivos abiertos en línea. La plataforma se basaba en el software edX.",
         "clasificacion": {
           "A1": [
             "A1-73"
@@ -207,13 +207,21 @@
           "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
         },
         "etiquetas": [
-          "Forma2"
+          "INAP",
+          "Forma2",
+          "MOOC",
+          "formación en línea"
         ],
         "revision": {
-          "estado": "pendiente_fuente",
-          "fecha": "2026-11-26",
-          "fuentes": [],
-          "observaciones": "Pendiente. Falta una referencia oficial del INAP que acredite el nombre Forma2 y el período de uso."
+          "estado": "historica",
+          "fecha": "2026-12-12",
+          "fuentes": [
+            {
+              "url": "https://www.inap.es/sites/portal/files/public/2025-03/MemoriaINAP2015.pdf#page=110",
+              "referencia": "INAP, Memoria de actividades 2015, puesta en producción de Forma2."
+            }
+          ],
+          "observaciones": "Se fija el año de referencia y se conserva la pregunta original."
         }
       }
     },

@@ -26969,3 +26969,5 @@ Se resolvió la pregunta 9029 sobre la definición de sistema de información re
 Se resolvió la pregunta 3210 sobre la delegación en el modelo de liderazgo situacional. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-29.json). Inventario y verificador superados. **12.117 verificadas y 6 pendientes**.
 
 Se resolvió la pregunta 4647 sobre el criterio de elección del estilo de liderazgo situacional. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-30.json). Inventario y verificador superados. **12.118 verificadas y 5 pendientes**.
+
+Se resolvió la pregunta histórica 8594 sobre la plataforma Forma2 del INAP. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-31.json). Inventario y verificador superados. **12.119 verificadas y 4 pendientes**.
