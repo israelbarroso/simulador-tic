@@ -26977,3 +26977,5 @@ Se resolvió la pregunta 8415 sobre el cable de acometida en el Reglamento de IC
 Se resolvió la pregunta 2615 sobre los costes de fallos externos de calidad. Véase el [registro de resolución](resolucion-pendientes-2026-12-13-01.json). Inventario y verificador superados. **12.121 verificadas y 2 pendientes**.
 
 Se resolvió la pregunta histórica 6877 sobre la compatibilidad de aplicaciones en IBM AS/400. Véase el [registro de resolución](resolucion-pendientes-2026-12-13-02.json). Inventario y verificador superados. **12.122 verificadas y 1 pendiente**.
+
+Se resolvió la pregunta 6566 con el Reglamento (UE) 2024/903. Véase el [registro de resolución](resolucion-pendientes-2026-12-13-03.json). Inventario y verificador superados. **12.123 verificadas y 0 pendientes de contenido**. Quedan los cotejos de academia indicados en los registros de clasificación.

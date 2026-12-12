@@ -3,9 +3,8 @@
   "total": 12123,
   "estados": {
     "vigente": 1881,
-    "corregida": 9276,
-    "historica": 965,
-    "pendiente_ambiguedad": 1
+    "corregida": 9277,
+    "historica": 965
   },
   "lotes": [
     "cambios-lote-001.json",
