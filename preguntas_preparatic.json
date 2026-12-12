@@ -544971,9 +544971,9 @@
         "A2": [
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1, apartado 3.7 DHCP. La asignación dinámica de direcciones encaja en ese apartado según el cotejo documentado en el lote 1359. Correspondencia con A1-109 y A2-IV-13."
       },
       "etiquetas": [],
       "revision": {

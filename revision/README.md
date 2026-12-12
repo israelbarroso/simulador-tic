@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.329 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.328 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -26979,3 +26979,5 @@ Se resolvió la pregunta 2615 sobre los costes de fallos externos de calidad. V�
 Se resolvió la pregunta histórica 6877 sobre la compatibilidad de aplicaciones en IBM AS/400. Véase el [registro de resolución](resolucion-pendientes-2026-12-13-02.json). Inventario y verificador superados. **12.122 verificadas y 1 pendiente**.
 
 Se resolvió la pregunta 6566 con el Reglamento (UE) 2024/903. Véase el [registro de resolución](resolucion-pendientes-2026-12-13-03.json). Inventario y verificador superados. **12.123 verificadas y 0 pendientes de contenido**. Quedan los cotejos de academia indicados en los registros de clasificación.
+
+Se documentó en el lote 2139 el encaje curricular de la pregunta 10999 en el apartado DHCP de ITIC Academy. Se confirmó la coincidencia íntegra del banco público con la revisión de contenido cerrada antes de publicar este cotejo.
