@@ -176538,9 +176538,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1. Arquitectura IEEE 802 y ubicación de MAC en la capa de enlace. Cotejo de cobertura documentado en el lote 1359."
       },
       "etiquetas": [
         "OSI",
@@ -494941,9 +494941,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1. Convergencia tras cambios de encaminamiento. El caso específico de RIP se apoya en la fuente técnica de la ficha. Cotejo de cobertura documentado en el lote 1359."
       },
       "etiquetas": [
         "RIP"
@@ -499387,9 +499387,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1. Capa de enlace y subcapa de control de acceso al medio en IEEE 802. Cotejo de cobertura documentado en el lote 1359."
       },
       "etiquetas": [],
       "revision": {

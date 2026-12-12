@@ -338,9 +338,9 @@
           "A2": [
             "A2-IV-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1. Arquitectura IEEE 802 y ubicación de MAC en la capa de enlace. Cotejo de cobertura documentado en el lote 1359."
         },
         "etiquetas": [
           "OSI",

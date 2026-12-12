@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.322 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.319 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -26985,3 +26985,5 @@ Se documentó en el lote 2139 el encaje curricular de la pregunta 10999 en el ap
 Se documentó el encaje de las preguntas 3606 y 4261 en el apartado de DHCP del bloque 43 de ITIC Academy. Inventario y verificador superados. Se confirmó el despliegue íntegro del lote curricular anterior.
 
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 9672, 10603, 10906 y 11646 sobre OSPF.
+
+Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 3600, 9744 y 9625 sobre la subcapa MAC y la convergencia del encaminamiento.
