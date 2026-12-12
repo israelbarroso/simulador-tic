@@ -496744,9 +496744,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1, sección de encaminamiento OSPF. Routers de borde y encaminamiento interárea. Cobertura registrada en el lote 1359."
       },
       "etiquetas": [
         "OSPF"
@@ -530665,9 +530665,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1, sección de encaminamiento OSPF. Anuncios de resumen para destinos interárea. Cobertura registrada en el lote 1359."
       },
       "etiquetas": [],
       "revision": {
@@ -541588,9 +541588,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1, sección de encaminamiento OSPF. OSPF como protocolo de encaminamiento interno de estado de enlace. Cobertura registrada en el lote 1359."
       },
       "etiquetas": [],
       "revision": {
@@ -568511,9 +568511,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43 Protocolos, versión 2026.1, sección de encaminamiento OSPF. Organización del encaminamiento interno mediante áreas. Cobertura registrada en el lote 1359."
       },
       "etiquetas": [],
       "revision": {
