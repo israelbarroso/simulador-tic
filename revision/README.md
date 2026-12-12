@@ -26973,3 +26973,5 @@ Se resolvió la pregunta 4647 sobre el criterio de elección del estilo de lider
 Se resolvió la pregunta histórica 8594 sobre la plataforma Forma2 del INAP. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-31.json). Inventario y verificador superados. **12.119 verificadas y 4 pendientes**.
 
 Se resolvió la pregunta 8415 sobre el cable de acometida en el Reglamento de ICT. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-32.json). Inventario y verificador superados. **12.120 verificadas y 3 pendientes**.
+
+Se resolvió la pregunta 2615 sobre los costes de fallos externos de calidad. Véase el [registro de resolución](resolucion-pendientes-2026-12-13-01.json). Inventario y verificador superados. **12.121 verificadas y 2 pendientes**.

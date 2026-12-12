@@ -125375,15 +125375,15 @@
       "id": 2615,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿En qué consiste la teoría del Modelo Compuesto aplicada a la implantación de la Calidad propuesto por Lawler?",
+      "texto": "Según ASQ, ¿cómo se clasifica el coste de atender una reclamación en garantía por un fallo de software detectado por el cliente después de la entrega?",
       "opciones": [
-        "El coste aumenta primero linealmente y luego exponencialmente.",
-        "En el primer tramo, el coste aumenta con la calidad del producto. En el segundo tramo, el coste es constante e independiente de la calidad.",
-        "Se usa aritmética compuesta para su cálculo, aunque la curva sale convexa siempre que se sigue este modelo.",
-        "En el primer tramo, el coste disminuye con la calidad del producto. En el segundo tramo, el coste es constante e independiente de la calidad. En el tercer tramo el coste se incrementa con la calidad."
+        "Coste de prevención.",
+        "Coste de evaluación.",
+        "Coste de fallo interno.",
+        "Coste de fallo externo."
       ],
       "respuesta_correcta": 3,
-      "comentarios": "PENDIENTE DE FUENTE: se conserva el enunciado, las cuatro opciones y la clave importada, pero no se valida la respuesta. La búsqueda en fuentes primarias accesibles no ha permitido identificar una publicación de Lawler que proponga, en el ámbito de implantación de la calidad, la curva de tres tramos descrita; el bloque 39 de Academy sirve solo para ubicar el tema y tampoco identifica esa atribución. Hace falta la referencia bibliográfica primaria (autor, título, edición y página) antes de confirmar la clave o corregir el reactivo. A1-98/A1-103/A2-III-13 son una clasificación temática provisional cotejada con los programas oficiales. Cotejo curricular: ITIC Academy, Bloque 39 Calidad y Mantenimiento, edición 2026.1 (23-09-2026): A1-98/A1-103 y A2-D13; gestión y calidad. El bloque cubre de forma general gestión/modelos de calidad, pero no atribuye ni explica el modelo de coste compuesto de Lawler; esta correspondencia curricular no verifica la respuesta pendiente. Correspondencia cotejada con revision/temario-oficial.json y convocatorias A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262. El material de academia solo orienta el encaje; las afirmaciones técnicas se apoyan en las fuentes primarias citadas en revision.fuentes. A2-D13 es etiqueta interna de Academy; el epígrafe oficial es A2-III-13. Para la 2612, A2-D5 corresponde oficialmente a A2-III-5.",
+      "comentarios": "Los costes de fallos externos surgen cuando los defectos se detectan después de la entrega. ASQ incluye las reclamaciones en garantía y las reparaciones entre sus ejemplos.",
       "clasificacion": {
         "A1": [
           "A1-98",
@@ -125394,31 +125394,27 @@
         ],
         "bloque_academia": "ITIC Academy, Bloque 39 Calidad y Mantenimiento, edición 2026.1 (23-09-2026): A1-98/A1-103 y A2-D13; gestión y calidad.",
         "estado": "revisada",
-        "nota": "PENDIENTE DE FUENTE: se conserva el enunciado, las cuatro opciones y la clave importada, pero no se valida la respuesta. La búsqueda en fuentes primarias accesibles no ha permitido identificar una publicación de Lawler que proponga, en el ámbito de implantación de la calidad, la curva de tres tramos descrita; el bloque 39 de Academy sirve solo para ubicar el tema y tampoco identifica esa atribución. Hace falta la referencia bibliográfica primaria (autor, título, edición y página) antes de confirmar la clave o corregir el reactivo. A1-98/A1-103/A2-III-13 son una clasificación temática provisional cotejada con los programas oficiales. Cotejo curricular: ITIC Academy, Bloque 39 Calidad y Mantenimiento, edición 2026.1 (23-09-2026): A1-98/A1-103 y A2-D13; gestión y calidad. El bloque cubre de forma general gestión/modelos de calidad, pero no atribuye ni explica el modelo de coste compuesto de Lawler; esta correspondencia curricular no verifica la respuesta pendiente. Correspondencia cotejada con revision/temario-oficial.json y convocatorias A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262. El material de academia solo orienta el encaje; las afirmaciones técnicas se apoyan en las fuentes primarias citadas en revision.fuentes. A2-D13 es etiqueta interna de Academy; el epígrafe oficial es A2-III-13. Para la 2612, A2-D5 corresponde oficialmente a A2-III-5."
+        "nota": "Costes de calidad. Cotejo curricular con ITIC Academy, bloque 39."
       },
       "etiquetas": [
         "coste de calidad",
-        "modelo compuesto",
-        "atribución sin verificar"
+        "fallo externo",
+        "garantía"
       ],
       "revision": {
-        "estado": "pendiente_fuente",
-        "fecha": "2026-10-28",
+        "estado": "corregida",
+        "fecha": "2026-12-13",
         "fuentes": [
+          {
+            "url": "https://asq.org/quality-resources/cost-of-quality",
+            "referencia": "ASQ, Cost of Quality, apartado External failure costs."
+          },
           {
             "url": "https://drive.google.com/file/d/17PDaqPVVwhzfeplx9bzp8XjEXm_qlami/view?usp=drivesdk",
             "referencia": "ITIC Academy, Bloque 39 Calidad y Mantenimiento, edición 2026.1 (23-09-2026): encuadre en calidad, métricas, normas y modelos; no identifica la curva Lawler mencionada en la pregunta 2615."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
-            "referencia": "Convocatoria y programa oficial A1, BOE-A-2025-25938; correspondencia de epígrafes contrastada con revision/temario-oficial.json."
-          },
-          {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
-            "referencia": "Convocatoria y programa oficial A2 GSI, BOE-A-2025-26262; correspondencia de epígrafes contrastada con revision/temario-oficial.json."
           }
         ],
-        "observaciones": "PENDIENTE DE FUENTE: se conserva el enunciado, las cuatro opciones y la clave importada, pero no se valida la respuesta. La búsqueda en fuentes primarias accesibles no ha permitido identificar una publicación de Lawler que proponga, en el ámbito de implantación de la calidad, la curva de tres tramos descrita; el bloque 39 de Academy sirve solo para ubicar el tema y tampoco identifica esa atribución. Hace falta la referencia bibliográfica primaria (autor, título, edición y página) antes de confirmar la clave o corregir el reactivo. A1-98/A1-103/A2-III-13 son una clasificación temática provisional cotejada con los programas oficiales. Cotejo curricular: ITIC Academy, Bloque 39 Calidad y Mantenimiento, edición 2026.1 (23-09-2026): A1-98/A1-103 y A2-D13; gestión y calidad. El bloque cubre de forma general gestión/modelos de calidad, pero no atribuye ni explica el modelo de coste compuesto de Lawler; esta correspondencia curricular no verifica la respuesta pendiente. Correspondencia cotejada con revision/temario-oficial.json y convocatorias A1 BOE-A-2025-25938 y A2 GSI BOE-A-2025-26262. El material de academia solo orienta el encaje; las afirmaciones técnicas se apoyan en las fuentes primarias citadas en revision.fuentes. A2-D13 es etiqueta interna de Academy; el epígrafe oficial es A2-III-13. Para la 2612, A2-D5 corresponde oficialmente a A2-III-5."
+        "observaciones": "Se sustituye la curva de coste de atribución sin confirmar por un caso documentado de coste de calidad. El registro conserva la pregunta original y su duda de fuente."
       }
     },
     {

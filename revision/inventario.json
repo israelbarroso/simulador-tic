@@ -3,9 +3,8 @@
   "total": 12123,
   "estados": {
     "vigente": 1881,
-    "corregida": 9275,
+    "corregida": 9276,
     "historica": 964,
-    "pendiente_fuente": 1,
     "pendiente_ambiguedad": 2
   },
   "lotes": [
