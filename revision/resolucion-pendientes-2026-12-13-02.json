@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-12-13",
+  "resoluciones": [
+    {
+      "id": 6877,
+      "pregunta_anterior": {
+        "id": 6877,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Cuál sería una característica esencial a la hora de valorar un equipo mini?",
+        "opciones": [
+          "Disponer de microprocesadores RISCs.",
+          "La modularidad.",
+          "Disponer de sistemas de almacenamiento basados en RAID.",
+          "La posibilidad de interconexión al host."
+        ],
+        "respuesta_correcta": 1,
+        "comentarios": "",
+        "clasificacion": {
+          "A1": [
+            "A1-57"
+          ],
+          "A2": [
+            "A2-II-1"
+          ],
+          "bloque_academia": "ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, edición 2026: cubre sistemas grandes/medios/pequeños y A1-57; no formula un atributo universalmente esencial para cualquier «equipo mini». La ambigüedad original se conserva como pendiente.",
+          "estado": "revisada",
+          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa. Cotejo curricular ITIC Academy: ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, edición 2026: cubre sistemas grandes/medios/pequeños y A1-57; no formula un atributo universalmente esencial para cualquier «equipo mini». La ambigüedad original se conserva como pendiente. Correspondencia oficial: A1-57/A2-II-1. La cobertura académica contextualiza el temario y no sustituye las fuentes técnicas primarias."
+        },
+        "etiquetas": [
+          "miniordenadores",
+          "sistemas medios y pequeños",
+          "criterios de adquisición",
+          "ambigüedad"
+        ],
+        "revision": {
+          "estado": "pendiente_ambiguedad",
+          "fecha": "2026-11-15",
+          "fuentes": [
+            {
+              "url": "https://drive.google.com/file/d/1xwthhXbCj-TsATaIDQSI21MsALa-a-FA/view?usp=drivesdk",
+              "referencia": "Cotejo temático ITIC Academy: hardware."
+            }
+          ],
+          "observaciones": "Se conserva la pregunta y su clave originales, pero queda pendiente por ambigüedad. «Equipo mini» no identifica un tipo, contexto de uso, carga de trabajo ni requisitos de adquisición; modularidad, RAID, RISC e interconexión pueden ser deseables según el equipo y el escenario, y las fuentes consultadas no establecen una característica universalmente esencial. La documentación curricular cubre sistemas grandes, medios y pequeños, pero no resuelve cuál sería la característica singular exigida por esta pregunta. Cotejo curricular ITIC Academy: ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, edición 2026: cubre sistemas grandes/medios/pequeños y A1-57; no formula un atributo universalmente esencial para cualquier «equipo mini». La ambigüedad original se conserva como pendiente. Correspondencia oficial: A1-57/A2-II-1. La cobertura académica contextualiza el temario y no sustituye las fuentes técnicas primarias."
+        }
+      },
+      "pregunta_actualizada": {
+        "id": 6877,
+        "bloque": 0,
+        "tema": 0,
+        "texto": "¿Qué característica del sistema operativo OS/400 facilitó, según IBM, la migración desde sus sistemas de gama media System/36 y System/38 a la familia AS/400?",
+        "opciones": [
+          "La compatibilidad con la mayoría de las aplicaciones de System/36 y System/38.",
+          "La compatibilidad exclusiva con programas escritos para AS/400.",
+          "La sustitución obligatoria de las aplicaciones por servicios alojados fuera de la empresa.",
+          "La posibilidad de ejecutar las aplicaciones heredadas únicamente después de reescribirlas."
+        ],
+        "respuesta_correcta": 0,
+        "comentarios": "OS/400 se ejecutaba en todos los modelos AS/400 y mantenía la compatibilidad con la mayoría de las aplicaciones de ambos sistemas anteriores. Así, las empresas podían actualizar sus equipos conservando gran parte del software existente.",
+        "clasificacion": {
+          "A1": [
+            "A1-57"
+          ],
+          "A2": [
+            "A2-II-1"
+          ],
+          "bloque_academia": "ITIC Academy, bloque 26, Hardware, servidores, CPD, almacenamiento y virtualización, edición 2026",
+          "estado": "revisada",
+          "nota": "Sistemas de gama media y compatibilidad en la migración. Correspondencia con A1-57 y A2-II-1."
+        },
+        "etiquetas": [
+          "sistemas de gama media",
+          "IBM AS/400",
+          "compatibilidad de aplicaciones"
+        ],
+        "revision": {
+          "estado": "historica",
+          "fecha": "2026-12-13",
+          "fuentes": [
+            {
+              "url": "https://www.ibm.com/history/as-400",
+              "referencia": "IBM, The AS/400, sección OS/400."
+            },
+            {
+              "url": "https://drive.google.com/file/d/1xwthhXbCj-TsATaIDQSI21MsALa-a-FA/view?usp=drivesdk",
+              "referencia": "Cotejo temático ITIC Academy: hardware."
+            }
+          ],
+          "observaciones": "Se fija una familia histórica de gama media y una característica comprobable en la documentación de su fabricante. Se conserva la pregunta original."
+        }
+      }
+    }
+  ]
+}

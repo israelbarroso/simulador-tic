@@ -26975,3 +26975,5 @@ Se resolvió la pregunta histórica 8594 sobre la plataforma Forma2 del INAP. V�
 Se resolvió la pregunta 8415 sobre el cable de acometida en el Reglamento de ICT. Véase el [registro de resolución](resolucion-pendientes-2026-12-12-32.json). Inventario y verificador superados. **12.120 verificadas y 3 pendientes**.
 
 Se resolvió la pregunta 2615 sobre los costes de fallos externos de calidad. Véase el [registro de resolución](resolucion-pendientes-2026-12-13-01.json). Inventario y verificador superados. **12.121 verificadas y 2 pendientes**.
+
+Se resolvió la pregunta histórica 6877 sobre la compatibilidad de aplicaciones en IBM AS/400. Véase el [registro de resolución](resolucion-pendientes-2026-12-13-02.json). Inventario y verificador superados. **12.122 verificadas y 1 pendiente**.
