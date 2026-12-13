@@ -208,9 +208,9 @@
           "A2": [
             "A2-II-16"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 29,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1, apartado 9.1. La cobertura de las listas de palabras vacías en la búsqueda textual consta en el cotejo de la pregunta 4088."
         },
         "etiquetas": [
           "palabras-vacías",
