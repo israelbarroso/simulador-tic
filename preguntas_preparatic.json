@@ -577324,9 +577324,9 @@
           "A1-109"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje general en tecnologías inalámbricas de corto alcance. La banda RFID armonizada se comprueba en la Decisión 2006/771/CE, anexo, fila 27b."
       },
       "etiquetas": [],
       "revision": {

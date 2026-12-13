@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.018 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.017 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27093,3 +27093,5 @@ Se registró el encaje de las preguntas 865, 9696, 10318, 11744 y 11972 sobre IM
 Se registró el encaje general de las preguntas 452, 710, 9741, 10954, 11499 y 11638 sobre WiMAX e IEEE 802.16 en el bloque 46 de ITIC Academy. Las referencias concretas de cada versión figuran en las fichas. [Grupo IEEE 802.16e](https://www.ieee802.org/16/tge/).
 
 Se registró el encaje de las preguntas 8768, 10927, 10938 y 10940 sobre TETRA en el bloque 46 de ITIC Academy. El apartado 10.3 cubre radio profesional y TETRA. Los modos específicos se contrastaron con ETSI. [Comité TCCE](https://www.etsi.org/technical-groups/tcce/), [TS 100 392-2, V+D](https://www.etsi.org/deliver/etsi_ts/100300_100399/10039202/03.10.01_60/ts_10039202v031001p.pdf) y [TR 102 300-3, DMO](https://www.etsi.org/deliver/etsi_tr/102300_102399/10230003/01.03.03_60/tr_10230003v010303p.pdf#page=13).
+
+Se registró el encaje general de la pregunta 11890 sobre RFID de corto alcance en el bloque 46 de ITIC Academy. El intervalo armonizado consta en la fila 27b del anexo de la [Decisión 2006/771/CE consolidada](https://eur-lex.europa.eu/eli/dec/2006/771(2)/2025-01-23/spa).
