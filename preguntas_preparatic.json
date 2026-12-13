@@ -9222,9 +9222,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Acceso radio W-CDMA en UTRA FDD."
       },
       "etiquetas": [
         "UMTS",
@@ -406747,9 +406747,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Traspaso suave y conjunto activo de UTRA FDD."
       },
       "etiquetas": [
         "UMTS",
@@ -448031,9 +448031,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. UTRAN como red de acceso radio."
       },
       "etiquetas": [
         "UMTS",
@@ -477232,9 +477232,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Nodo B como transmisor y receptor de radio."
       },
       "etiquetas": [
         "ETSI TS 125 401, descripción de UTRAN"
@@ -487708,9 +487708,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. HSDPA como evolución de la tercera generación."
       },
       "etiquetas": [
         "3GPP, TS 25.308"
@@ -515211,9 +515211,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Modos dúplex FDD y TDD de UTRA."
       },
       "etiquetas": [],
       "revision": {
@@ -540315,9 +540315,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Acceso múltiple WCDMA en UTRA FDD."
       },
       "etiquetas": [],
       "revision": {
@@ -542459,9 +542459,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Encaje general de ATM y AAL5 en Iu de Release 1999."
       },
       "etiquetas": [],
       "revision": {
@@ -542568,9 +542568,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Interfaz Iu-PS entre UTRAN y SGSN."
       },
       "etiquetas": [],
       "revision": {
@@ -542716,9 +542716,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. E-UTRA y E-UTRAN como acceso radio de LTE."
       },
       "etiquetas": [],
       "revision": {
@@ -542864,9 +542864,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Banda I de UTRA FDD en el enlace ascendente."
       },
       "etiquetas": [],
       "revision": {
@@ -543304,9 +543304,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. UMTS dentro de la familia IMT-2000."
       },
       "etiquetas": [],
       "revision": {
@@ -544391,9 +544391,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Planificación E-DCH mediante concesiones del nodo B."
       },
       "etiquetas": [],
       "revision": {
@@ -564746,9 +564746,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Dominios de circuitos y paquetes del núcleo UMTS."
       },
       "etiquetas": [],
       "revision": {
@@ -571567,9 +571567,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Generaciones móviles y acceso radio. Mejora del enlace descendente mediante HSDPA."
       },
       "etiquetas": [],
       "revision": {
