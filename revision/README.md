@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.226 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.215 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27035,3 +27035,5 @@ Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 104, 461, 
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 10731 y 11551 sobre el identificador clásico EUI-64 modificado y la cabecera de autenticación de IPv6. [RFC 4291, apéndice A](https://www.rfc-editor.org/rfc/rfc4291.html#appendix-A), [RFC 8064](https://www.rfc-editor.org/rfc/rfc8064.html) y [RFC 4302](https://datatracker.ietf.org/doc/html/rfc4302).
 
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 459, 8592, 8828, 8933, 9160, 9955, 10223, 10808, 11292, 11532, 11552 y 11652. El bloque cubre ICMP (§3.5), ARP (§3.6), transporte y puertos. [RFC 768](https://www.rfc-editor.org/rfc/rfc768), [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293), [RFC 792](https://www.rfc-editor.org/rfc/rfc792) y [RFC 826](https://www.rfc-editor.org/rfc/rfc826).
+
+Se registró el encaje de las preguntas 119, 717, 718, 8575, 9288, 9733, 11075, 11250, 11398, 11726 y 11783 en gestión SNMP del bloque 42 de ITIC Academy. [RFC 3416, operaciones](https://datatracker.ietf.org/doc/html/rfc3416), [RFC 3417, transporte](https://datatracker.ietf.org/doc/html/rfc3417) y [RFC 3414, USM](https://datatracker.ietf.org/doc/html/rfc3414).

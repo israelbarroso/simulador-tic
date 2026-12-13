@@ -4847,9 +4847,9 @@
         "A2": [
           "A2-IV-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Consultas periódicas y notificaciones espontáneas."
       },
       "etiquetas": [
         "SNMP",
@@ -28928,9 +28928,9 @@
         "A2": [
           "A2-IV-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Operación GetBulk para recorrer tablas."
       },
       "etiquetas": [
         "SNMPv2",
@@ -28970,9 +28970,9 @@
         "A2": [
           "A2-IV-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Servicios de seguridad del modelo USM."
       },
       "etiquetas": [
         "SNMPv3",
@@ -454528,9 +454528,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Notificación espontánea Trap."
       },
       "etiquetas": [
         "SNMP Trap"
@@ -482147,9 +482147,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Puerto UDP 162 del receptor de notificaciones."
       },
       "etiquetas": [
         "SNMP"
@@ -498989,9 +498989,9 @@
         "A2": [
           "A2-IV-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Puerto UDP 162 del receptor de notificaciones."
       },
       "etiquetas": [],
       "revision": {
@@ -547696,9 +547696,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Recuperación de múltiples variables con GetBulk."
       },
       "etiquetas": [],
       "revision": {
@@ -554059,9 +554059,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Puerto de destino UDP para notificaciones Trap."
       },
       "etiquetas": [],
       "revision": {
@@ -559438,9 +559438,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Denominación histórica HMAC-MD5-96 en USM."
       },
       "etiquetas": [],
       "revision": {
@@ -571386,9 +571386,9 @@
         "A2": [
           "A2-IV-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Autenticación, integridad y privacidad según el nivel USM."
       },
       "etiquetas": [],
       "revision": {
@@ -573423,9 +573423,9 @@
         "A2": [
           "A2-IV-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje en gestión y monitorización mediante SNMP. Modelo USM de SNMPv3."
       },
       "etiquetas": [],
       "revision": {
