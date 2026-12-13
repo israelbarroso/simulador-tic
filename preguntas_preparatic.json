@@ -177182,9 +177182,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Identificadores VID disponibles."
       },
       "etiquetas": [
         "IEEE 802.1Q",
@@ -214987,9 +214987,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Estándar IEEE 802.1Q."
       },
       "etiquetas": [
         "VLAN",
@@ -408781,9 +408781,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Puentes VLAN y redes puenteadas."
       },
       "etiquetas": [
         "IEEE 802.1Q",
@@ -454450,9 +454450,9 @@
           "A1-115"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Encaje general en encaminamiento entre VLAN mediante SVI."
       },
       "etiquetas": [
         "tejido de conmutación"
@@ -461308,9 +461308,9 @@
           "A2-IV-8",
           "A2-IV-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Asignación estática de puertos."
       },
       "etiquetas": [
         "VLAN estática"
@@ -509564,9 +509564,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Configuración estática de la VLAN de acceso."
       },
       "etiquetas": [],
       "revision": {
@@ -513669,9 +513669,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Asignación administrativa de la VLAN de acceso."
       },
       "etiquetas": [],
       "revision": {
@@ -520297,9 +520297,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Encaje general en conmutación local dentro de una VLAN."
       },
       "etiquetas": [],
       "revision": {
@@ -547338,9 +547338,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Prioridad de trama en el campo PCP."
       },
       "etiquetas": [],
       "revision": {
@@ -584582,9 +584582,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. VLAN y conmutación Ethernet. Inserción de la etiqueta de cuatro octetos."
       },
       "etiquetas": [],
       "revision": {
