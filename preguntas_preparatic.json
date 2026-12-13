@@ -33821,9 +33821,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Especificación actual de HTTP/2."
       },
       "etiquetas": [
         "HTTP/2",
@@ -219524,9 +219524,9 @@
         "A2": [
           "A2-II-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Intercambio de peticiones y respuestas."
       },
       "etiquetas": [
         "HTTP",
@@ -464395,9 +464395,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Esquema HTTPS y protección mediante TLS."
       },
       "etiquetas": [
         "HTTPS",
@@ -507983,9 +507983,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Metadatos y ausencia de contenido en HEAD."
       },
       "etiquetas": [],
       "revision": {
@@ -508094,9 +508094,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Consulta de metadatos con el método HEAD."
       },
       "etiquetas": [],
       "revision": {
@@ -508316,9 +508316,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Puertos predeterminados de HTTP y HTTPS."
       },
       "etiquetas": [],
       "revision": {
@@ -521244,9 +521244,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Pasarela HTTP o proxy inverso."
       },
       "etiquetas": [],
       "revision": {
@@ -543629,9 +543629,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Puerto predeterminado del esquema HTTP."
       },
       "etiquetas": [],
       "revision": {
@@ -551053,9 +551053,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Tipo de medio de una representación en Content-Type."
       },
       "etiquetas": [],
       "revision": {
@@ -564306,9 +564306,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Clase 5xx de errores del servidor."
       },
       "etiquetas": [],
       "revision": {
@@ -579465,9 +579465,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Semántica de la respuesta 404."
       },
       "etiquetas": [],
       "revision": {
@@ -579502,9 +579502,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Intermediario HTTP elegido por el cliente."
       },
       "etiquetas": [],
       "revision": {
@@ -580008,9 +580008,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Procesamiento del contenido de una petición POST."
       },
       "etiquetas": [],
       "revision": {

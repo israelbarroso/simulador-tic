@@ -102,9 +102,9 @@
           "A2": [
             "A2-III-12"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en HTTP. Especificación actual de HTTP/2."
         },
         "etiquetas": [
           "HTTP/2",
