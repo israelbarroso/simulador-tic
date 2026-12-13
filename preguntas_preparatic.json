@@ -499350,9 +499350,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Modelo conceptual entidad-relación, según el cotejo de 1506."
       },
       "etiquetas": [],
       "revision": {
@@ -501185,9 +501185,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Modelado lógico de datos, según el cotejo de 3832."
       },
       "etiquetas": [],
       "revision": {
@@ -521024,9 +521024,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Representación de entidades y relaciones, según los cotejos de 1506 y 4017."
       },
       "etiquetas": [],
       "revision": {
@@ -566871,9 +566871,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Tipos de entidad fuertes y débiles, según el cotejo de 1506."
       },
       "etiquetas": [],
       "revision": {
