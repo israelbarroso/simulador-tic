@@ -18497,9 +18497,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Transporte de datagramas UDP sin garantías de entrega ni orden."
       },
       "etiquetas": [
         "UDP"
@@ -455173,9 +455173,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Campo de puerto de destino de 16 bits en UDP."
       },
       "etiquetas": [
         "UDP"
@@ -464474,9 +464474,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Resolución ARP de la MAC del router como siguiente salto."
       },
       "etiquetas": [
         "ARP",
@@ -468540,9 +468540,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Mensajes ICMP de destino inalcanzable."
       },
       "etiquetas": [
         "ICMP"
@@ -477308,9 +477308,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Multiplexación y demultiplexación mediante puertos UDP."
       },
       "etiquetas": [
         "RFC 768, User Datagram Protocol"
@@ -507099,9 +507099,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Campos de puerto de origen y destino en TCP y UDP."
       },
       "etiquetas": [],
       "revision": {
@@ -516933,9 +516933,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Datagrama como unidad de datos de UDP."
       },
       "etiquetas": [],
       "revision": {
@@ -538023,9 +538023,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Mensajes ICMP Echo Request y Echo Reply."
       },
       "etiquetas": [],
       "revision": {
@@ -555569,9 +555569,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Asociación IPv4 y MAC aprendida mediante ARP."
       },
       "etiquetas": [],
       "revision": {
@@ -564341,9 +564341,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Resolución ARP de la dirección IPv4 del siguiente salto."
       },
       "etiquetas": [],
       "revision": {
@@ -565075,9 +565075,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Resolución IPv4 a MAC en el enlace local."
       },
       "etiquetas": [],
       "revision": {
@@ -568725,9 +568725,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Denominación Address Resolution Protocol."
       },
       "etiquetas": [],
       "revision": {

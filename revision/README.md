@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.238 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.226 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27033,3 +27033,5 @@ Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 3608, 7665
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 104, 461, 714, 8380, 8765, 8985, 9174 y 11636 sobre direccionamiento, especificación base y fragmentación IPv6. [RFC 4291](https://www.rfc-editor.org/rfc/rfc4291.html), [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html) y [registro de direcciones especiales IPv4 de IANA](https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.xhtml).
 
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 10731 y 11551 sobre el identificador clásico EUI-64 modificado y la cabecera de autenticación de IPv6. [RFC 4291, apéndice A](https://www.rfc-editor.org/rfc/rfc4291.html#appendix-A), [RFC 8064](https://www.rfc-editor.org/rfc/rfc8064.html) y [RFC 4302](https://datatracker.ietf.org/doc/html/rfc4302).
+
+Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 459, 8592, 8828, 8933, 9160, 9955, 10223, 10808, 11292, 11532, 11552 y 11652. El bloque cubre ICMP (§3.5), ARP (§3.6), transporte y puertos. [RFC 768](https://www.rfc-editor.org/rfc/rfc768), [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293), [RFC 792](https://www.rfc-editor.org/rfc/rfc792) y [RFC 826](https://www.rfc-editor.org/rfc/rfc826).
