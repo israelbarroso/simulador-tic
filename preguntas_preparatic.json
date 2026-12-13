@@ -454413,9 +454413,9 @@
           "A1-130"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. IETF como organismo responsable de la especificación RTP."
       },
       "etiquetas": [
         "RTP"
@@ -462670,9 +462670,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Encapsulación de voz codificada en RTP sobre UDP."
       },
       "etiquetas": [
         "RTP",
@@ -482071,9 +482071,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Informes RTCP sobre recepción de audio o vídeo."
       },
       "etiquetas": [
         "RTP y RTCP"
@@ -487747,9 +487747,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Números de secuencia y marcas temporales RTP."
       },
       "etiquetas": [
         "RFC 3550"
@@ -523090,9 +523090,9 @@
         "A2": [
           "A2-IV-16"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Informes de recepción y calidad mediante RTCP."
       },
       "etiquetas": [],
       "revision": {
@@ -535353,9 +535353,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Sincronización audiovisual mediante pares de marcas RTP y NTP."
       },
       "etiquetas": [],
       "revision": {
@@ -544536,9 +544536,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Códec para preparar la voz antes de transportarla."
       },
       "etiquetas": [],
       "revision": {
@@ -553877,9 +553877,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Variación del espaciado de los paquetes a su llegada."
       },
       "etiquetas": [],
       "revision": {
@@ -556558,9 +556558,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Uso habitual de UDP como transporte de RTP."
       },
       "etiquetas": [],
       "revision": {
@@ -556663,9 +556663,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Supervisión mediante informes de recepción RTCP."
       },
       "etiquetas": [],
       "revision": {
