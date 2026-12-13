@@ -512065,9 +512065,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en generalización y especialización, según el cotejo de 3846."
       },
       "etiquetas": [],
       "revision": {
@@ -513490,9 +513490,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en jerarquías del modelo extendido, según los cotejos de 2964 y 3846."
       },
       "etiquetas": [],
       "revision": {
@@ -553620,9 +553620,9 @@
         "A2": [
           "A2-II-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en entidades débiles, según el apartado 4.2 cotejado en 4024. Las dos dependencias se fundamentan en la fuente de MÉTRICA de la ficha."
       },
       "etiquetas": [],
       "revision": {

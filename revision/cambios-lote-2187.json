@@ -146,9 +146,9 @@
           "A2": [
             "A2-II-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 29,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en entidades débiles, según el apartado 4.2 cotejado en 4024. Las dos dependencias se fundamentan en la fuente de MÉTRICA de la ficha."
         },
         "etiquetas": [],
         "revision": {
