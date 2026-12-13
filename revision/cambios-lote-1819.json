@@ -146,9 +146,9 @@
         "clasificacion": {
           "A1": [],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 46,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Bandas de radio distintas en 802.11a y 802.11b."
         },
         "etiquetas": [
           "Wi-Fi"

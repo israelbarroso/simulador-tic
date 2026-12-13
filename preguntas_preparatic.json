@@ -4566,9 +4566,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Bandas de 802.11ax y Wi-Fi 6E."
       },
       "etiquetas": [
         "802.11ax",
@@ -35177,9 +35177,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Encaje general de la enmienda vehicular 802.11p."
       },
       "etiquetas": [
         "IEEE 802.11p",
@@ -176306,9 +176306,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Tasa PHY nominal máxima de 802.11g."
       },
       "etiquetas": [
         "IEEE 802.11g",
@@ -399046,9 +399046,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Banda, tasa PHY y compatibilidad de 802.11g."
       },
       "etiquetas": [
         "IEEE 802.11g",
@@ -456554,9 +456554,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Encaje general de 802.11p en comunicaciones vehiculares."
       },
       "etiquetas": [
         "802.11p"
@@ -478337,9 +478337,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Banda de 5 GHz de 802.11ac."
       },
       "etiquetas": [
         "IEEE, evolución de los estándares Wi-Fi"
@@ -486325,9 +486325,9 @@
       "clasificacion": {
         "A1": [],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Bandas de radio distintas en 802.11a y 802.11b."
       },
       "etiquetas": [
         "Wi-Fi"
@@ -522226,9 +522226,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Canal contiguo de hasta 160 MHz en 802.11ax."
       },
       "etiquetas": [],
       "revision": {
@@ -528825,9 +528825,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Banda de 2,4 GHz y tasa PHY de 11 Mbit/s de 802.11b."
       },
       "etiquetas": [],
       "revision": {
@@ -530737,9 +530737,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Tasa PHY superior a 1 Gbit/s con configuraciones 802.11ac compatibles."
       },
       "etiquetas": [],
       "revision": {
@@ -538973,9 +538973,9 @@
           "A1-114"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Multiplexación espacial mediante MIMO en 802.11n."
       },
       "etiquetas": [],
       "revision": {
@@ -543559,9 +543559,9 @@
           "A1-114"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Banda de 5 GHz y canales de hasta 160 MHz en 802.11ac."
       },
       "etiquetas": [],
       "revision": {
@@ -566451,9 +566451,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. OFDM en la capa física de 802.11a."
       },
       "etiquetas": [],
       "revision": {
@@ -566980,9 +566980,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. WLAN IEEE 802.11. Banda de 2,4 GHz de 802.11b."
       },
       "etiquetas": [],
       "revision": {
