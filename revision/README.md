@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.267 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.261 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27019,3 +27019,5 @@ Se registró el cotejo del bloque 29 de ITIC Academy en las preguntas 44, 5088, 
 Se registró el encaje de la pregunta 9663 sobre GROUP BY en el bloque 29 de ITIC Academy.
 
 Se registró el encaje de la pregunta 8358 sobre reunión natural en el bloque 29 de ITIC Academy.
+
+Se registró el cotejo del bloque 29 de ITIC Academy en las preguntas 179, 813, 6740, 9313, 10484 y 11610 sobre garantías ACID.
