@@ -462116,9 +462116,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1, §10.3 sobre radio profesional y TETRA. Separación de 25 kHz en TETRA V+D clásico."
       },
       "etiquetas": [
         "TETRA",
@@ -542348,9 +542348,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1, §10.3 sobre radio profesional y TETRA. Encaje general. Modo TMO con infraestructura de red."
       },
       "etiquetas": [],
       "revision": {
@@ -542753,9 +542753,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1, §10.3 sobre radio profesional y TETRA. Normalización de TETRA por ETSI."
       },
       "etiquetas": [],
       "revision": {
@@ -542827,9 +542827,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1, §10.3 sobre radio profesional y TETRA. Encaje general. Modo directo DMO sin repetidor, con una frecuencia y turnos de transmisión."
       },
       "etiquetas": [],
       "revision": {
