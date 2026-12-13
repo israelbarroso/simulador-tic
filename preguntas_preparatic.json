@@ -494176,9 +494176,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1, encaminamiento. RIPv2 como protocolo de vector distancia."
       },
       "etiquetas": [
         "RIP"
@@ -503817,9 +503817,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1, encaminamiento. Intercambio de rutas IPv4 entre encaminadores mediante RIPv2."
       },
       "etiquetas": [
         "RIP"
@@ -568476,9 +568476,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1, encaminamiento. Encaje general en selección de rutas. Cisco IOS XE prefiere OSPF sobre RIP para el mismo prefijo por sus distancias administrativas predeterminadas."
       },
       "etiquetas": [],
       "revision": {
