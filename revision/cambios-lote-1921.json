@@ -92,9 +92,9 @@
           "A2": [
             "A2-IV-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026. Encaje en GPON y redes ópticas pasivas. Divisores ópticos pasivos en la red de distribución."
         },
         "etiquetas": [],
         "revision": {
