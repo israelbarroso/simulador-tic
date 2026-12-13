@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.033 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.028 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27087,3 +27087,5 @@ Se registró el encaje de las preguntas 229, 7664, 8407, 9158, 9435, 10176, 1087
 Se registró el encaje de las preguntas 467, 7671, 8623, 8833, 10578, 10935, 10945, 10948, 10949, 11527 y 11639 en comunicaciones GSM y GPRS del bloque 46 de ITIC Academy. [3GPP TS 45.002, acceso radio](https://www.3gpp.org/dynareport/45002.htm), [TS 45.005, transmisión y recepción](https://www.3gpp.org/dynareport/45005.htm) y [TS 23.060, descripción de GPRS](https://www.3gpp.org/dynareport/23060.htm).
 
 Se registró el encaje de las preguntas 9157, 9189, 9895, 10296, 10926, 10934, 10955, 10956, 10963 y 11251 sobre arquitectura e historia de GSM en el bloque 46 de ITIC Academy. Las referencias específicas se conservan en cada ficha. [3GPP TS 23.002](https://www.3gpp.org/dynareport/23002.htm) y [cronología de ETSI](https://www.etsi.org/about/history/).
+
+Se registró el encaje de las preguntas 865, 9696, 10318, 11744 y 11972 sobre IMT-2020 y acceso radio 5G en el bloque 46 de ITIC Academy. [UIT-R M.2083](https://www.itu.int/rec/R-REC-M.2083/en), [UIT-R M.2410](https://www.itu.int/pub/R-REP-M.2410), [3GPP TS 38.300](https://www.3gpp.org/dynareport/38300.htm) y [3GPP TS 38.331](https://www.3gpp.org/dynareport/38331.htm).

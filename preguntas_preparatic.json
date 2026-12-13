@@ -35596,9 +35596,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en 5G e IMT-2020. Capacidades IMT-2020 y requisitos de terminal para acceso NR."
       },
       "etiquetas": [
         "5G",
@@ -497655,9 +497655,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en 5G e IMT-2020. Aviso de paging para un terminal en RRC_IDLE."
       },
       "etiquetas": [],
       "revision": {
@@ -520408,9 +520408,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en 5G e IMT-2020. Escenarios eMBB, URLLC y mMTC de IMT-2020."
       },
       "etiquetas": [],
       "revision": {
@@ -572040,9 +572040,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en 5G e IMT-2020. Requisito de latencia de 1 ms del plano de usuario para URLLC."
       },
       "etiquetas": [],
       "revision": {
@@ -580298,9 +580298,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en 5G e IMT-2020. Nodo gNB e interfaz radio NR."
       },
       "etiquetas": [],
       "revision": {
