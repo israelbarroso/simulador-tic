@@ -397190,9 +397190,9 @@
         "A2": [
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en SMTP. Restricción histórica de SMTP a datos de siete bits."
       },
       "etiquetas": [
         "SMTP",
@@ -407042,9 +407042,9 @@
           "A2-II-8",
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en SMTP. Respuesta 501 ante errores de sintaxis en parámetros o argumentos."
       },
       "etiquetas": [
         "SMTP",
@@ -508168,9 +508168,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en SMTP. Puerto TCP 25 para transferencia de correo entre servidores."
       },
       "etiquetas": [],
       "revision": {
@@ -537775,9 +537775,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en SMTP. Negociación de extensiones de servicio mediante EHLO."
       },
       "etiquetas": [],
       "revision": {
@@ -557949,9 +557949,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en SMTP. Especificación del protocolo SMTP en el RFC 5321."
       },
       "etiquetas": [],
       "revision": {

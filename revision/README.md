@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.193 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.188 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27043,3 +27043,5 @@ Se registró el encaje de las preguntas 4273, 5052, 5076, 9638, 9673, 9724, 9853
 Se registró el encaje de las preguntas 465, 4262, 7670, 9985, 9993, 11537 y 11714 en DNS del bloque 43 de ITIC Academy. [RFC 1034](https://datatracker.ietf.org/doc/html/rfc1034), [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035), [RFC 9471](https://datatracker.ietf.org/doc/html/rfc9471) y [RFC 5936](https://datatracker.ietf.org/doc/html/rfc5936).
 
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 446, 8936 y 9214 sobre la zona raíz del DNS, la multidifusión IPv4 y la misión de ICANN. [Gestión de la zona raíz de IANA](https://www.iana.org/domains/root), [RFC 5771](https://www.rfc-editor.org/rfc/rfc5771) y [estatutos de ICANN](https://www.icann.org/resources/pages/governance/bylaws-en).
+
+Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 7501, 7669, 9984, 10801 y 11357 sobre SMTP. [RFC 821, especificación histórica](https://datatracker.ietf.org/doc/html/rfc821) y [RFC 5321](https://datatracker.ietf.org/doc/html/rfc5321).

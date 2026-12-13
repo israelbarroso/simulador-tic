@@ -36,9 +36,9 @@
             "A1-122"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en SMTP. Negociación de extensiones de servicio mediante EHLO."
         },
         "etiquetas": [],
         "revision": {

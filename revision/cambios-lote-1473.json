@@ -262,9 +262,9 @@
             "A2-II-8",
             "A2-IV-13"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en SMTP. Respuesta 501 ante errores de sintaxis en parámetros o argumentos."
         },
         "etiquetas": [
           "SMTP",
