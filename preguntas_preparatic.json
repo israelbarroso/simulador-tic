@@ -177007,9 +177007,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Longitud de las direcciones IPv6."
       },
       "etiquetas": [
         "IPv6",
@@ -406806,9 +406806,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Tamaño de las cabeceras base de IPv6 e IPv4."
       },
       "etiquetas": [
         "IPv6",
@@ -445603,9 +445603,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Ampliación del espacio de direcciones de IPv4 a IPv6."
       },
       "etiquetas": [
         "IPv6",
@@ -464435,9 +464435,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Posición de la cabecera de opciones salto a salto."
       },
       "etiquetas": [
         "IPv6"
@@ -479438,9 +479438,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Formato de la cabecera base IPv6 y ausencia de suma de comprobación."
       },
       "etiquetas": [
         "RFC 8200, sección 3"
@@ -482032,9 +482032,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Tamaño de la cabecera base y de sus campos de dirección."
       },
       "etiquetas": [
         "IPv6"
@@ -499094,9 +499094,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Longitud fija de la cabecera base IPv6."
       },
       "etiquetas": [],
       "revision": {

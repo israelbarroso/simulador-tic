@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.255 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.248 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27027,3 +27027,5 @@ Se registró el cotejo del bloque 29 de ITIC Academy en las preguntas 10018, 101
 Se registró el encaje de la pregunta 10477 en el bloque 29 de ITIC Academy. La [referencia de SAVEPOINT de PostgreSQL](https://www.postgresql.org/docs/18/sql-savepoint.html) documenta la reversión de los cambios posteriores a un punto de guardado.
 
 Se registró el cotejo del bloque 29 de ITIC Academy en las preguntas 206 y 10491 sobre formas normales y anomalías. La [documentación de Informix](https://www.ibm.com/docs/en/informix-servers/12.10.0?topic=model-summary-normalization-rules) describe las dependencias de la segunda y la tercera formas normales.
+
+Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 3608, 7665, 8347, 8827, 9216, 9285 y 9736 sobre direccionamiento y cabeceras IPv6. [RFC 4291, §2](https://www.rfc-editor.org/rfc/rfc4291.html#section-2) y [RFC 8200, §§3, 4 y 8.3](https://www.rfc-editor.org/rfc/rfc8200.html).
