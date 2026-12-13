@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.287 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.284 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27007,3 +27007,5 @@ Se registró el encaje en el bloque 29 de ITIC Academy de las preguntas 9424, 10
 Se registró el cotejo del bloque 29 de ITIC Academy en las preguntas 9743, 9793, 10335 y 11601 sobre diagramas entidad-relación, modelado lógico y entidades fuertes.
 
 Se registró el encaje de 10090, 10129 y 11238 en el bloque 29 de ITIC Academy, sobre especialización, generalización y entidades débiles.
+
+Se registró el encaje general de las preguntas 8636, 9956 y 12087 en el bloque 29 de ITIC Academy.

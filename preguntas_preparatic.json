@@ -456860,9 +456860,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje general en modelado conceptual de datos, según el cotejo de 1506."
       },
       "etiquetas": [
         "modelo conceptual"
@@ -507140,9 +507140,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje general en modelo entidad-relación extendido, según el cotejo de 2964. La definición de tipo unión se documenta en la fuente técnica de la ficha."
       },
       "etiquetas": [],
       "revision": {
@@ -584474,9 +584474,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje general en modelo entidad-relación extendido, según el cotejo de 2964. La definición de tipo unión se documenta en la fuente técnica de la ficha."
       },
       "etiquetas": [],
       "revision": {
