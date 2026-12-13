@@ -35085,9 +35085,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en Ethernet y cableado. Límite de longitud del segmento 10BASE-T."
       },
       "etiquetas": [
         "10BASE-T",
@@ -449031,9 +449031,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en Ethernet y cableado. Coaxial de 50 ohmios en 10BASE2 y 10BASE5."
       },
       "etiquetas": [
         "coaxial Ethernet"
@@ -449772,9 +449772,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en Ethernet y cableado. Impedancia del coaxial grueso de 10BASE5."
       },
       "etiquetas": [
         "transmisión"
@@ -533054,9 +533054,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en Ethernet y cableado. Potencia máxima de 30 W en el PSE de tipo 2."
       },
       "etiquetas": [],
       "revision": {
@@ -546980,9 +546980,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en Ethernet y cableado. Par trenzado y velocidad nominal de 10 Mb/s."
       },
       "etiquetas": [],
       "revision": {
@@ -547050,9 +547050,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en Ethernet y cableado. Enmienda 802.3at para alimentación de tipo 2."
       },
       "etiquetas": [],
       "revision": {
@@ -547731,9 +547731,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en Ethernet y cableado. Señalización en banda base de 10BASE-T."
       },
       "etiquetas": [],
       "revision": {
@@ -564602,9 +564602,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en Ethernet y cableado. Enmienda 802.3af para alimentación por Ethernet."
       },
       "etiquetas": [],
       "revision": {
