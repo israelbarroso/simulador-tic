@@ -452006,9 +452006,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Ethernet y acceso al medio. Ethernet de medio compartido y semidúplex."
       },
       "etiquetas": [
         "CSMA/CD"
@@ -501401,9 +501401,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Ethernet y acceso al medio. Encaje general en detección de colisiones. El modelo ideal da un tiempo de ida y vuelta de 5 microsegundos y 5.000 bits."
       },
       "etiquetas": [],
       "revision": {
@@ -516896,9 +516896,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Ethernet y acceso al medio. Familia IEEE 802.3 y acceso al medio compartido."
       },
       "etiquetas": [],
       "revision": {
@@ -539732,9 +539732,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Ethernet y acceso al medio. Preámbulo de siete octetos previo al delimitador de inicio."
       },
       "etiquetas": [],
       "revision": {
@@ -540024,9 +540024,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Ethernet y acceso al medio. Detección de colisiones en Ethernet semidúplex."
       },
       "etiquetas": [],
       "revision": {
@@ -548268,9 +548268,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Ethernet y acceso al medio. Transmisión simultánea en dúplex completo."
       },
       "etiquetas": [],
       "revision": {
@@ -548482,9 +548482,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Ethernet y acceso al medio. Familia IEEE 802.3 y acceso clásico CSMA/CD."
       },
       "etiquetas": [],
       "revision": {

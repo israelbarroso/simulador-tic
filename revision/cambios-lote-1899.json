@@ -196,9 +196,9 @@
           "A2": [
             "A2-IV-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 42,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Ethernet y acceso al medio. Encaje general en detección de colisiones. El modelo ideal da un tiempo de ida y vuelta de 5 microsegundos y 5.000 bits."
         },
         "etiquetas": [],
         "revision": {

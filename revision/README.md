@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.140 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.133 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27061,3 +27061,5 @@ Se registró el encaje de las preguntas 8754, 9284, 9728, 10185 y 11987 sobre BG
 Se registró el encaje de las preguntas 3611, 4270, 7698, 8573, 8748, 10022, 10134, 10315, 11065 y 12090 en VLAN y conmutación del bloque 42 de ITIC Academy. [IEEE 802.1Q](https://standards.ieee.org/ieee/802.1Q/10323/) y [formato de trama 802.1Q de Cisco](https://www.cisco.com/c/en/us/support/docs/lan-switching/8021q/17056-741-4.html).
 
 Se registró el encaje general de la pregunta 859 en conmutación LAN del bloque 42 de ITIC Academy. [IEEE 802.1, prevención de bucles en STP y RSTP](https://www.ieee802.org/1/files/public/docs1999/loop_cutting08.pdf).
+
+Se registró el encaje de las preguntas 8509, 9799, 10222, 10855, 10863, 11091 y 11097 en Ethernet y acceso al medio del bloque 42 de ITIC Academy. La pregunta 9799 usa un modelo ideal de propagación. [IEEE 802.3, estándar Ethernet](https://standards.ieee.org/ieee/802.3/10422/).
