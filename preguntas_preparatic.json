@@ -35222,9 +35222,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en LAN y métodos de acceso al medio. Identificación histórica de Token Ring por IEEE 802.5."
       },
       "etiquetas": [
         "IEEE 802.5",
@@ -450554,9 +450554,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en LAN y métodos de acceso al medio. Acceso al medio mediante paso de testigo."
       },
       "etiquetas": [
         "Token Ring"
@@ -546626,9 +546626,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en LAN y métodos de acceso al medio. Captura del testigo libre para transmitir."
       },
       "etiquetas": [],
       "revision": {
@@ -546910,9 +546910,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en LAN y métodos de acceso al medio. Reenvío del testigo si la estación carece de datos."
       },
       "etiquetas": [],
       "revision": {
@@ -548122,9 +548122,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en LAN y métodos de acceso al medio. Tiempo máximo de retención del testigo."
       },
       "etiquetas": [],
       "revision": {
@@ -548303,9 +548303,9 @@
           "A1-118"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Encaje general en LAN y métodos de acceso al medio. Permiso de transmisión al capturar el testigo."
       },
       "etiquetas": [],
       "revision": {

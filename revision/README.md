@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.125 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.119 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27065,3 +27065,5 @@ Se registró el encaje general de la pregunta 859 en conmutación LAN del bloque
 Se registró el encaje de las preguntas 8509, 9799, 10222, 10855, 10863, 11091 y 11097 en Ethernet y acceso al medio del bloque 42 de ITIC Academy. La pregunta 9799 usa un modelo ideal de propagación. [IEEE 802.3, estándar Ethernet](https://standards.ieee.org/ieee/802.3/10422/).
 
 Se registró el encaje general de las preguntas 854, 8432, 8451, 10670, 11055, 11057, 11076 y 11539 en Ethernet y cableado del bloque 42 de ITIC Academy. [IEEE 802.3](https://standards.ieee.org/ieee/802.3/10422/) y [guía de PoE de Cisco](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/infra/poe/poe-configuration-guide/g-poe/c-poe.html).
+
+Se registró el encaje general de las preguntas 857, 8471, 11045, 11053, 11087 y 11092 en LAN y métodos de acceso al medio del bloque 42 de ITIC Academy. [Documentación de Cisco sobre Token Ring e IEEE 802.5](https://www.cisco.com/en/US/docs/internetworking/troubleshooting/guide/tr1906.html).
