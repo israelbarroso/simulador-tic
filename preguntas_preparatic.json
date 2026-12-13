@@ -258063,9 +258063,9 @@
         "A2": [
           "A2-IV-16"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Señalización textual SIP y señalización H.225.0 en H.323."
       },
       "etiquetas": [
         "H.323",
@@ -462196,9 +462196,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. RFC 3261 como especificación base de SIP."
       },
       "etiquetas": [
         "SIP"
@@ -494059,9 +494059,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Intercambio de peticiones y respuestas en SIP."
       },
       "etiquetas": [
         "SIP"
@@ -494902,9 +494902,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Señalización de establecimiento, modificación y terminación de sesiones VoIP."
       },
       "etiquetas": [
         "SIP"
@@ -557914,9 +557914,9 @@
         "A2": [
           "A2-IV-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Gestión de sesiones de comunicación en telefonía IP."
       },
       "etiquetas": [],
       "revision": {

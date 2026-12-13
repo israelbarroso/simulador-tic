@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.007 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.002 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27097,3 +27097,5 @@ Se registró el encaje de las preguntas 8768, 10927, 10938 y 10940 sobre TETRA e
 Se registró el encaje general de la pregunta 11890 sobre RFID de corto alcance en el bloque 46 de ITIC Academy. El intervalo armonizado consta en la fila 27b del anexo de la [Decisión 2006/771/CE consolidada](https://eur-lex.europa.eu/eli/dec/2006/771(2)/2025-01-23/spa).
 
 Se registró el encaje general de las preguntas 8572, 8782, 9286, 9436, 10392, 10734, 10987, 11245, 11319 y 11322 sobre RTP, RTCP y codificación de voz en las comunicaciones convergentes del bloque 43 de ITIC Academy. [RFC 3550, RTP y RTCP](https://datatracker.ietf.org/doc/html/rfc3550).
+
+Se registró el encaje general de las preguntas 5066, 8770, 9602, 9624 y 11356 sobre señalización de sesiones en las comunicaciones convergentes del bloque 43 de ITIC Academy. [RFC 3261, SIP](https://datatracker.ietf.org/doc/html/rfc3261) y [UIT-T H.225.0, señalización de llamada](https://www.itu.int/rec/T-REC-H.225.0/en).
