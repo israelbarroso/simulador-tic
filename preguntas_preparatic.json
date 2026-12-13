@@ -4245,9 +4245,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Dirección de bucle local."
       },
       "etiquetas": [
         "IPv6",
@@ -18576,9 +18576,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Prefijo de multidifusión."
       },
       "etiquetas": [
         "IPv6",
@@ -28798,9 +28798,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Especificación base de IPv6."
       },
       "etiquetas": [
         "IPv6",
@@ -446940,9 +446940,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Prefijo unicast de enlace local."
       },
       "etiquetas": [
         "IPv6",
@@ -461988,9 +461988,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Direcciones de bucle local IPv4 e IPv6."
       },
       "etiquetas": [
         "loopback",
@@ -470542,9 +470542,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Asignación de anycast desde el espacio unicast."
       },
       "etiquetas": [
         "IPv6 anycast"
@@ -477846,9 +477846,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Dirección no especificada."
       },
       "etiquetas": [
         "RFC 4291, sección 2.5.2"
@@ -568147,9 +568147,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026, apartados sobre IPv6. Fragmentación en origen."
       },
       "etiquetas": [],
       "revision": {
