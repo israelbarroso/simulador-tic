@@ -510266,9 +510266,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1, apartados 3.1 y 3.2. Dependencia completa respecto de una clave compuesta. Véase la ficha 4070."
       },
       "etiquetas": [],
       "revision": {
@@ -514040,9 +514040,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1, apartados 3.1 y 3.2. Dependencia transitiva y distinción entre 2FN y 3FN. Véase la ficha 4045."
       },
       "etiquetas": [],
       "revision": {
@@ -526975,9 +526975,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1, apartados 3.1 y 3.2. Tercera forma normal en la formulación de Codd. Véase la ficha 4020."
       },
       "etiquetas": [],
       "revision": {
@@ -544137,9 +544137,9 @@
         "A2": [
           "A2-II-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1, apartados 3.1 y 3.2. Segunda forma normal y dependencias parciales. Véase la ficha 4072."
       },
       "etiquetas": [],
       "revision": {
