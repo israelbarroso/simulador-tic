@@ -18257,9 +18257,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Bluetooth BR/EDR, banda ISM, piconet y modulación 8DPSK."
       },
       "etiquetas": [
         "Bluetooth",
@@ -35131,9 +35131,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Salto de frecuencia de Bluetooth."
       },
       "etiquetas": [
         "Bluetooth",
@@ -214732,9 +214732,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Piconet BR/EDR con hasta siete periféricos activos."
       },
       "etiquetas": [
         "Bluetooth",
@@ -406689,9 +406689,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje general en comparación de Zigbee con Bluetooth BR/EDR."
       },
       "etiquetas": [
         "Zigbee",
@@ -478943,9 +478943,9 @@
           "A1-114"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Banda ISM de 2,4 GHz de BR/EDR."
       },
       "etiquetas": [
         "Bluetooth SIG, Core Specification, BR/EDR Radio Specification"
@@ -501872,9 +501872,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje general de Zigbee y sus capas IEEE 802.15.4."
       },
       "etiquetas": [],
       "revision": {
@@ -571312,9 +571312,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Bluetooth Low Energy para aplicaciones de bajo consumo."
       },
       "etiquetas": [],
       "revision": {
@@ -578015,9 +578015,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Clasificación histórica de potencia en BR/EDR."
       },
       "etiquetas": [],
       "revision": {

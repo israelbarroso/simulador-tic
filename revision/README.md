@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.101 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.093 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27073,3 +27073,5 @@ Se registró el cotejo del bloque 42 de ITIC Academy en las preguntas 454, 4267,
 Se registró el cotejo del bloque 42 de ITIC Academy en las preguntas 463, 860, 9434, 10228, 10372, 10464, 10608, 10809, 10876, 11593 y 11989 sobre DOCSIS y acceso HFC. [CableLabs, DOCSIS 3.1](https://www.cablelabs.com/technologies/docsis-3-1), [UIT-T J.222.1](https://www.itu.int/rec/T-REC-J.222.1/en) y [UIT-T J.222.3](https://www.itu.int/rec/T-REC-J.222.3/en).
 
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 9907 y 11320 sobre divisores pasivos y terminación óptica del abonado. [UIT-T G.984.1, características de GPON](https://www.itu.int/rec/T-REC-G.984.1/en).
+
+Se registró el encaje de las preguntas 453, 855, 4266, 7663, 9203, 9812, 11724 y 11909 sobre Bluetooth y Zigbee en el bloque 46 de ITIC Academy. [Bluetooth SIG, especificación física BR/EDR](https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/Core-62/out/en/br-edr-controller/radio-physical-layer-specification.html) y [Connectivity Standards Alliance, Zigbee](https://csa-iot.org/all-solutions/zigbee/).
