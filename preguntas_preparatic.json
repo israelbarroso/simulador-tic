@@ -18737,9 +18737,9 @@
         "A2": [
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en DNS. Registro MX para el intercambio de correo."
       },
       "etiquetas": [
         "DNS",
@@ -214524,9 +214524,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en DNS. Registros NS y MX, autoridad, transferencias y puertos DNS."
       },
       "etiquetas": [
         "DNS",
@@ -407100,9 +407100,9 @@
         "A2": [
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en DNS. Host designado para el intercambio de correo mediante MX."
       },
       "etiquetas": [
         "DNS",
@@ -508205,9 +508205,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en DNS. TTL y duración en caché de un registro."
       },
       "etiquetas": [],
       "revision": {
@@ -508501,9 +508501,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en DNS. Registros de dirección glue para servidores de la delegación."
       },
       "etiquetas": [],
       "revision": {
@@ -564524,9 +564524,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en DNS. Transporte TCP en una transferencia completa AXFR convencional."
       },
       "etiquetas": [],
       "revision": {
@@ -570946,9 +570946,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en DNS. Jerarquía de nombres y base de datos distribuida."
       },
       "etiquetas": [],
       "revision": {
