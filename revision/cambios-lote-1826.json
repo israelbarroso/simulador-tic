@@ -202,9 +202,9 @@
             "A1-121"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 42,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Canales clásicos descendentes de 8 MHz y 6 MHz."
         },
         "etiquetas": [
           "Cisco, CMTS Router Configuration Guide"

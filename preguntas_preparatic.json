@@ -18655,9 +18655,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Módem de cable del abonado."
       },
       "etiquetas": [
         "DOCSIS",
@@ -35364,9 +35364,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. OFDM descendente y OFDMA ascendente en DOCSIS 3.1."
       },
       "etiquetas": [
         "DOCSIS 3.1",
@@ -487669,9 +487669,9 @@
           "A1-121"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Canales clásicos descendentes de 8 MHz y 6 MHz."
       },
       "etiquetas": [
         "Cisco, CMTS Router Configuration Guide"
@@ -517118,9 +517118,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Función del CMTS del operador."
       },
       "etiquetas": [],
       "revision": {
@@ -522370,9 +522370,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Denominación de la especificación DOCSIS."
       },
       "etiquetas": [],
       "revision": {
@@ -525678,9 +525678,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Variante de 8 MHz de UIT-T J.222.1."
       },
       "etiquetas": [],
       "revision": {
@@ -530850,9 +530850,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Encaje general en DOCSIS 3.0. Servicios de seguridad de UIT-T J.222.3."
       },
       "etiquetas": [],
       "revision": {
@@ -538058,9 +538058,9 @@
           "A1-121"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Denominación de Cable Modem Termination System."
       },
       "etiquetas": [],
       "revision": {
@@ -540497,9 +540497,9 @@
           "A1-121"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Agrupación de canales descendentes en DOCSIS 3.0."
       },
       "etiquetas": [],
       "revision": {
@@ -566589,9 +566589,9 @@
           "A1-121"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Capacidad descendente máxima de DOCSIS 3.1."
       },
       "etiquetas": [],
       "revision": {
@@ -580919,9 +580919,9 @@
           "A1-112"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Capacidad compartida en el grupo de servicio HFC."
       },
       "etiquetas": [],
       "revision": {

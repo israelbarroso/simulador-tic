@@ -151,9 +151,9 @@
           "A2": [
             "A2-IV-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 42,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso por cable DOCSIS y EuroDOCSIS. Módem de cable del abonado."
         },
         "etiquetas": [
           "DOCSIS",
