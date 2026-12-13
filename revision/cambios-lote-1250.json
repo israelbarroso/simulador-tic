@@ -339,9 +339,9 @@
           "A2": [
             "A2-II-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 29,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. El encaje en catálogo y diccionario de metadatos consta en el cotejo de la pregunta 7719. Correspondencia con A1-63 y A2-II-5."
         },
         "etiquetas": [
           "metadatos",
