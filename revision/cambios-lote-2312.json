@@ -144,9 +144,9 @@
           "A2": [
             "A2-II-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 29,
           "estado": "revisada",
-          "nota": "Tipos de datos SQL en un gestor relacional. Correspondencia con los programas A1 y A2."
+          "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje general en SQL y gestores relacionales según el cotejo previo del bloque. La ficha de PostgreSQL documenta los tipos compuestos. Correspondencia con A1-64 y A2-II-5."
         },
         "etiquetas": [
           "PostgreSQL",
