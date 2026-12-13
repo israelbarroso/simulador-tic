@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.072 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.069 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27079,3 +27079,5 @@ Se registró el encaje de las preguntas 453, 855, 4266, 7663, 9203, 9812, 11724 
 Se registró el encaje de las preguntas 112, 856, 3596, 7534, 8628, 9187, 9398, 10368, 10552, 10605, 10834, 10960, 11589 y 11604 sobre las enmiendas WLAN en el bloque 46 de ITIC Academy. [Grupo de trabajo IEEE 802.11](https://www.ieee802.org/11/overview.html).
 
 Se registró el encaje de las preguntas 709, 8578, 8641, 8935, 9747, 10854 y 11600 en el bloque 46 de ITIC Academy. Las preguntas de DECT se encuadran en comunicaciones inalámbricas. [Grupo IEEE 802.11](https://www.ieee802.org/11/overview.html) y [comité DECT de ETSI](https://www.etsi.org/technical-groups/dect/).
+
+Se registró el encaje de las preguntas 9166, 10936 y 10943 sobre interfaz, acceso radio y ancho de canal LTE en el bloque 46 de ITIC Academy. [3GPP TS 36.300](https://www.3gpp.org/dynareport/36300.htm) y [3GPP TS 36.101](https://www.3gpp.org/dynareport/36101.htm).
