@@ -496396,9 +496396,9 @@
         "A2": [
           "A2-II-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en agrupación de filas con GROUP BY, según los cotejos de 3240 y 7818. Correspondencia con A1-64 y A2-II-5."
       },
       "etiquetas": [
         "SQL"
