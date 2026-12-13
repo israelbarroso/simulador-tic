@@ -17979,9 +17979,9 @@
         "A2": [
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Funciones de IANA y gestión de delegaciones de la zona raíz del DNS."
       },
       "etiquetas": [
         "DNS",
@@ -468657,9 +468657,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Espacio de direcciones IPv4 reservado para multidifusión."
       },
       "etiquetas": [
         "multicast IPv4"
@@ -479360,9 +479360,9 @@
           "A1-116"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Gobernanza de Internet y coordinación de identificadores únicos por ICANN."
       },
       "etiquetas": [
         "ICANN Bylaws, sección 1.1"
