@@ -18297,9 +18297,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso xDSL por par de cobre. ADSL2 y ADSL2plus sobre un par de cobre."
       },
       "etiquetas": [
         "ADSL2",
@@ -214787,9 +214787,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso xDSL por par de cobre. Efecto de la longitud, las pérdidas, la diafonía y el ruido en el bucle de abonado."
       },
       "etiquetas": [
         "ADSL",
@@ -449148,9 +449148,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso xDSL por par de cobre. Separación espectral de datos ADSL y telefonía analógica."
       },
       "etiquetas": [
         "ADSL"
@@ -478754,9 +478754,9 @@
           "A1-112"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso xDSL por par de cobre. Banda aproximada de voz convencional."
       },
       "etiquetas": [
         "UIT-T G.992.1, ADSL sobre línea telefónica analógica"
@@ -508020,9 +508020,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, versión 2026.1. Acceso xDSL por par de cobre. Par metálico trenzado como medio del acceso ADSL."
       },
       "etiquetas": [],
       "revision": {
