@@ -90,9 +90,9 @@
           "A2": [
             "A2-II-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en encaminamiento. Regla de reanuncio entre pares iBGP en ausencia de reflexión."
         },
         "etiquetas": [],
         "revision": {

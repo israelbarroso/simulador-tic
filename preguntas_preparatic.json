@@ -461548,9 +461548,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en encaminamiento. Atributo AS_PATH y recorrido por sistemas autónomos."
       },
       "etiquetas": [
         "BGP",
@@ -481993,9 +481993,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en encaminamiento. Atributo NEXT_HOP obligatorio en el formato base IPv4."
       },
       "etiquetas": [
         "BGP-4"
@@ -498804,9 +498804,9 @@
         "A2": [
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en encaminamiento. Intercambio de alcanzabilidad entre sistemas autónomos."
       },
       "etiquetas": [],
       "revision": {
@@ -515540,9 +515540,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en encaminamiento. Función principal de BGP-4 en el encaminamiento entre dominios."
       },
       "etiquetas": [],
       "revision": {
@@ -580847,9 +580847,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en encaminamiento. Regla de reanuncio entre pares iBGP en ausencia de reflexión."
       },
       "etiquetas": [],
       "revision": {

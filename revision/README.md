@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.156 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.151 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27055,3 +27055,5 @@ Se registró el encaje de las preguntas 827, 4350, 8826, 9979, 9982, 9988, 10341
 Se registró el encaje de las preguntas 59, 683, 5073, 9977 y 9981 en el bloque 43 de ITIC Academy. Las preguntas sobre cookies y WebDAV se encuadran en HTTP y la pregunta 5073 en el apartado QUIC/HTTP/3. [RFC 6265](https://datatracker.ietf.org/doc/html/rfc6265), [RFC 4918](https://datatracker.ietf.org/doc/html/rfc4918) y [RFC 9000](https://datatracker.ietf.org/doc/html/rfc9000).
 
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 9605 y 9865 sobre RIPv2, y el encaje general de la pregunta 11645 en selección de rutas. [RFC 2453](https://datatracker.ietf.org/doc/html/rfc2453) y [distancias administrativas de Cisco](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html).
+
+Se registró el encaje de las preguntas 8754, 9284, 9728, 10185 y 11987 sobre BGP-4 en el apartado de encaminamiento del bloque 43 de ITIC Academy. [RFC 4271, BGP-4](https://datatracker.ietf.org/doc/html/rfc4271) y [RFC 4456, reflexión de rutas](https://datatracker.ietf.org/doc/html/rfc4456).
