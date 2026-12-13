@@ -18817,9 +18817,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Acceso múltiple por tiempo y frecuencia en GSM."
       },
       "etiquetas": [
         "GSM",
@@ -407158,9 +407158,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Servicio de datos GPRS por paquetes."
       },
       "etiquetas": [
         "GPRS",
@@ -456362,9 +456362,9 @@
         "A2": [
           "A2-IV-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Separación dúplex de 45 MHz en GSM 900."
       },
       "etiquetas": [
         "GSM 900"
@@ -464668,9 +464668,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Uso de ranuras temporales GSM para GPRS."
       },
       "etiquetas": [
         "GPRS",
@@ -529766,9 +529766,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Nodos SGSN y GGSN."
       },
       "etiquetas": [],
       "revision": {
@@ -542642,9 +542642,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Interfaz Gn entre nodos de la misma PLMN."
       },
       "etiquetas": [],
       "revision": {
@@ -543010,9 +543010,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Conmutación de paquetes en GPRS."
       },
       "etiquetas": [],
       "revision": {
@@ -543119,9 +543119,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Canal descendente de búsqueda PCH."
       },
       "etiquetas": [],
       "revision": {
@@ -543156,9 +543156,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Terminal GPRS de clase A y servicios simultáneos."
       },
       "etiquetas": [],
       "revision": {
@@ -564164,9 +564164,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. Ocho ranuras por trama TDMA."
       },
       "etiquetas": [],
       "revision": {
@@ -568256,9 +568256,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en generaciones móviles y acceso radio. GGSN como pasarela hacia redes de paquetes."
       },
       "etiquetas": [],
       "revision": {

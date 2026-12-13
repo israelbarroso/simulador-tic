@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.054 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.043 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27083,3 +27083,5 @@ Se registró el encaje de las preguntas 709, 8578, 8641, 8935, 9747, 10854 y 116
 Se registró el encaje de las preguntas 9166, 10936 y 10943 sobre interfaz, acceso radio y ancho de canal LTE en el bloque 46 de ITIC Academy. [3GPP TS 36.300](https://www.3gpp.org/dynareport/36300.htm) y [3GPP TS 36.101](https://www.3gpp.org/dynareport/36101.htm).
 
 Se registró el encaje de las preguntas 229, 7664, 8407, 9158, 9435, 10176, 10871, 10930, 10933, 10937, 10941, 10953, 10983, 11543 y 11731 en generaciones móviles y acceso radio del bloque 46 de ITIC Academy. Las referencias concretas de cada versión e interfaz figuran en las fichas. [3GPP TS 25.401](https://www.3gpp.org/dynareport/25401.htm), [TS 25.308](https://www.3gpp.org/dynareport/25308.htm) y [TS 36.300](https://www.3gpp.org/dynareport/36300.htm).
+
+Se registró el encaje de las preguntas 467, 7671, 8623, 8833, 10578, 10935, 10945, 10948, 10949, 11527 y 11639 en comunicaciones GSM y GPRS del bloque 46 de ITIC Academy. [3GPP TS 45.002, acceso radio](https://www.3gpp.org/dynareport/45002.htm), [TS 45.005, transmisión y recepción](https://www.3gpp.org/dynareport/45005.htm) y [TS 23.060, descripción de GPRS](https://www.3gpp.org/dynareport/23060.htm).
