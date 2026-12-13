@@ -28587,9 +28587,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Seguridad de la capa MAC en la enmienda 802.11i."
       },
       "etiquetas": [
         "IEEE-802.11i",
@@ -454641,9 +454641,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje general en comunicaciones inalámbricas sin cordón. Denominación DECT."
       },
       "etiquetas": [
         "DECT"
@@ -457055,9 +457055,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje general en comunicaciones inalámbricas sin cordón. Familia ETSI DECT."
       },
       "etiquetas": [
         "DECT"
@@ -468618,9 +468618,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Acceso al medio mediante CSMA/CA en la función DCF clásica."
       },
       "etiquetas": [
         "IEEE 802.11"
@@ -499498,9 +499498,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Cuarta dirección MAC cuando To DS y From DS valen uno."
       },
       "etiquetas": [],
       "revision": {
@@ -539695,9 +539695,9 @@
           "A1-114"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Seguridad MAC como objetivo de la enmienda 802.11i."
       },
       "etiquetas": [],
       "revision": {
@@ -566836,9 +566836,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Resistencia de DSSS ante ciertas interferencias de banda estrecha."
       },
       "etiquetas": [],
       "revision": {
