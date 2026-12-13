@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.002 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.997 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27099,3 +27099,5 @@ Se registró el encaje general de la pregunta 11890 sobre RFID de corto alcance 
 Se registró el encaje general de las preguntas 8572, 8782, 9286, 9436, 10392, 10734, 10987, 11245, 11319 y 11322 sobre RTP, RTCP y codificación de voz en las comunicaciones convergentes del bloque 43 de ITIC Academy. [RFC 3550, RTP y RTCP](https://datatracker.ietf.org/doc/html/rfc3550).
 
 Se registró el encaje general de las preguntas 5066, 8770, 9602, 9624 y 11356 sobre señalización de sesiones en las comunicaciones convergentes del bloque 43 de ITIC Academy. [RFC 3261, SIP](https://datatracker.ietf.org/doc/html/rfc3261) y [UIT-T H.225.0, señalización de llamada](https://www.itu.int/rec/T-REC-H.225.0/en).
+
+Se registró el encaje general de las preguntas 472, 9676, 9774, 9882 y 11651 sobre H.323 e IMS en las comunicaciones convergentes del bloque 43 de ITIC Academy. [UIT-T H.323](https://www.itu.int/rec/T-REC-H.323/en), [H.235.0](https://www.itu.int/rec/T-REC-H.235.0/en), [H.245](https://www.itu.int/rec/T-REC-H.245/en) y [3GPP TS 23.228, IMS](https://www.3gpp.org/dynareport/23228.htm).

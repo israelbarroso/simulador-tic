@@ -19017,9 +19017,9 @@
         "A2": [
           "A2-IV-16"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Marco de seguridad multimedia de la familia H.235."
       },
       "etiquetas": [
         "H.323",
@@ -496900,9 +496900,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Negociación de capacidades y control de canales de medios con H.245."
       },
       "etiquetas": [
         "H.245"
@@ -500489,9 +500489,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. P-CSCF como primer punto de contacto SIP del terminal en IMS."
       },
       "etiquetas": [],
       "revision": {
@@ -504450,9 +504450,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Función P-CSCF en el acceso a IMS."
       },
       "etiquetas": [],
       "revision": {
@@ -568690,9 +568690,9 @@
         "A2": [
           "A2-IV-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Traducción de alias a dirección de transporte por el gatekeeper H.323."
       },
       "etiquetas": [],
       "revision": {

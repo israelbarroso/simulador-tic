@@ -94,9 +94,9 @@
           "A2": [
             "A2-IV-16"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje general en VoIP y comunicaciones convergentes. Marco de seguridad multimedia de la familia H.235."
         },
         "etiquetas": [
           "H.323",
