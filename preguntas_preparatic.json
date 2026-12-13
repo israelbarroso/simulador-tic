@@ -477193,9 +477193,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. MAP y reenvío de mensajes cortos."
       },
       "etiquetas": [
         "ETSI ETS 300 974, GSM 09.02"
@@ -478413,9 +478413,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. VLR y datos de abonados presentes."
       },
       "etiquetas": [
         "ETSI TS 123 008, Organization of subscriber data"
@@ -504925,9 +504925,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. Registros HLR y VLR."
       },
       "etiquetas": [],
       "revision": {
@@ -519602,9 +519602,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. Encaje general de la transferencia del comité GSM a ETSI."
       },
       "etiquetas": [],
       "revision": {
@@ -542312,9 +542312,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. Perfil de suscripción en el HLR."
       },
       "etiquetas": [],
       "revision": {
@@ -542605,9 +542605,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. Denominación de EDGE."
       },
       "etiquetas": [],
       "revision": {
@@ -543378,9 +543378,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. GSM como sistema celular digital de segunda generación."
       },
       "etiquetas": [],
       "revision": {
@@ -543415,9 +543415,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. Denominación Subscriber Identity Module."
       },
       "etiquetas": [],
       "revision": {
@@ -543666,9 +543666,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. Datos temporales en el VLR de la red visitada."
       },
       "etiquetas": [],
       "revision": {
@@ -554096,9 +554096,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes inalámbricas y comunicaciones móviles, versión 2026.1. Encaje en GSM y evolución de las redes móviles. VLR asociado al MSC."
       },
       "etiquetas": [],
       "revision": {
