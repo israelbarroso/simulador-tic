@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.182 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 5.177 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27047,3 +27047,5 @@ Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 446, 8936 
 Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 7501, 7669, 9984, 10801 y 11357 sobre SMTP. [RFC 821, especificación histórica](https://datatracker.ietf.org/doc/html/rfc821) y [RFC 5321](https://datatracker.ietf.org/doc/html/rfc5321).
 
 Se registró el encaje general de las preguntas 466, 8759, 10673, 10869, 11115 y 11648 en los protocolos de aplicación para correo electrónico del bloque 43 de ITIC Academy. [RFC 9051, IMAP](https://datatracker.ietf.org/doc/html/rfc9051), [RFC 1939, POP3](https://datatracker.ietf.org/doc/html/rfc1939) y [RFC 8314, TLS para acceso al correo](https://datatracker.ietf.org/doc/html/rfc8314).
+
+Se registró el cotejo del bloque 43 de ITIC Academy en las preguntas 447, 458, 4263, 9990 y 9992 sobre FTP y su comparación con TFTP. [RFC 959, FTP](https://datatracker.ietf.org/doc/html/rfc959) y [RFC 1350, TFTP](https://datatracker.ietf.org/doc/html/rfc1350).

@@ -18019,9 +18019,9 @@
         "A2": [
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en FTP y transferencia de archivos. Iniciación de las conexiones de control y datos en modo pasivo."
       },
       "etiquetas": [
         "FTP",
@@ -18458,9 +18458,9 @@
         "A2": [
           "A2-IV-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en FTP y transferencia de archivos. FTP básico como protocolo de aplicación."
       },
       "etiquetas": [
         "FTP"
@@ -214578,9 +214578,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en FTP y transferencia de archivos. Comparación del transporte de FTP y TFTP."
       },
       "etiquetas": [
         "TFTP",
@@ -508390,9 +508390,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en FTP y transferencia de archivos. Puerto TCP 21 predeterminado para la conexión de control."
       },
       "etiquetas": [],
       "revision": {
@@ -508464,9 +508464,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, versión 2026.1. Encaje en FTP y transferencia de archivos. Puertos predeterminados de datos en modo activo y de control."
       },
       "etiquetas": [],
       "revision": {
