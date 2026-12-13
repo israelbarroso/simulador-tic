@@ -176477,9 +176477,9 @@
         "A2": [
           "A2-II-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1, apartados 3.1 y 3.2. Dependencias parciales y transitivas. Véanse los cotejos de 4030 y 4037."
       },
       "etiquetas": [
         "normalización",
@@ -484770,9 +484770,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1, apartados 3.1 y 3.2. Primera y segunda formas normales y atributos primos. Véase el cotejo de 4065."
       },
       "etiquetas": [
         "normalización"
@@ -497393,9 +497393,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1, apartados 3.1 y 3.2. Forma normal de Boyce-Codd. Véase el cotejo de 5378."
       },
       "etiquetas": [
         "FNBC"
