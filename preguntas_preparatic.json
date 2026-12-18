@@ -487061,9 +487061,9 @@
           "A1-80"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma, §2.1. AES y Rijndael. Longitudes de clave de FIPS 197."
       },
       "etiquetas": [
         "AES"
@@ -511993,9 +511993,9 @@
           "A1-79"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma, §2.1. AES y Rijndael. Selección de Rijndael por NIST."
       },
       "etiquetas": [],
       "revision": {
@@ -542026,9 +542026,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma, §2.1. AES y Rijndael. Tres variantes de clave de AES."
       },
       "etiquetas": [],
       "revision": {
@@ -555678,9 +555678,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma, §2.1. AES y Rijndael. Uso de una clave secreta compartida en cifrado simétrico."
       },
       "etiquetas": [],
       "revision": {
@@ -577651,9 +577651,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma, §2.1. AES y Rijndael. Encaje general en fortaleza comparable de AES y RSA según NIST SP 800-57 Rev. 5."
       },
       "etiquetas": [],
       "revision": {
@@ -578126,9 +578126,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma, §2.1. AES y Rijndael. Longitudes de clave normalizadas."
       },
       "etiquetas": [],
       "revision": {
