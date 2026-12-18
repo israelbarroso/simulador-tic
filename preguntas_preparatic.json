@@ -3181,9 +3181,9 @@
         "A2": [
           "A2-III-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. Moodle como LMS de software libre."
       },
       "etiquetas": [
         "Moodle",
@@ -260010,9 +260010,9 @@
           "A1-73"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. SCORM e interoperabilidad de contenidos con el LMS."
       },
       "etiquetas": [
         "SCORM",
@@ -479814,9 +479814,9 @@
           "A1-73"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. Publicación de recursos del curso."
       },
       "etiquetas": [
         "MoodleDocs, Teacher quick guide"
@@ -479925,9 +479925,9 @@
           "A1-73"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. Seguimiento de criterios de finalización."
       },
       "etiquetas": [
         "MoodleDocs, Using Course completion"
@@ -480147,9 +480147,9 @@
           "A1-73"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. Comunicación entre el contenido y el LMS mediante el entorno de ejecución SCORM 2004."
       },
       "etiquetas": [
         "ADL, SCORM 2004, documentación de programación"
@@ -480295,9 +480295,9 @@
           "A1-73"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. Recursos y actividades de aprendizaje en Moodle."
       },
       "etiquetas": [
         "MoodleDocs, Teacher quick guide"
@@ -480406,9 +480406,9 @@
           "A1-73"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. Denominación de Advanced Distributed Learning."
       },
       "etiquetas": [
         "ADL, Controlled Vocabulary Considerations for xAPI"

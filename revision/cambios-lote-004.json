@@ -522,9 +522,9 @@
           "A2": [
             "A2-III-6"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 33,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. Moodle como LMS de software libre."
         },
         "etiquetas": [
           "Moodle",

@@ -252,9 +252,9 @@
             "A1-73"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 33,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica, versión 2026.1. Plataformas de aprendizaje y SCORM. Comunicación entre el contenido y el LMS mediante el entorno de ejecución SCORM 2004."
         },
         "etiquetas": [
           "ADL, SCORM 2004, documentación de programación"
