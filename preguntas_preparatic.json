@@ -16216,9 +16216,9 @@
           "A2-II-4",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Finalidad analítica de OLAP."
       },
       "etiquetas": [
         "OLAP",
@@ -16256,9 +16256,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Alcance y fuentes de los data marts."
       },
       "etiquetas": [
         "data-mart"
@@ -33774,9 +33774,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Finalidad analítica de OLAP."
       },
       "etiquetas": [
         "OLAP",
@@ -344540,9 +344540,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Diseño multidimensional, medidas y dimensiones."
       },
       "etiquetas": [
         "OLAP",
@@ -407927,9 +407927,9 @@
           "A2-II-4",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Alcance y fuentes de los data marts."
       },
       "etiquetas": [
         "data mart",
@@ -445372,9 +445372,9 @@
           "A2-II-4",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Diseño multidimensional, medidas y dimensiones."
       },
       "etiquetas": [
         "OLAP",
@@ -445462,9 +445462,9 @@
           "A2-II-4",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Operaciones de análisis multidimensional."
       },
       "etiquetas": [
         "OLAP",
@@ -471185,9 +471185,9 @@
           "A1-75"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Finalidad analítica de OLAP."
       },
       "etiquetas": [
         "IBM, OLAP y OLTP"
@@ -483277,9 +483277,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje general en almacenamiento analítico y modalidades OLAP."
       },
       "etiquetas": [
         "tecnologías web"
@@ -494978,9 +494978,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Alcance y fuentes de los data marts."
       },
       "etiquetas": [
         "Data mart"
@@ -496470,9 +496470,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Alcance y fuentes de los data marts."
       },
       "etiquetas": [
         "Data marts"
@@ -500044,9 +500044,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Operaciones de análisis multidimensional."
       },
       "etiquetas": [],
       "revision": {
@@ -509347,9 +509347,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Diseño multidimensional, medidas y dimensiones."
       },
       "etiquetas": [],
       "revision": {
@@ -514883,9 +514883,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje general en almacenamiento analítico y modalidades OLAP."
       },
       "etiquetas": [],
       "revision": {
@@ -521937,9 +521937,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Diseño multidimensional, medidas y dimensiones."
       },
       "etiquetas": [],
       "revision": {
@@ -526247,9 +526247,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Diseño multidimensional, medidas y dimensiones."
       },
       "etiquetas": [],
       "revision": {
@@ -533446,9 +533446,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Diseño multidimensional, medidas y dimensiones."
       },
       "etiquetas": [],
       "revision": {
@@ -543594,9 +543594,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Finalidad analítica de OLAP."
       },
       "etiquetas": [],
       "revision": {
@@ -544426,9 +544426,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Alcance y fuentes de los data marts."
       },
       "etiquetas": [],
       "revision": {
@@ -574159,9 +574159,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje general en almacenamiento analítico y modalidades OLAP."
       },
       "etiquetas": [],
       "revision": {
@@ -579140,9 +579140,9 @@
           "A2-II-4",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje general en almacenamiento analítico y modalidades OLAP."
       },
       "etiquetas": [],
       "revision": {
@@ -581313,9 +581313,9 @@
           "A2-II-4",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Finalidad analítica de OLAP."
       },
       "etiquetas": [],
       "revision": {
@@ -582766,9 +582766,9 @@
           "A2-II-4",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Operaciones de análisis multidimensional."
       },
       "etiquetas": [],
       "revision": {
