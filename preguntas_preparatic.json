@@ -33551,9 +33551,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos, versión 2026.1, §§ 6.3–6.4. Representación del conocimiento con RDF. Sujeto, predicado y objeto del triple RDF."
       },
       "etiquetas": [
         "Web Semántica",
@@ -453758,9 +453758,9 @@
           "A1-76"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos, versión 2026.1, §§ 6.3–6.4. Representación del conocimiento con RDF. RDF/XML como sintaxis de serialización."
       },
       "etiquetas": [
         "RDF/XML"
@@ -491499,9 +491499,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos, versión 2026.1, §§ 6.3–6.4. Representación del conocimiento con RDF. Representación de datos mediante grafos de triples."
       },
       "etiquetas": [
         "RDF"
@@ -512319,9 +512319,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos, versión 2026.1, §§ 6.3–6.4. Representación del conocimiento con RDF. Encaje general de SPARQL como lenguaje de consulta sobre RDF."
       },
       "etiquetas": [],
       "revision": {
@@ -564057,9 +564057,9 @@
         "A2": [
           "A2-III-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos, versión 2026.1, §§ 6.3–6.4. Representación del conocimiento con RDF. Encaje general de datos enlazados en la Web."
       },
       "etiquetas": [],
       "revision": {
@@ -571201,9 +571201,9 @@
         "A2": [
           "A2-II-16"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos, versión 2026.1, §§ 6.3–6.4. Representación del conocimiento con RDF. Encaje general de los patrones de triples de SPARQL."
       },
       "etiquetas": [],
       "revision": {

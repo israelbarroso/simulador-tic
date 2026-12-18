@@ -256,9 +256,9 @@
           "A2": [
             "A2-II-9"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 32,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos, versión 2026.1, §§ 6.3–6.4. Representación del conocimiento con RDF. Representación de datos mediante grafos de triples."
         },
         "etiquetas": [
           "RDF"
