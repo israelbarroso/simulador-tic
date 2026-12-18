@@ -408179,9 +408179,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. Encaje en TLS y protocolos seguros. Derivación de claves simétricas y protección AEAD."
       },
       "etiquetas": [
         "TLS 1.3",
@@ -502239,9 +502239,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. Encaje en TLS y protocolos seguros. Transporte fiable y ordenado."
       },
       "etiquetas": [],
       "revision": {
@@ -520079,9 +520079,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. Encaje en TLS y protocolos seguros. Independencia del protocolo de aplicación."
       },
       "etiquetas": [],
       "revision": {
@@ -540645,9 +540645,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. Encaje en TLS y protocolos seguros. Negociación, autenticación y establecimiento de claves."
       },
       "etiquetas": [],
       "revision": {
@@ -541847,9 +541847,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. Encaje en TLS y protocolos seguros. Protección de los datos de aplicación en los registros."
       },
       "etiquetas": [],
       "revision": {
@@ -546084,9 +546084,9 @@
           "A1-79"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. Encaje en TLS y protocolos seguros. Autenticación, confidencialidad e integridad."
       },
       "etiquetas": [],
       "revision": {
@@ -577869,9 +577869,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. Encaje en TLS y protocolos seguros. Cifrado autenticado AEAD en la capa de registros."
       },
       "etiquetas": [],
       "revision": {
