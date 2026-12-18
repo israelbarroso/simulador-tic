@@ -42162,9 +42162,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Sistemas expertos. Factores de certeza en MYCIN."
       },
       "etiquetas": [
         "MYCIN",
@@ -43251,9 +43251,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Sistemas expertos. Entorno reutilizable para incorporar conocimiento de un dominio."
       },
       "etiquetas": [
         "sistemas expertos",
@@ -43314,9 +43314,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Sistemas expertos. Adquisición, representación y validación del conocimiento."
       },
       "etiquetas": [
         "ingeniería del conocimiento",
@@ -44464,9 +44464,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Sistemas expertos. Representación de hechos y reglas en la base de conocimiento."
       },
       "etiquetas": [
         "sistemas expertos",
@@ -44918,9 +44918,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Sistemas expertos. Aplicación de reglas a los hechos por el motor de inferencia."
       },
       "etiquetas": [
         "sistemas expertos",
@@ -45094,9 +45094,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Sistemas expertos. Contenido de la base de conocimiento."
       },
       "etiquetas": [
         "sistemas expertos",
