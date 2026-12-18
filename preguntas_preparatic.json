@@ -2594,9 +2594,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Operaciones y transporte LDAPv3."
       },
       "etiquetas": [
         "LDAP",
@@ -34009,9 +34009,9 @@
           "A1-80"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Modelo de información y nombres DN y RDN."
       },
       "etiquetas": [
         "DN",
@@ -405689,9 +405689,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Operaciones y transporte LDAPv3."
       },
       "etiquetas": [
         "LDAP",
@@ -455328,9 +455328,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Modelo de información y nombres DN y RDN."
       },
       "etiquetas": [
         "LDAP"
@@ -464628,9 +464628,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Formato de intercambio LDIF."
       },
       "etiquetas": [
         "LDAP",
@@ -478641,9 +478641,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Modelo de información y nombres DN y RDN."
       },
       "etiquetas": [
         "RFC 4512, secciones 2.2 y 2.3"
@@ -487784,9 +487784,9 @@
           "A1-80"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Operaciones y transporte LDAPv3."
       },
       "etiquetas": [
         "RFC 4511"
@@ -507798,9 +507798,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Operaciones y transporte LDAPv3."
       },
       "etiquetas": [],
       "revision": {
@@ -520987,9 +520987,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Modelo de información y nombres DN y RDN."
       },
       "etiquetas": [],
       "revision": {
@@ -555534,9 +555534,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Operaciones y transporte LDAPv3."
       },
       "etiquetas": [],
       "revision": {
@@ -568546,9 +568546,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Operaciones y transporte LDAPv3."
       },
       "etiquetas": [],
       "revision": {
@@ -569907,9 +569907,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. LDAP y servicios de directorio. Modelo de información y nombres DN y RDN."
       },
       "etiquetas": [],
       "revision": {
