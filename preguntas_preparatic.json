@@ -405572,9 +405572,9 @@
           "A2-II-6",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data, edición 2026.1. Kafka en el ecosistema de procesamiento de eventos. El lenguaje original consta en la propuesta de incubación de Apache Kafka."
       },
       "etiquetas": [
         "Apache Kafka",

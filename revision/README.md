@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.952 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.951 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27113,3 +27113,5 @@ Se registró el encaje de 23 preguntas sobre OLAP y data marts en el bloque 34 d
 Se registró el encaje de las preguntas 406, 694, 5554, 8375, 8811, 8996, 9841, 10304, 10332, 11312 y 12030 en el bloque 34 de ITIC Academy. Tratan las características de los almacenes de datos, su actualización mediante ETL y el esquema en estrella. [Oracle, conceptos de almacenes de datos](https://docs.oracle.com/en/database/oracle/oracle-database/26/dwhsg/introduction-data-warehouse-concepts.html).
 
 Se registró el encaje de la pregunta 9249 en el apartado de Hadoop del bloque 34 de ITIC Academy. La separación entre gestión de recursos y gestión de cada aplicación se contrastó con la [documentación de Apache Hadoop YARN](https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/YARN.html).
+
+Se registró el bloque 34 de ITIC Academy en la pregunta 7644, cuyo cotejo previo en Drive situó Kafka en el ecosistema de procesamiento de eventos. La [propuesta original de Apache Kafka](https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/110694180/KafkaProposal) documenta el uso de Scala.
