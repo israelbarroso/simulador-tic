@@ -16377,9 +16377,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Actualización e integración mediante ETL."
       },
       "etiquetas": [
         "data-warehouse",
@@ -27963,9 +27963,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Almacén integrado para análisis e informes."
       },
       "etiquetas": [
         "data-warehouse",
@@ -286423,9 +286423,9 @@
           "A2-II-4",
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Características clásicas del almacén de datos."
       },
       "etiquetas": [
         "data warehouse",
@@ -446743,9 +446743,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Características clásicas del almacén de datos."
       },
       "etiquetas": [
         "almacén de datos",
@@ -463804,9 +463804,9 @@
           "A1-75"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Características clásicas del almacén de datos."
       },
       "etiquetas": [
         "almacén de datos"
@@ -470961,9 +470961,9 @@
           "A1-75"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Actualización e integración mediante ETL."
       },
       "etiquetas": [
         "Oracle, Data Warehousing Concepts"
@@ -502930,9 +502930,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Almacén integrado para análisis e informes."
       },
       "etiquetas": [],
       "revision": {
@@ -519894,9 +519894,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Actualización e integración mediante ETL."
       },
       "etiquetas": [],
       "revision": {
@@ -520916,9 +520916,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Tabla de hechos y dimensiones en un esquema en estrella."
       },
       "etiquetas": [],
       "revision": {
@@ -556305,9 +556305,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Actualización e integración mediante ETL."
       },
       "etiquetas": [],
       "revision": {
@@ -582398,9 +582398,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Almacén integrado para análisis e informes."
       },
       "etiquetas": [],
       "revision": {
