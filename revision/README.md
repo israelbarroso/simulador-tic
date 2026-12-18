@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.876 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.873 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27151,3 +27151,5 @@ Se registró el encaje de 725, 5025, 9875, 10270 y 10825 en inicio de sesión ú
 Se resolvió el pendiente de la pregunta 4370. El enunciado se centra en el uso del TGT en Kerberos V5 y se cotejó con el bloque 50 de ITIC Academy. [RFC 4120, §3.3](https://datatracker.ietf.org/doc/html/rfc4120#section-3.3).
 
 Se registró el encaje de 238, 1421 y 10343 sobre SAML en federación de identidades del bloque 50 de ITIC Academy. [OASIS, aserciones y protocolos SAML](https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf) y [modos de conformidad](https://docs.oasis-open.org/security/saml/v2.0/saml-conformance-2.0-os.pdf#page=8).
+
+Se registró el encaje general de 873, 5053 y 11399 sobre OAuth 2.0 y OpenID Connect en identidad y acceso del bloque 50 de ITIC Academy. [RFC 6749](https://www.rfc-editor.org/rfc/rfc6749.html) y [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html).

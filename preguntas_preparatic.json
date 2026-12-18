@@ -35986,9 +35986,9 @@
           "A2-III-12",
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 50,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 50, Videoconferencia, Single Sign-On y herramientas colaborativas, edición 2026. Encaje general en identidad y acceso. Autorización delegada mediante OAuth 2.0."
       },
       "etiquetas": [
         "OAuth 2.0",
@@ -257330,9 +257330,9 @@
           "A2-I-9",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 50,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 50, Videoconferencia, Single Sign-On y herramientas colaborativas, edición 2026. Encaje general en identidad y acceso. Relación entre OAuth 2.0 y OpenID Connect."
       },
       "etiquetas": [
         "OAuth 2.0",
@@ -559475,9 +559475,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 50,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 50, Videoconferencia, Single Sign-On y herramientas colaborativas, edición 2026. Encaje general en identidad y acceso. Capa de identidad y autenticación de OpenID Connect."
       },
       "etiquetas": [],
       "revision": {
