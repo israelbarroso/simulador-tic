@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.854 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.843 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27157,3 +27157,5 @@ Se registró el encaje general de 873, 5053 y 11399 sobre OAuth 2.0 y OpenID Con
 Se registró el encaje de 64, 831, 7646, 8596, 8832, 9195, 9437, 9974, 10334, 11291, 11647 y 11685 en LDAP del bloque 43 de ITIC Academy. [RFC 4511](https://datatracker.ietf.org/doc/html/rfc4511), [RFC 4512](https://datatracker.ietf.org/doc/html/rfc4512), [RFC 4514](https://datatracker.ietf.org/doc/html/rfc4514) y [RFC 2849](https://datatracker.ietf.org/doc/html/rfc2849).
 
 Se registró el encaje de 4364, 5086, 5343, 8773, 9186, 10302 y 10975 en servicios de directorio del bloque 43 de ITIC Academy. [RFC 4511](https://datatracker.ietf.org/doc/html/rfc4511), [UIT-T X.500](https://www.itu.int/rec/T-REC-X.500/en), [X.501](https://www.itu.int/rec/T-REC-X.501/en) y [X.519](https://www.itu.int/rec/T-REC-X.519/en).
+
+Se registró el encaje de 82, 87, 722, 8937, 9202, 10562, 10679, 11557, 11575, 11637 y 11656 en IPsec y VPN del bloque 48 de ITIC Academy. [RFC 4301](https://datatracker.ietf.org/doc/html/rfc4301), [RFC 4302](https://datatracker.ietf.org/doc/html/rfc4302), [RFC 4303](https://datatracker.ietf.org/doc/html/rfc4303), [RFC 7296](https://datatracker.ietf.org/doc/html/rfc7296) y [RFC 3193](https://datatracker.ietf.org/doc/html/rfc3193).

@@ -3346,9 +3346,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Protección en la capa IP y modos de transporte y túnel."
       },
       "etiquetas": [
         "IPsec",
@@ -3549,9 +3549,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Protección en la capa IP y modos de transporte y túnel."
       },
       "etiquetas": [
         "IPsec",
@@ -29140,9 +29140,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Protección en la capa IP y modos de transporte y túnel."
       },
       "etiquetas": [
         "IPsec",
@@ -468696,9 +468696,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Autenticación de mensajes y servicios de AH y ESP."
       },
       "etiquetas": [
         "HMAC"
@@ -478906,9 +478906,9 @@
           "A1-125"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Negociación de asociaciones de seguridad mediante IKE."
       },
       "etiquetas": [
         "RFC 7296, introducción"
@@ -529188,9 +529188,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Autenticación de mensajes y servicios de AH y ESP."
       },
       "etiquetas": [],
       "revision": {
@@ -533375,9 +533375,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Autenticación de mensajes y servicios de AH y ESP."
       },
       "etiquetas": [],
       "revision": {
@@ -565264,9 +565264,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Protección en la capa IP y modos de transporte y túnel."
       },
       "etiquetas": [],
       "revision": {
@@ -565941,9 +565941,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Negociación de asociaciones de seguridad mediante IKE."
       },
       "etiquetas": [],
       "revision": {
@@ -568184,9 +568184,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Confidencialidad de L2TP mediante ESP."
       },
       "etiquetas": [],
       "revision": {
@@ -568869,9 +568869,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 48,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 48, Seguridad en redes y en el nivel de aplicación. IPsec y VPN. Autenticación de mensajes y servicios de AH y ESP."
       },
       "etiquetas": [],
       "revision": {
