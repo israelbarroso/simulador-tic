@@ -220554,12 +220554,12 @@
       "id": 4368,
       "bloque": 0,
       "tema": 0,
-      "texto": "Con respecto a los sistemas de videoconferencia. Señale la respuesta incorrecta:",
+      "texto": "En un webinar de Zoom Webinars Plus, ¿qué afirmación sobre los roles de participación es incorrecta?",
       "opciones": [
-        "Dependiendo del tipo de red sobre la que viaja la información, encontramos videoconferencia sobre redes IP, sistema más empleado para la realización de videoconferencias.",
-        "Hay varias formas de establecer una videoconferencia: con aplicaciones de escritorio o con sistemas de videoconferencia de tipo profesional.",
-        "En función del número de sitios participantes, hay videconferencias punto a punto y videconferencias mutipunto.",
-        "En las videoconferencias de tipo presentación todos los sitios intervienen al mismo nivel y pueden intercalarse intervenciones de unos o de otros de forma espontánea."
+        "El anfitrión controla la vista de los asistentes.",
+        "Los panelistas pueden utilizar vídeo y compartir pantalla.",
+        "El anfitrión puede habilitar la intervención oral de un asistente.",
+        "Todos los asistentes pueden intervenir espontáneamente con los mismos permisos que los panelistas."
       ],
       "respuesta_correcta": 3,
       "comentarios": "Las reglas de participación dependen de los roles y permisos definidos por el anfitrión. Zoom describe asistentes en modo de solo visualización y permite que el anfitrión habilite que hablen o los convierta en panelistas; no participan todos automáticamente con idénticos permisos. La pregunta se limita a Zoom Webinar para no universalizar una taxonomía de modos que depende de cada plataforma. Clave D.",
@@ -220570,9 +220570,9 @@
         "A2": [
           "A2-IV-16"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 50,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 50, Videoconferencia, Single Sign-On y herramientas colaborativas, edición 2026."
       },
       "etiquetas": [
         "videoconferencia",
@@ -524848,9 +524848,9 @@
         "A2": [
           "A2-IV-16"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 50,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 50, Videoconferencia, Single Sign-On y herramientas colaborativas, edición 2026."
       },
       "etiquetas": [],
       "revision": {
