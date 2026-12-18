@@ -33591,9 +33591,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Representación del conocimiento y ontologías. Inferencia de pertenencia a una superclase mediante RDF Schema."
       },
       "etiquetas": [
         "redes semánticas",
@@ -44402,9 +44402,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Representación del conocimiento y ontologías. Expresividad de OWL para definir ontologías."
       },
       "etiquetas": [
         "Web Semántica",
@@ -400882,9 +400882,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Representación del conocimiento y ontologías. Encaje general de Protégé como editor de ontologías OWL."
       },
       "etiquetas": [
         "ontologías",
