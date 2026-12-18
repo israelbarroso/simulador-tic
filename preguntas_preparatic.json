@@ -446703,9 +446703,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma. Encaje en criptografía de clave pública. Par de claves pública y privada."
       },
       "etiquetas": [
         "RSA",
@@ -491836,9 +491836,9 @@
           "A1-80"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma. Encaje en criptografía de clave pública. Factorización del módulo RSA."
       },
       "etiquetas": [
         "RSA"
@@ -514371,9 +514371,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma. Encaje en criptografía de clave pública. RSA como algoritmo asimétrico."
       },
       "etiquetas": [],
       "revision": {
@@ -577614,9 +577614,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 36,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 36, Seguridad, criptografía, identificación y firma. Encaje en criptografía de clave pública. Cifrado RSA-OAEP con la clave pública del destinatario."
       },
       "etiquetas": [],
       "revision": {
