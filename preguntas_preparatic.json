@@ -27921,9 +27921,9 @@
           "A1-74"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Cuadrícula de celdas del modelo ráster."
       },
       "etiquetas": [
         "SIG",
@@ -484436,9 +484436,9 @@
           "A1-74"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Superposición y zonas de influencia en análisis vectorial."
       },
       "etiquetas": [
         "SIG"
@@ -485787,9 +485787,9 @@
           "A1-74"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Red irregular de triángulos para modelar superficies."
       },
       "etiquetas": [
         "SIG"
@@ -505328,9 +505328,9 @@
         "A2": [
           "A2-II-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Geometría como forma y posición de la entidad."
       },
       "etiquetas": [],
       "revision": {
@@ -514774,9 +514774,9 @@
           "A1-74"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Encaje general de la suma de dos capas ráster en QGIS."
       },
       "etiquetas": [],
       "revision": {
@@ -516600,9 +516600,9 @@
           "A1-74"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Puntos, líneas y polígonos como geometrías vectoriales."
       },
       "etiquetas": [],
       "revision": {
@@ -516635,9 +516635,9 @@
           "A1-74"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Coordenadas vectoriales y cuadrícula de elevaciones."
       },
       "etiquetas": [],
       "revision": {
@@ -527337,9 +527337,9 @@
           "A1-74"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 33,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Retícula regular del modelo ráster."
       },
       "etiquetas": [],
       "revision": {

@@ -198,9 +198,9 @@
             "A1-74"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 33,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Puntos, líneas y polígonos como geometrías vectoriales."
         },
         "etiquetas": [],
         "revision": {
@@ -250,9 +250,9 @@
             "A1-74"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 33,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 33, E-learning y Sistemas de Información Geográfica. Modelos vectorial y ráster. Coordenadas vectoriales y cuadrícula de elevaciones."
         },
         "etiquetas": [],
         "revision": {
