@@ -329,15 +329,15 @@
         "id": 4370,
         "bloque": 0,
         "tema": 0,
-        "texto": "Uno de los grandes tipos en los que se puede clasificar la arquitectura de un SSO es la Arquitectura compuesta o federación, en la que se pueden utilizar distintos tipos de autenticación. Señale la respuesta incorrecta:",
+        "texto": "En Kerberos V5, ¿cómo usa el cliente un ticket de concesión de tickets (TGT) todavía válido para acceder a otro servicio?",
         "opciones": [
-          "Autenticación basada en vales (tokens), con criptografía simétrica.",
-          "Autenticación basada en PKI's, con criptografía asimétrica.",
-          "Autenticación múltiple mediante cacheo en cliente.",
-          "Autenticación múltiple mediante cacheo en servidor, utilizada por ejemplo en Kerberos."
+          "Presenta el TGT al servidor de aplicaciones como ticket de servicio.",
+          "Reenvía la contraseña del usuario a cada servidor de aplicaciones.",
+          "Solicita al servidor de aplicaciones que emita un TGT nuevo.",
+          "Presenta el TGT al servidor de concesión de tickets para obtener un ticket del servicio solicitado."
         ],
         "respuesta_correcta": 3,
-        "comentarios": "Kerberos se basa en tickets emitidos por el KDC; el cliente almacena el TGT y puede solicitar tickets específicos de servicios sin enviar la contraseña a cada servicio. RFC 4120 describe el protocolo y la documentación MIT/Microsoft confirma la caché del cliente. La opción D es falsa. Clave D.",
+        "comentarios": "El cliente puede conservar el TGT en su caché de credenciales. Para acceder a otro servicio lo presenta al servidor de concesión de tickets (TGS) con un autenticador y solicita un ticket para ese servicio. A continuación presenta el ticket de servicio al servidor de aplicaciones.",
         "clasificacion": {
           "A1": [
             "A1-80",
@@ -346,9 +346,9 @@
           "A2": [
             "A2-IV-12"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 50,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 50, Videoconferencia, Single Sign-On y herramientas colaborativas, edición 2026. Inicio de sesión único mediante tickets."
         },
         "etiquetas": [
           "SSO",
@@ -391,7 +391,7 @@
               "referencia": "Convocatoria A2 GSI 2025, anexo IX, tema IV-12: autenticación y protocolos seguros en redes."
             }
           ],
-          "observaciones": "Kerberos se basa en tickets emitidos por el KDC; el cliente almacena el TGT y puede solicitar tickets específicos de servicios sin enviar la contraseña a cada servicio. RFC 4120 describe el protocolo y la documentación MIT/Microsoft confirma la caché del cliente. La opción D es falsa. Clave D."
+          "observaciones": "El cliente puede conservar el TGT en su caché de credenciales. Para acceder a otro servicio lo presenta al servidor de concesión de tickets (TGS) con un autenticador y solicita un ticket para ese servicio. A continuación presenta el ticket de servicio al servidor de aplicaciones."
         }
       }
     }
