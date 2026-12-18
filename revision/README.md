@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.995 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.990 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27103,3 +27103,5 @@ Se registró el encaje general de las preguntas 5066, 8770, 9602, 9624 y 11356 s
 Se registró el encaje general de las preguntas 472, 9676, 9774, 9882 y 11651 sobre H.323 e IMS en las comunicaciones convergentes del bloque 43 de ITIC Academy. [UIT-T H.323](https://www.itu.int/rec/T-REC-H.323/en), [H.235.0](https://www.itu.int/rec/T-REC-H.235.0/en), [H.245](https://www.itu.int/rec/T-REC-H.245/en) y [3GPP TS 23.228, IMS](https://www.3gpp.org/dynareport/23228.htm).
 
 Se registró el encaje general de las preguntas 8962 y 10168 en modelos de datos del bloque 29 de ITIC Academy. La jerarquía física y lógica de segmentos se contrastó con la [documentación de IBM IMS](https://www.ibm.com/docs/en/ims/15.5.0?topic=database-hierarchy-examples).
+
+Se registró el encaje de las preguntas 9530, 9760, 10472, 11413 y 11476 en bases NoSQL del bloque 29 de ITIC Academy. [Arquitectura de Apache Cassandra](https://cassandra.apache.org/doc/latest/cassandra/architecture/overview.html) y documentación de MongoDB sobre [documentos BSON](https://www.mongodb.com/docs/manual/core/document/), [transacciones](https://www.mongodb.com/docs/manual/core/transactions/) y [sharding](https://www.mongodb.com/docs/manual/sharding/).

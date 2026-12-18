@@ -491310,9 +491310,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en bases NoSQL. Encaje general de Apache Cassandra como base NoSQL distribuida."
       },
       "etiquetas": [
         "Apache Cassandra"
@@ -499972,9 +499972,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en bases NoSQL. Transacciones ACID multidocumento de MongoDB."
       },
       "etiquetas": [],
       "revision": {
@@ -525963,9 +525963,9 @@
         "A2": [
           "A2-III-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en bases NoSQL. BSON como formato de los documentos de MongoDB."
       },
       "etiquetas": [],
       "revision": {
@@ -559985,9 +559985,9 @@
         "A2": [
           "A2-II-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en bases NoSQL. El documento BSON como unidad de datos de MongoDB."
       },
       "etiquetas": [],
       "revision": {
@@ -562303,9 +562303,9 @@
         "A2": [
           "A2-II-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Encaje en bases NoSQL. Particionado horizontal mediante sharding en MongoDB."
       },
       "etiquetas": [],
       "revision": {
