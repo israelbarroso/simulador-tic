@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.861 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.854 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27155,3 +27155,5 @@ Se registró el encaje de 238, 1421 y 10343 sobre SAML en federación de identid
 Se registró el encaje general de 873, 5053 y 11399 sobre OAuth 2.0 y OpenID Connect en identidad y acceso del bloque 50 de ITIC Academy. [RFC 6749](https://www.rfc-editor.org/rfc/rfc6749.html) y [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html).
 
 Se registró el encaje de 64, 831, 7646, 8596, 8832, 9195, 9437, 9974, 10334, 11291, 11647 y 11685 en LDAP del bloque 43 de ITIC Academy. [RFC 4511](https://datatracker.ietf.org/doc/html/rfc4511), [RFC 4512](https://datatracker.ietf.org/doc/html/rfc4512), [RFC 4514](https://datatracker.ietf.org/doc/html/rfc4514) y [RFC 2849](https://datatracker.ietf.org/doc/html/rfc2849).
+
+Se registró el encaje de 4364, 5086, 5343, 8773, 9186, 10302 y 10975 en servicios de directorio del bloque 43 de ITIC Academy. [RFC 4511](https://datatracker.ietf.org/doc/html/rfc4511), [UIT-T X.500](https://www.itu.int/rec/T-REC-X.500/en), [X.501](https://www.itu.int/rec/T-REC-X.501/en) y [X.519](https://www.itu.int/rec/T-REC-X.519/en).

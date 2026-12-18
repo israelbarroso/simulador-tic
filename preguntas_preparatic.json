@@ -220326,9 +220326,9 @@
           "A1-80"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. Servicios de directorio LDAP y X.500. Distinción entre la especificación LDAP y los productos que la implementan."
       },
       "etiquetas": [
         "LDAP",
@@ -259211,9 +259211,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. Servicios de directorio LDAP y X.500. Servicio de directorio distribuido."
       },
       "etiquetas": [
         "X.500",
@@ -274017,9 +274017,9 @@
           "A1-80"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. Servicios de directorio LDAP y X.500. Acceso DAP entre DUA y DSA."
       },
       "etiquetas": [
         "X.500",
@@ -462312,9 +462312,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. Servicios de directorio LDAP y X.500. Acceso DAP entre DUA y DSA."
       },
       "etiquetas": [
         "X.500",
@@ -478298,9 +478298,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. Servicios de directorio LDAP y X.500. Consulta de entradas y atributos."
       },
       "etiquetas": [
         "UIT-T X.500, conceptos y servicios del directorio"
@@ -519820,9 +519820,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. Servicios de directorio LDAP y X.500. Árbol de información DIT."
       },
       "etiquetas": [],
       "revision": {
@@ -544100,9 +544100,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos, edición 2026.1. Servicios de directorio LDAP y X.500. Gestión de enlaces operativos mediante DOP."
       },
       "etiquetas": [],
       "revision": {
