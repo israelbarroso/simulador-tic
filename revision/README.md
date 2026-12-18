@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.990 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.987 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27105,3 +27105,5 @@ Se registró el encaje general de las preguntas 472, 9676, 9774, 9882 y 11651 so
 Se registró el encaje general de las preguntas 8962 y 10168 en modelos de datos del bloque 29 de ITIC Academy. La jerarquía física y lógica de segmentos se contrastó con la [documentación de IBM IMS](https://www.ibm.com/docs/en/ims/15.5.0?topic=database-hierarchy-examples).
 
 Se registró el encaje de las preguntas 9530, 9760, 10472, 11413 y 11476 en bases NoSQL del bloque 29 de ITIC Academy. [Arquitectura de Apache Cassandra](https://cassandra.apache.org/doc/latest/cassandra/architecture/overview.html) y documentación de MongoDB sobre [documentos BSON](https://www.mongodb.com/docs/manual/core/document/), [transacciones](https://www.mongodb.com/docs/manual/core/transactions/) y [sharding](https://www.mongodb.com/docs/manual/sharding/).
+
+Se registró el encaje de las preguntas 7562, 8349 y 9750 en los modelos NoSQL del bloque 29 de ITIC Academy. [Documentos de MongoDB](https://www.mongodb.com/docs/manual/core/document/), [tipos de datos de Redis](https://redis.io/docs/latest/develop/data-types/) y [conceptos de grafos de Neo4j](https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/).

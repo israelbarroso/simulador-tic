@@ -400698,9 +400698,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Modelos NoSQL. MongoDB como gestor documental."
       },
       "etiquetas": [
         "bases de datos",
@@ -445685,9 +445685,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Modelos NoSQL. Encaje general de Redis en el modelo clave-valor."
       },
       "etiquetas": [
         "NoSQL",
@@ -499608,9 +499608,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 29,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos, versión 2026.1. Modelos NoSQL. Encaje general de Neo4j en el modelo orientado a grafos."
       },
       "etiquetas": [],
       "revision": {
