@@ -7858,9 +7858,9 @@
           "A1-84"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 37,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 37, Imágenes, OCR, biometría y gestión de contenidos, versión 2026.1, §12. Encaje general en protección de plantillas biométricas revocables."
       },
       "etiquetas": [
         "biometria-cancelable"
