@@ -42887,9 +42887,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Encaje general en redes neuronales. Normalización de logits mediante softmax."
       },
       "etiquetas": [
         "deep learning",
@@ -42949,9 +42949,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Encaje general en redes neuronales. Unidades computacionales interconectadas."
       },
       "etiquetas": [
         "redes neuronales artificiales",
@@ -43428,9 +43428,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Encaje general en redes neuronales. El perceptrón de Rosenblatt de 1957."
       },
       "etiquetas": [
         "perceptrón",
@@ -45385,9 +45385,9 @@
         "A2": [
           "A2-III-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Encaje general en redes neuronales. Capas de entrada, ocultas y de salida."
       },
       "etiquetas": [
         "redes neuronales",
@@ -453684,9 +453684,9 @@
           "A1-70"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 32,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 32, IA y Ciencia de Datos. Encaje general en redes neuronales. El perceptrón como modelo neuronal."
       },
       "etiquetas": [
         "perceptrón"

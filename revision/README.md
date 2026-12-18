@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.920 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.915 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27127,3 +27127,5 @@ Se registró el encaje de las preguntas 822, 1034 y 7565 en representación del 
 Se registró el encaje de las preguntas 821, 8555, 9535, 10097, 11524 y 11721 en el bloque 32 de ITIC Academy. El apartado de RDF también da encaje temático a las consultas SPARQL y a los datos enlazados. [RDF 1.1](https://www.w3.org/TR/rdf11-concepts/), [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/), [SPARQL 1.1](https://www.w3.org/TR/sparql11-query/) y [buenas prácticas de datos enlazados](https://www.w3.org/TR/ld-bp/).
 
 Se registró el encaje de las preguntas 186 y 1032 en los apartados de búsqueda adversarial y coordinación multiagente del bloque 32 de ITIC Academy. [UC Berkeley, minimax](https://inst.eecs.berkeley.edu/~cs188/textbook/games/minimax.html) y [Michael Wooldridge, sistemas multiagente](https://www.cs.ox.ac.uk/people/michael.wooldridge/teaching/agents/).
+
+Se registró el encaje general de las preguntas 1008, 1009, 1017, 1051 y 8553 sobre redes neuronales en el bloque 32 de ITIC Academy. Las fuentes específicas figuran en las fichas. [Portada del informe original del perceptrón reproducida por Brown University](https://cs.brown.edu/courses/cs016/static/files/lectures/slides/22_neural_networks.pdf#page=14).
