@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.885 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.880 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27145,3 +27145,5 @@ Se registró el encaje general de las preguntas 629 y 12024 sobre PDF/A en gesti
 Se registró el encaje de la pregunta 644 en gestión documental del bloque 50 de ITIC Academy. El apartado 2.4 del tema de Gestión Documental describe el tesauro como vocabulario controlado. [NISO, ISO 25964](https://www.niso.org/standards-committees/iso-25964).
 
 Se registró el encaje de 4368 y 10441 en videoconferencia del bloque 50 de ITIC Academy. Se ajustó el enunciado de 4368 a Zoom Webinars Plus para hacerlo coherente con la explicación de los permisos de participación. [Roles de Zoom Webinars Plus](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058175) y [UIT-T H.323](https://www.itu.int/rec/T-REC-H.323/en).
+
+Se registró el encaje de 725, 5025, 9875, 10270 y 10825 en inicio de sesión único del bloque 50 de ITIC Academy. La pregunta 4370 queda pendiente de aclaración por su taxonomía y la atribución a Kerberos. [RFC 4120](https://datatracker.ietf.org/doc/html/rfc4120).

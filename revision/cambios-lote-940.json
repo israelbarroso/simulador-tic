@@ -313,9 +313,9 @@
           "A2": [
             "A2-IV-12"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 50,
           "estado": "revisada",
-          "nota": "Correspondencia temática con seguridad de redes (A1-125), SSO/gestión de identidades (A1-131) y A2-IV-12. ITIC Academy, bloques 48 y 50, actualización 2026; cotejo curricular, no fuente técnica primaria."
+          "nota": "ITIC Academy, bloque 50, Videoconferencia, Single Sign-On y herramientas colaborativas, edición 2026. Tickets de servicio en Kerberos."
         },
         "etiquetas": [
           "Kerberos",
