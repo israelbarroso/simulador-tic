@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.895 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.891 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27135,3 +27135,5 @@ Se registró el encaje de las preguntas 9569, 10169, 10564, 11489 y 12011 en INS
 Se registró el encaje de las preguntas 693, 9348, 9384, 9906, 10164, 10214, 10215 y 10510 en los modelos ráster y vectorial del bloque 33 de ITIC Academy. Las referencias concretas de cada respuesta figuran en las fichas. [Documentación de QGIS sobre interpolación TIN](https://docs.qgis.org/testing/en/docs/user_manual/processing_algs/qgis/interpolation.html#tin-interpolation).
 
 Se registró el encaje de las preguntas 78, 5100, 9226, 9229, 9235, 9239 y 9242 sobre Moodle, SCORM y ADL en el bloque 33 de ITIC Academy. Las referencias concretas se conservan en las fichas. [ADL, entorno de ejecución de SCORM 2004](https://lms.technology/for/scorm/2004/2nd_edition/standards/SCORM_RunTimeEnv.pdf#page=17).
+
+Se registró el encaje de las preguntas 8605, 8654, 11708 y 12001 sobre imagen ráster y OCR en el bloque 37 de ITIC Academy. [W3C, especificación PNG](https://www.w3.org/TR/png-3/) y [documentación de Tesseract OCR](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage).
