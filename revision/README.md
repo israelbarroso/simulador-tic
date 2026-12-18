@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.953 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.952 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27111,3 +27111,5 @@ Se registró el encaje de las preguntas 7562, 8349 y 9750 en los modelos NoSQL d
 Se registró el encaje de 23 preguntas sobre OLAP y data marts en el bloque 34 de ITIC Academy. Preguntas 402, 403, 826, 6576, 7684, 8342, 8344, 9002, 9317, 9626, 9665, 9762, 10016, 10167, 10360, 10480, 10681, 10961, 10984, 11804, 11940, 12000, 12040. Los detalles de cada respuesta se apoyan en las fuentes de sus fichas. [Microsoft, modos de almacenamiento de Analysis Services](https://learn.microsoft.com/en-us/analysis-services/multidimensional-models-olap-logical-cube-objects/partitions-partition-storage-modes-and-processing).
 
 Se registró el encaje de las preguntas 406, 694, 5554, 8375, 8811, 8996, 9841, 10304, 10332, 11312 y 12030 en el bloque 34 de ITIC Academy. Tratan las características de los almacenes de datos, su actualización mediante ETL y el esquema en estrella. [Oracle, conceptos de almacenes de datos](https://docs.oracle.com/en/database/oracle/oracle-database/26/dwhsg/introduction-data-warehouse-concepts.html).
+
+Se registró el encaje de la pregunta 9249 en el apartado de Hadoop del bloque 34 de ITIC Academy. La separación entre gestión de recursos y gestión de cada aplicación se contrastó con la [documentación de Apache Hadoop YARN](https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/YARN.html).

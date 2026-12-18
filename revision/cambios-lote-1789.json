@@ -198,9 +198,9 @@
         "clasificacion": {
           "A1": [],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 34,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data, §5.2. Encaje en Hadoop y gestión de recursos mediante YARN."
         },
         "etiquetas": [
           "Apache Hadoop 2.2, YARN Architecture"
