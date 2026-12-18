@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.888 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.887 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27141,3 +27141,5 @@ Se registró el encaje de las preguntas 8605, 8654, 11708 y 12001 sobre imagen r
 Se registró el encaje general de la pregunta 195 en biometría del bloque 37 de ITIC Academy. [Estudio de IBM Research sobre plantillas biométricas revocables](https://research.ibm.com/publications/cancelable-biometrics-a-case-study-in-fingerprints).
 
 Se registró el encaje general de las preguntas 629 y 12024 sobre PDF/A en gestión documental y preservación del bloque 50 de ITIC Academy. [ISO 19005-1:2005](https://www.iso.org/standard/38920.html).
+
+Se registró el encaje de la pregunta 644 en gestión documental del bloque 50 de ITIC Academy. El apartado 2.4 del tema de Gestión Documental describe el tesauro como vocabulario controlado. [NISO, ISO 25964](https://www.niso.org/standards-committees/iso-25964).
