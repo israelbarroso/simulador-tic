@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.951 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.942 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27115,3 +27115,5 @@ Se registró el encaje de las preguntas 406, 694, 5554, 8375, 8811, 8996, 9841, 
 Se registró el encaje de la pregunta 9249 en el apartado de Hadoop del bloque 34 de ITIC Academy. La separación entre gestión de recursos y gestión de cada aplicación se contrastó con la [documentación de Apache Hadoop YARN](https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/YARN.html).
 
 Se registró el bloque 34 de ITIC Academy en la pregunta 7644, cuyo cotejo previo en Drive situó Kafka en el ecosistema de procesamiento de eventos. La [propuesta original de Apache Kafka](https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/110694180/KafkaProposal) documenta el uso de Scala.
+
+Se registró el encaje de las preguntas 404, 4675, 9245, 9248, 9253, 9256, 9262, 9264 y 9265 en minería de datos del bloque 34 de ITIC Academy. Las referencias de cada respuesta figuran en sus fichas. [Quinlan, inducción de árboles de decisión](https://www.seas.upenn.edu/~cis520/papers/quinlan.pdf).

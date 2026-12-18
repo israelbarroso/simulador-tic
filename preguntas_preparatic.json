@@ -16296,9 +16296,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. ID3 como algoritmo de inducción de árboles de decisión."
       },
       "etiquetas": [
         "ID3",
@@ -235440,9 +235440,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. Descubrimiento algorítmico de patrones como etapa de KDD."
       },
       "etiquetas": [
         "minería de datos",
@@ -480517,9 +480517,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. Evaluación de predicciones con datos reservados."
       },
       "etiquetas": [
         "Oracle Data Mining Concepts, capítulo 3"
@@ -480630,9 +480630,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. Descubrimiento algorítmico de patrones o relaciones."
       },
       "etiquetas": [
         "Oracle, Data Mining Basics"
@@ -480825,9 +480825,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. Reglas de asociación en cestas de compra."
       },
       "etiquetas": [
         "minería de datos"
@@ -480938,9 +480938,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. Asociación, clasificación, estimación y agrupamiento."
       },
       "etiquetas": [
         "minería de datos"
@@ -481178,9 +481178,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. Búsqueda de estructura sin variable objetivo conocida."
       },
       "etiquetas": [
         "aprendizaje no supervisado"
@@ -481252,9 +481252,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. Anomalías, clasificación y asociaciones."
       },
       "etiquetas": [
         "minería de datos"
@@ -481289,9 +481289,9 @@
         "A2": [
           "A2-III-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 34,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 34, Business Intelligence y Big Data. Encaje en minería de datos. Detección no supervisada de anomalías en transacciones sin etiquetas."
       },
       "etiquetas": [
         "detección de anomalías"
