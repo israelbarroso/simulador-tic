@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.942 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.937 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27117,3 +27117,5 @@ Se registró el encaje de la pregunta 9249 en el apartado de Hadoop del bloque 3
 Se registró el bloque 34 de ITIC Academy en la pregunta 7644, cuyo cotejo previo en Drive situó Kafka en el ecosistema de procesamiento de eventos. La [propuesta original de Apache Kafka](https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/110694180/KafkaProposal) documenta el uso de Scala.
 
 Se registró el encaje de las preguntas 404, 4675, 9245, 9248, 9253, 9256, 9262, 9264 y 9265 en minería de datos del bloque 34 de ITIC Academy. Las referencias de cada respuesta figuran en sus fichas. [Quinlan, inducción de árboles de decisión](https://www.seas.upenn.edu/~cis520/papers/quinlan.pdf).
+
+Se registró el encaje de las preguntas 1011, 1021, 1033, 1052 y 10213 en aprendizaje automático del bloque 32 de ITIC Academy. [Barto y Sutton, aprendizaje por refuerzo](https://all.cs.umass.edu/pubs/1997/barto_s_97.pdf), [scikit-learn](https://scikit-learn.org/stable/) y [TensorFlow](https://www.tensorflow.org/overview).
