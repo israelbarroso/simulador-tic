@@ -4930,9 +4930,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8.1. Capacidad útil teórica de RAID 5."
       },
       "etiquetas": [
         "RAID-5"
@@ -6894,9 +6894,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8.1. Espejado de datos en RAID 1."
       },
       "etiquetas": [
         "RAID-1"
@@ -15212,9 +15212,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8.1. Distribución sin redundancia en RAID 0."
       },
       "etiquetas": [
         "RAID",
@@ -463649,9 +463649,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8.1. Distribución sin redundancia en RAID 0."
       },
       "etiquetas": [
         "RAID 0"
@@ -486987,9 +486987,9 @@
           "A1-56"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8.1. Implementación de RAID mediante software o hardware."
       },
       "etiquetas": [
         "RAID"

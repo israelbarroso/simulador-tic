@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.825 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.820 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27167,3 +27167,5 @@ Se registró el encaje de 9418, 10088, 10918, 11295, 11899 y 11912 en AES y cifr
 Se registró el encaje de 8374, 9544, 10153 y 11898 en criptografía de clave pública del bloque 36 de ITIC Academy. [RFC 8017, claves RSA y RSA-OAEP](https://datatracker.ietf.org/doc/html/rfc8017).
 
 Se registró el encaje de la pregunta 11555 en TLS del bloque 48. El enunciado se refiere al transporte de claves RSA de TLS 1.2. [RFC 5246, §7.4.7.1](https://datatracker.ietf.org/doc/html/rfc5246#section-7.4.7.1).
+
+Se registró el encaje de 121, 171, 377, 8807 y 9416 en RAID del bloque 26 de ITIC Academy. [IBM, niveles RAID](https://www.ibm.com/docs/en/power6?topic=arrays-raid-level-summary).
