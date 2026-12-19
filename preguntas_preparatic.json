@@ -19337,9 +19337,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en sistemas de archivos. Metadatos globales del superbloque ext4."
       },
       "etiquetas": [
         "ext4"
@@ -20056,9 +20056,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en sistemas de archivos. Metadatos del archivo en el inodo."
       },
       "etiquetas": [
         "inodo",
@@ -21746,9 +21746,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en sistemas de archivos. Correspondencia entre nombres y números de inodo."
       },
       "etiquetas": [
         "ext4",
@@ -23001,9 +23001,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en sistemas de archivos. Extents para representar bloques contiguos."
       },
       "etiquetas": [
         "ext4",
@@ -447020,9 +447020,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en sistemas de archivos. Encaje general. Límite de volumen NTFS para clústeres de 2 MiB."
       },
       "etiquetas": [
         "NTFS",
@@ -492825,9 +492825,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en sistemas de archivos. Atributo $DATA de NTFS."
       },
       "etiquetas": [
         "NTFS"
