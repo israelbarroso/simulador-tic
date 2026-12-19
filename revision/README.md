@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.826 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.825 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27165,3 +27165,5 @@ Se registró el encaje de 7688, 9822, 10309, 10880, 10913, 11030 y 11905 en prot
 Se registró el encaje de 9418, 10088, 10918, 11295, 11899 y 11912 en AES y cifrado simétrico del bloque 36 de ITIC Academy. [NIST FIPS 197](https://csrc.nist.gov/pubs/fips/197/final) y [NIST SP 800-57 Parte 1 Rev. 5](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final).
 
 Se registró el encaje de 8374, 9544, 10153 y 11898 en criptografía de clave pública del bloque 36 de ITIC Academy. [RFC 8017, claves RSA y RSA-OAEP](https://datatracker.ietf.org/doc/html/rfc8017).
+
+Se registró el encaje de la pregunta 11555 en TLS del bloque 48. El enunciado se refiere al transporte de claves RSA de TLS 1.2. [RFC 5246, §7.4.7.1](https://datatracker.ietf.org/doc/html/rfc5246#section-7.4.7.1).
