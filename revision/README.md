@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.819 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.814 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27171,3 +27171,5 @@ Se registró el encaje de la pregunta 11555 en TLS del bloque 48. El enunciado s
 Se registró el encaje de 121, 171, 377, 8807 y 9416 en RAID del bloque 26 de ITIC Academy. [IBM, niveles RAID](https://www.ibm.com/docs/en/power6?topic=arrays-raid-level-summary).
 
 Se registró el encaje de la pregunta 9851 en el apartado de iSCSI del bloque 26 de ITIC Academy. [RFC 7143, especificación consolidada de iSCSI](https://datatracker.ietf.org/doc/html/rfc7143).
+
+Se registró el encaje de 8916, 10470, 10486, 10730 y 11009 en el apartado de NVMe y Fibre Channel del bloque 26 de ITIC Academy. [Especificaciones de NVM Express](https://nvmexpress.org/SPECIFICATIONS/) y [RFC 4172, iFCP](https://datatracker.ietf.org/doc/html/rfc4172).

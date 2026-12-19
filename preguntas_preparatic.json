@@ -467882,9 +467882,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8. Transportes PCIe y de red en NVMe."
       },
       "etiquetas": [
         "NVM Express, especificación de transporte TCP"
@@ -525893,9 +525893,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8. WWPN como identificador de puerto."
       },
       "etiquetas": [],
       "revision": {
@@ -526461,9 +526461,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8. Encaje general. Control de acceso al puerto por WWN."
       },
       "etiquetas": [],
       "revision": {
@@ -535202,9 +535202,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8. Encaje general. Pasarelas iFCP sobre TCP/IP."
       },
       "etiquetas": [],
       "revision": {
@@ -545328,9 +545328,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8. HBA para conectar un servidor a la SAN Fibre Channel."
       },
       "etiquetas": [],
       "revision": {
