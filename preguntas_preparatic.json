@@ -503303,9 +503303,9 @@
         "A2": [
           "A2-II-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, versión 2026.1, §8. Transporte de SCSI sobre TCP/IP mediante iSCSI."
       },
       "etiquetas": [],
       "revision": {
