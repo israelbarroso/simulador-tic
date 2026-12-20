@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.549 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.537 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27267,3 +27267,5 @@ Se cotejaron 10685, 11061, 11134, 11591, 11592, 11626, 11738, 11926 con el bloqu
 Se cotejó 539 con UNIX/Linux en el bloque 27 de ITIC Academy, y 10300 y 11530 con protocolos de aplicación y resolución de nombres en el bloque 43. [Manual de resolv.conf](https://man7.org/linux/man-pages/man5/resolv.conf.5.html), [RFC 1123](https://www.rfc-editor.org/rfc/rfc1123) y [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022#section-4.5).
 
 Se cotejaron 175, 176, 260, 384, 500, 501, 504 y 507 con UNIX/Linux en el bloque 27 de ITIC Academy. Se comprobaron la jerarquía de archivos, los inodos, la comunicación entre procesos, los comandos y los módulos del núcleo. [FHS](https://specifications.freedesktop.org/fhs/latest-single/), [manuales de Linux](https://man7.org/linux/man-pages/), [GNU Coreutils](https://www.gnu.org/software/coreutils/manual/) y [kbuild](https://docs.kernel.org/kbuild/modules.html).
+
+Se cotejaron 490, 491, 495, 509, 516, 519, 521, 523, 524, 525, 526 y 534 con UNIX/Linux en el bloque 27 de ITIC Academy. Se comprobaron la portabilidad del núcleo, el arranque SysV, las familias UNIX, POSIX, los procesos, sus señales y el intérprete de órdenes. [Documentación del núcleo](https://docs.kernel.org/arch/index.html), [manuales de Linux](https://man7.org/linux/man-pages/), [The Open Group](https://www.opengroup.org/austin/papers/posix_faq.html) y [manual de Bash](https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html).

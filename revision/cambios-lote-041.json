@@ -39,9 +39,9 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Creación de procesos con fork."
         },
         "etiquetas": [
           "fork"
@@ -151,9 +151,9 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Espacio de nombres jerárquico del VFS."
         },
         "etiquetas": [
           "VFS",
@@ -209,9 +209,9 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Componentes del núcleo específicos de la arquitectura."
         },
         "etiquetas": [
           "kernel",
@@ -267,9 +267,9 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Límites y memoria al crear procesos."
         },
         "etiquetas": [
           "fork",
