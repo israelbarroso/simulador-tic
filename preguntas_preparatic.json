@@ -4404,9 +4404,9 @@
         "A2": [
           "A2-IV-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Habilitación, autorización y clasificación de cambios."
       },
       "etiquetas": [
         "ITIL 4",
@@ -17899,9 +17899,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Traslado de componentes a producción."
       },
       "etiquetas": [
         "ITIL-4",
@@ -39538,9 +39538,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Habilitación, autorización y clasificación de cambios."
       },
       "etiquetas": [
         "ITIL 4",
@@ -338967,9 +338967,9 @@
         "A2": [
           "A2-II-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Gestión de solicitudes predefinidas."
       },
       "etiquetas": [
         "ITIL 4",
@@ -401360,9 +401360,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Habilitación, autorización y clasificación de cambios."
       },
       "etiquetas": [
         "ITIL 4",
@@ -481954,9 +481954,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Restablecimiento del servicio tras incidencias."
       },
       "etiquetas": [
         "ITIL 4"
@@ -493593,9 +493593,9 @@
         "A2": [
           "A2-IV-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Continuidad del servicio en caso de desastre."
       },
       "etiquetas": [
         "ITIL 4"
@@ -495095,9 +495095,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Información sobre elementos de configuración y sus relaciones."
       },
       "etiquetas": [
         "ITIL 4"
@@ -505217,9 +505217,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Restablecimiento del servicio tras incidencias."
       },
       "etiquetas": [],
       "revision": {
@@ -505439,9 +505439,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Causas de incidentes y errores conocidos."
       },
       "etiquetas": [],
       "revision": {
@@ -506167,9 +506167,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Información sobre elementos de configuración y sus relaciones."
       },
       "etiquetas": [],
       "revision": {
@@ -527874,9 +527874,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Habilitación, autorización y clasificación de cambios."
       },
       "etiquetas": [],
       "revision": {
@@ -537096,9 +537096,9 @@
         "A2": [
           "A2-IV-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Prácticas de ITIL 4. Restablecimiento del servicio tras incidencias."
       },
       "etiquetas": [],
       "revision": {
