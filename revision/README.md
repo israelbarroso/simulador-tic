@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.560 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.557 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27263,3 +27263,5 @@ Se cotejaron 226, 227, 457, 460, 712, 713, 7581 y 9431 con IPv4 y protocolos aso
 Se cotejaron 8400, 8416, 8465, 9771, 9856, 10012, 10285, 10572, 10814, 11005, 11534, 11550 con el bloque 43 de ITIC Academy. Se comprobaron el direccionamiento, la difusión, la fragmentación, NAPT, ARP y DHCP. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html), [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html), [RFC 2644](https://www.rfc-editor.org/rfc/rfc2644.html), [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022.html) y [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html).
 
 Se cotejaron 10685, 11061, 11134, 11591, 11592, 11626, 11738, 11926 con el bloque 43 de ITIC Academy. Se comprobaron el reenvío de datagramas, el agente de origen en IPv4 móvil, los rangos privados y el cálculo de subredes. [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html), [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html), [RFC 1918](https://www.rfc-editor.org/rfc/rfc1918.html), [RFC 4632](https://www.rfc-editor.org/rfc/rfc4632.html) y [RFC 5944](https://www.rfc-editor.org/rfc/rfc5944.html).
+
+Se cotejó 539 con UNIX/Linux en el bloque 27 de ITIC Academy, y 10300 y 11530 con protocolos de aplicación y resolución de nombres en el bloque 43. [Manual de resolv.conf](https://man7.org/linux/man-pages/man5/resolv.conf.5.html), [RFC 1123](https://www.rfc-editor.org/rfc/rfc1123) y [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022#section-4.5).
