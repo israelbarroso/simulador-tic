@@ -742,9 +742,9 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Apartado 2.7, evitación del interbloqueo mediante el algoritmo del banquero."
         },
         "etiquetas": [
           "sistemas-operativos",
@@ -1032,9 +1032,9 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en gestión de memoria, segmentación contigua y fragmentación externa."
         },
         "etiquetas": [
           "memoria",
