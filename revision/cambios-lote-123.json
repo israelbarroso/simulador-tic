@@ -156,9 +156,9 @@
             "A1-103"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 3. Encaje general en modelos de excelencia organizativa. Referencia histórica al modelo EFQM de 2013. Resultados clave en el criterio 9."
         },
         "etiquetas": [
           "EFQM 2013",

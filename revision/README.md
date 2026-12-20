@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.702 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.699 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27215,3 +27215,5 @@ Se registró el encaje de 94, 947, 974, 7575, 10516, 10540, 10557, 10804, 10884,
 Se registró el encaje de 902, 7576, 9631, 10541, 10568 y 11104 en conceptos de servicio y mejora continua de ITIL 4 del bloque 41 de ITIC Academy. Las referencias concretas se conservan en las fichas. [PeopleCert, modelo de mejora continua](https://community.peoplecert.org/public/clubs/itil/blogs/continual-improvement-maturity-or-transformation-2026-02-04).
 
 Se registró el encaje de 99, 9670, 9740, 10196, 10677, 10728, 10762, 10768, 10770, 10777, 10778 y 10784 en el modelo EFQM del bloque 3 de ITIC Academy. Las referencias concretas de cada criterio figuran en las fichas. [EFQM, descripción del modelo](https://efqm.org/the-efqm-model/).
+
+Se registró el encaje general de 933, 8567 y 9848 en modelos de excelencia del bloque 3 de ITIC Academy. Se conserva la referencia histórica a EFQM 2013 para sus criterios y su lógica REDER. [Guía de interpretación de EFQM 2013 para las administraciones públicas](https://www.clubexcelencia.org/system/files/migrated/knowledge/documents/files/guia_de_interpretacion_modelo_efqm_aapp.pdf).
