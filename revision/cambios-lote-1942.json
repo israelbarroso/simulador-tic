@@ -92,9 +92,9 @@
           "A2": [
             "A2-IV-10"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Cálculo de difusión dirigida en una subred /23."
         },
         "etiquetas": [],
         "revision": {
