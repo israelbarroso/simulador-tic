@@ -3836,9 +3836,9 @@
           "A2-II-12",
           "A2-IV-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Actividades y función de la cadena de valor del servicio."
       },
       "etiquetas": [
         "ITIL 4",
@@ -39366,9 +39366,9 @@
         "A2": [
           "A2-IV-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Actividades y función de la cadena de valor del servicio."
       },
       "etiquetas": [
         "ITIL 4",
@@ -40838,9 +40838,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Sistema de valor del servicio y creación conjunta de valor."
       },
       "etiquetas": [
         "ITIL 4",
@@ -401474,9 +401474,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Cuatro dimensiones de la gestión de servicios."
       },
       "etiquetas": [
         "ITIL 4",
@@ -527557,9 +527557,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Sistema de valor del servicio y creación conjunta de valor."
       },
       "etiquetas": [],
       "revision": {
@@ -528399,9 +528399,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Actividades y función de la cadena de valor del servicio."
       },
       "etiquetas": [],
       "revision": {
@@ -529000,9 +529000,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Actividades y función de la cadena de valor del servicio."
       },
       "etiquetas": [],
       "revision": {
@@ -537883,9 +537883,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Cuatro dimensiones de la gestión de servicios."
       },
       "etiquetas": [],
       "revision": {
@@ -540790,9 +540790,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Flujos de valor como secuencias de actividades."
       },
       "etiquetas": [],
       "revision": {
@@ -541043,9 +541043,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Actividades y función de la cadena de valor del servicio."
       },
       "etiquetas": [],
       "revision": {
@@ -560353,9 +560353,9 @@
         "A2": [
           "A2-IV-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Sistema de valor del servicio y creación conjunta de valor."
       },
       "etiquetas": [],
       "revision": {
