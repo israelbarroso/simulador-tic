@@ -151,9 +151,9 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Sistema de archivos virtual procfs."
         },
         "etiquetas": [
           "procfs",
@@ -208,9 +208,9 @@
           "A2": [
             "A2-II-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Cuenta tradicional del superusuario."
         },
         "etiquetas": [
           "root",

@@ -23083,9 +23083,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Metacity como gestor de ventanas."
       },
       "etiquetas": [
         "Metacity",
@@ -23204,9 +23204,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Numeración histórica de ramas del núcleo."
       },
       "etiquetas": [
         "kernel",
@@ -23486,9 +23486,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Sistema de archivos virtual procfs."
       },
       "etiquetas": [
         "procfs",
@@ -23526,9 +23526,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Cuenta tradicional del superusuario."
       },
       "etiquetas": [
         "root",
@@ -23766,9 +23766,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Cambio de contraseña con passwd."
       },
       "etiquetas": [
         "passwd",
@@ -23846,9 +23846,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Familias de direcciones de sockets."
       },
       "etiquetas": [
         "Linux",
@@ -36033,9 +36033,9 @@
           "A2-II-2",
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Creación de volúmenes lógicos con LVM."
       },
       "etiquetas": [
         "Linux",
@@ -400405,9 +400405,9 @@
           "A2-II-2",
           "A2-IV-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Consulta del destino predeterminado de CUPS."
       },
       "etiquetas": [
         "UNIX",
