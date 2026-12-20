@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.757 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.744 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27205,3 +27205,5 @@ Se registró el encaje general de la pregunta 6739 en arquitectura de computador
 Se registró el encaje de 9563, 9608, 10490 y 10892 en interfaces y protocolos de almacenamiento del bloque 26 de ITIC Academy. Las referencias concretas figuran en las fichas. [SATA-IO, revisión 3.0](https://sata-io.org/sites/default/files/documents/SATA-Revision-3.0-FAQ-FINAL.pdf) y [RFC 7143, iSCSI](https://datatracker.ietf.org/doc/html/rfc7143).
 
 Se registró el encaje de 7574, 9282, 10528, 10542, 10543 y 11823 en COBIT 2019 del bloque 41 de ITIC Academy. Las referencias concretas de los objetivos figuran en las fichas. [ISACA, dominios y objetivos de COBIT 2019](https://www.isaca.org/resources/news-and-trends/industry-news/2019/employing-cobit-2019-for-enterprise-governance-strategy).
+
+Se registró el encaje de 900, 5054, 7657, 9428, 9810, 10132, 10271, 10460, 10517, 10518, 10524, 10536 y 11767 en principios guía de ITIL 4 del bloque 41 de ITIC Academy. [PeopleCert, principios guía de ITIL 4](https://www.peoplecert.org/news-and-announcements/-/media/2048efb812304872960038ec981a791a.ashx#page=15).

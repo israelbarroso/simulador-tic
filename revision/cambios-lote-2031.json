@@ -251,9 +251,9 @@
             "A1-106"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 41,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Principios guía de ITIL 4. Centrarse en el valor."
         },
         "etiquetas": [],
         "revision": {
