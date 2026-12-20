@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.791 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.787 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27187,3 +27187,5 @@ Se registró el encaje general de 520, 9113, 9121 y 11961 en UNIX y POSIX del bl
 Se registró el encaje general de la pregunta 582 en planificación de procesos del bloque 27 de ITIC Academy. [Manual de Linux, getpriority y setpriority](https://man7.org/linux/man-pages/man2/setpriority.2.html).
 
 Se registró el encaje general de la pregunta 9112 en administración de Linux del bloque 27 de ITIC Academy. Red Hat documenta el requisito de ejecutar crond para las tareas periódicas en RHEL 4. [Red Hat, guía de administración de RHEL 4, capítulo 34](https://docs.redhat.com/en/documentation/Red_Hat_Enterprise_Linux/4/html-single/System_Administration_Guide/index).
+
+Se registró el cotejo de 122, 165, 803 y 10276 con el apartado 2.2 del bloque 26 de ITIC Academy. Las preguntas tratan memoria compartida en SMP y latencia de acceso en NUMA. [IBM, multiprocesamiento simétrico](https://www.ibm.com/support/pages/node/848022) y [documentación del núcleo Linux sobre NUMA](https://docs.kernel.org/mm/numa.html).

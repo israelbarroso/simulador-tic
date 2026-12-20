@@ -4969,9 +4969,9 @@
         "A2": [
           "A2-II-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, §2.2. Arquitecturas SMP y NUMA. Memoria compartida en SMP."
       },
       "etiquetas": [
         "SMP",
@@ -6656,9 +6656,9 @@
         "A2": [
           "A2-II-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, §2.2. Arquitecturas SMP y NUMA. Recursos de memoria comunes a los procesadores."
       },
       "etiquetas": [
         "SMP",
@@ -32745,9 +32745,9 @@
         "A2": [
           "A2-II-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, §2.2. Arquitecturas SMP y NUMA. Denominación Symmetric Multiprocessing."
       },
       "etiquetas": [
         "SMP",
@@ -518874,9 +518874,9 @@
         "A2": [
           "A2-II-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, §2.2. Arquitecturas SMP y NUMA. Diferencia de latencia entre memoria local y remota en NUMA."
       },
       "etiquetas": [],
       "revision": {
