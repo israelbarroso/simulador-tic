@@ -254,9 +254,9 @@
           "A2": [
             "A2-II-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 42,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Reenvío de tramas por dirección MAC de destino."
         },
         "etiquetas": [],
         "revision": {

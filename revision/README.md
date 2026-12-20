@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.604 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.596 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27253,3 +27253,5 @@ Se cotejaron 9213, 10137, 10267, 10928, 11116 y 11796 con GSM y UMTS del bloque 
 Se cotejaron 4363, 9972, 10754, 11321 y 11523 con correo electrónico del bloque 45 de ITIC Academy. Se comprobó el acceso a buzones por IMAP, la transferencia y los reintentos por SMTP y la función de Thunderbird como cliente. [RFC 9051](https://www.rfc-editor.org/rfc/rfc9051), [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321) y [Thunderbird](https://www.thunderbird.net/en-US/about/).
 
 Se cotejaron 68, 223, 852, 4271, 7522, 7578 y 7660 con Ethernet y redes de área local del bloque 42 de ITIC Academy. Se comprobaron el reenvío de tramas, el acceso al medio y las variantes históricas de Ethernet. [Cisco, métodos de reenvío](https://www.ciscopress.com/articles/article.asp?p=3089352&seqNum=7), [IEEE 802.3](https://standards.ieee.org/ieee/802.3/12400/), [IEEE 802.3ae](https://standards.ieee.org/ieee/802.3ae/1089/) e [IEEE 802.3u](https://standards.ieee.org/ieee/802.3u/1079/).
+
+Se cotejaron 4269, 8437, 8443, 8757, 8982, 9815, 9890 y 10177 con Ethernet y redes de área local del bloque 42 de ITIC Academy. Se comprobó el direccionamiento MAC, el reenvío, el dúplex completo, la latencia y la agregación de enlaces. [RFC 9542](https://www.rfc-editor.org/rfc/rfc9542.html), [IEEE 802.3bz](https://www.ieee802.org/3/bz/), [IEEE 802.1AX](https://1.ieee802.org/tsn/802-1ax-rev/) e [IEEE TSN](https://www.ieee802.org/1/pages/tsn.html).

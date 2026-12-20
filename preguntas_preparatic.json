@@ -214931,9 +214931,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Dirección MAC de difusión."
       },
       "etiquetas": [
         "Ethernet",
@@ -449234,9 +449234,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Latencia sin garantías en Ethernet de mejor esfuerzo."
       },
       "etiquetas": [
         "Ethernet y TSN"
@@ -449468,9 +449468,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Ethernet a 2,5 y 5 Gbit/s sobre par trenzado."
       },
       "etiquetas": [
         "802.3bz"
@@ -461673,9 +461673,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Representación hexadecimal de direcciones MAC."
       },
       "etiquetas": [
         "Ethernet",
@@ -470435,9 +470435,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Transmisión simultánea en dúplex completo."
       },
       "etiquetas": [
         "Ethernet dúplex completo"
@@ -501987,9 +501987,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Trama como unidad de datos de la subcapa MAC."
       },
       "etiquetas": [],
       "revision": {
@@ -504752,9 +504752,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Reenvío de tramas por dirección MAC de destino."
       },
       "etiquetas": [],
       "revision": {
@@ -515256,9 +515256,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Agregación de enlaces mediante LACP."
       },
       "etiquetas": [],
       "revision": {
