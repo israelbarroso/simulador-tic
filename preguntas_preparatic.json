@@ -2762,9 +2762,9 @@
           "A2-II-8",
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Reenvío según la MAC de destino."
       },
       "etiquetas": [
         "OSI",
@@ -8981,9 +8981,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Ethernet conmutada en dúplex completo."
       },
       "etiquetas": [
         "Ethernet",
@@ -34993,9 +34993,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Almacenamiento y reenvío con verificación de la trama."
       },
       "etiquetas": [
         "conmutación LAN",
@@ -215045,9 +215045,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Acceso al medio compartido mediante CSMA/CD."
       },
       "etiquetas": [
         "Ethernet",
@@ -398372,9 +398372,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Introducción histórica de Ethernet a 10 Gbit/s."
       },
       "etiquetas": [
         "IEEE 802.3ae-2002",
@@ -401660,9 +401660,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Repetidores y conmutadores en el modelo OSI."
       },
       "etiquetas": [
         "hub",
@@ -406522,9 +406522,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes. Encaje general en Ethernet y redes de área local. Fast Ethernet sobre fibra óptica."
       },
       "etiquetas": [
         "100BASE-FX",
