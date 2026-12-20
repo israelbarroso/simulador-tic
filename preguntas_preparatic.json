@@ -3084,9 +3084,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en Microsoft Windows. Modo núcleo y espacio de direcciones."
       },
       "etiquetas": [
         "Windows",
@@ -7135,9 +7135,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en Microsoft Windows. Bibliotecas dinámicas y compatibilidad binaria."
       },
       "etiquetas": [
         "Windows",
@@ -259105,9 +259105,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en Microsoft Windows. Reaplicación de directivas de grupo."
       },
       "etiquetas": [
         "Windows",
@@ -344430,9 +344430,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en Microsoft Windows. Ediciones de Windows Server 2019."
       },
       "etiquetas": [
         "Windows Server 2019",
@@ -354110,9 +354110,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en Microsoft Windows. Servicios de rol en Windows Server."
       },
       "etiquetas": [
         "Windows Server",
@@ -400529,9 +400529,9 @@
           "A2-IV-6",
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en Microsoft Windows. Testigo de disco y quórum de clúster."
       },
       "etiquetas": [
         "Windows Server 2016",
@@ -457102,9 +457102,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en Microsoft Windows. Inventario y gestión con Configuration Manager."
       },
       "etiquetas": [
         "Configuration Manager"
