@@ -4445,9 +4445,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje en TCP y capa de transporte. Dirección de socket: dirección IP y puerto."
       },
       "etiquetas": [
         "TCP",
@@ -176370,9 +176370,9 @@
         "A2": [
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje en TCP y capa de transporte. Establecimiento de conexión con tres segmentos."
       },
       "etiquetas": [
         "TCP",
@@ -451324,9 +451324,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje en TCP y capa de transporte. Secuencia SYN, SYN-ACK y ACK."
       },
       "etiquetas": [
         "TCP"
@@ -504310,9 +504310,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje en TCP y capa de transporte. Número de acuse de recibo."
       },
       "etiquetas": [],
       "revision": {
@@ -512364,9 +512364,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje en TCP y capa de transporte. Conexión y flujo bidireccional."
       },
       "etiquetas": [],
       "revision": {
@@ -516978,9 +516978,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje en TCP y capa de transporte. RFC vigente de referencia para TCP."
       },
       "etiquetas": [],
       "revision": {
@@ -519865,9 +519865,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje en TCP y capa de transporte. Funciones de la capa de transporte."
       },
       "etiquetas": [],
       "revision": {
@@ -522775,9 +522775,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje en TCP y capa de transporte. Flujo fiable y ordenado de bytes."
       },
       "etiquetas": [],
       "revision": {
