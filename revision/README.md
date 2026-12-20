@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.720 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.714 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27211,3 +27211,5 @@ Se registró el encaje de 900, 5054, 7657, 9428, 9810, 10132, 10271, 10460, 1051
 Se registró el encaje de 108, 444, 951, 6481, 7573, 9283, 9590, 9629, 9903, 9909, 9929, 10525 y 10782 en las prácticas de ITIL 4 del bloque 41 de ITIC Academy. Las referencias concretas de cada práctica se conservan en las fichas. [PeopleCert, prácticas de ITIL 4](https://www.peoplecert.org/-/media/peoplecert/images/landing-pages/pink23/itil4-explained.pdf#page=6).
 
 Se registró el encaje de 94, 947, 974, 7575, 10516, 10540, 10557, 10804, 10884, 10891 y 11423 en fundamentos de ITIL 4 del bloque 41 de ITIC Academy. Las preguntas tratan la cadena y el sistema de valor, los flujos de valor y las cuatro dimensiones. [PeopleCert, cadena de valor y cuatro dimensiones](https://community.peoplecert.org/public/clubs/itil/blogs/when-each-department-has-its-own-version-of-the-truth-2026-09-14).
+
+Se registró el encaje de 902, 7576, 9631, 10541, 10568 y 11104 en conceptos de servicio y mejora continua de ITIL 4 del bloque 41 de ITIC Academy. Las referencias concretas se conservan en las fichas. [PeopleCert, modelo de mejora continua](https://community.peoplecert.org/public/clubs/itil/blogs/continual-improvement-maturity-or-transformation-2026-02-04).

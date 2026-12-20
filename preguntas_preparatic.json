@@ -37291,9 +37291,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Visión como punto de partida de la mejora continua."
       },
       "etiquetas": [
         "ITIL 4",
@@ -401531,9 +401531,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Registro de oportunidades de mejora."
       },
       "etiquetas": [
         "ITIL 4",
@@ -495169,9 +495169,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Resultado obtenido por una parte interesada."
       },
       "etiquetas": [
         "ITIL 4"
@@ -528434,9 +528434,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Garantía de cumplimiento de los requisitos acordados."
       },
       "etiquetas": [],
       "revision": {
@@ -529406,9 +529406,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Costes eliminados e impuestos por el servicio."
       },
       "etiquetas": [],
       "revision": {
@@ -548729,9 +548729,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Fundamentos de ITIL 4. Servicio como medio de cocrear valor y facilitar resultados."
       },
       "etiquetas": [],
       "revision": {
