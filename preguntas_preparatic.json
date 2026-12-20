@@ -2841,9 +2841,9 @@
           "A1-50"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 24,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 24, Organismos de normalización. Encaje general en ETSI. Publicaciones ETSI y adopción nacional UNE."
       },
       "etiquetas": [
         "ETSI",
@@ -481441,9 +481441,9 @@
           "A1-50"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 24,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 24, Organismos de normalización. Encaje general en ETSI. Categorías documentales de ETSI."
       },
       "etiquetas": [
         "ETSI"
@@ -511782,9 +511782,9 @@
           "A1-50"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 24,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 24, Organismos de normalización. Encaje general en ETSI. Clases de afiliación de ETSI."
       },
       "etiquetas": [],
       "revision": {

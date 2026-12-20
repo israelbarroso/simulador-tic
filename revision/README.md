@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.632 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.629 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27243,3 +27243,5 @@ Se cotejaron 60, 622, 3917, 9152, 9328, 9550, 9662, 9794, 9960, 10118 y 10143 co
 Se cotejaron 62, 804, 9538, 9547, 9557, 9894, 10030, 10078, 11372, 11394, 11458 y 12029 con Oracle Database en el bloque 29 de ITIC Academy. Se comprobaron copias y recuperación, almacenamiento, objetos SQL, diccionario de datos y administración. [Documentación de Oracle Database](https://docs.oracle.com/en/database/oracle/oracle-database/19/).
 
 Se cotejaron 9552, 11354 y 11393 con el modelo relacional del bloque 29 de ITIC Academy. Se corrigió el encaje A1 de 11354 y 11393 para recoger el modelo relacional. [Reglas de Codd reproducidas por Rel](https://reldb.org/c/index.php/twelve-rules/), [manual de MySQL](https://dev.mysql.com/doc/refman/8.4/en/what-is-mysql.html) y [convocatoria A1](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938).
+
+Se cotejaron 70, 9269 y 10082 con los organismos de normalización del bloque 24 de ITIC Academy. Se comprobaron los tipos de publicación de ETSI y las clases de afiliación. [Tipos de documentos](https://www.etsi.org/standards/understanding-standards/) y [clases de contribución](https://www.etsi.org/membership/contribution-classes/).
