@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.689 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.681 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27223,3 +27223,5 @@ Se registró el encaje general de 706, 8355, 8614 y 10787 en modelos de excelenc
 Se registró el encaje general de 886, 965 y 4359 en modelos de excelencia del bloque 3 de ITIC Academy. Se corrigió el nombre del criterio Estrategia en 965 y se acotó a 2013 la división entre agentes facilitadores y resultados de 4359. [Guía de interpretación de EFQM 2013](https://www.clubexcelencia.org/system/files/migrated/knowledge/documents/files/guia_de_interpretacion_modelo_efqm_aapp.pdf).
 
 Se registró el encaje general de 10776, 10780 y 10783 en modelos de excelencia del bloque 3 de ITIC Academy. Las preguntas tratan la denominación de EFQM y la herramienta REDER de la edición 2025. [Historia de EFQM](https://efqm.org/our-history/) y [guía del modelo EFQM 2025](https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/gobernanza-publica/calidad/Metodolog-as-y-Guias/Guia_modelo_EFQM_2025.pdf#page=44).
+
+Se registró el encaje de 4257, 8839, 8852, 8856, 8870, 8931, 10515 y 11984 en mejora de procesos del bloque 39 de ITIC Academy. Las preguntas tratan la finalidad de CMMI y sus niveles de madurez y capacidad. [CMMI Institute, niveles de capacidad y rendimiento](https://cmmiinstitute.com/learning/appraisals/levels).

@@ -214279,9 +214279,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Mejora del rendimiento mediante capacidades."
       },
       "etiquetas": [
         "CMMI",
@@ -464915,9 +464915,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Denominación de los niveles de madurez."
       },
       "etiquetas": [
         "CMMI",
@@ -465420,9 +465420,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Nivel de madurez 5, Optimizing."
       },
       "etiquetas": [
         "CMMI"
@@ -465576,9 +465576,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Secuencia de los niveles de madurez 1 a 5."
       },
       "etiquetas": [
         "CMMI Institute, Maturity Levels"
@@ -466122,9 +466122,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Nivel de capacidad 3, Defined."
       },
       "etiquetas": [
         "CMMI capacidad"
@@ -468470,9 +468470,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Nivel de madurez 2, Managed."
       },
       "etiquetas": [
         "CMMI"
@@ -527530,9 +527530,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Madurez de las prácticas y los procesos."
       },
       "etiquetas": [],
       "revision": {
@@ -580746,9 +580746,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Procesos comunes en el nivel de madurez 3."
       },
       "etiquetas": [],
       "revision": {
