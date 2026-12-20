@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.695 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.692 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27219,3 +27219,5 @@ Se registró el encaje de 99, 9670, 9740, 10196, 10677, 10728, 10762, 10768, 107
 Se registró el encaje general de 933, 8567 y 9848 en modelos de excelencia del bloque 3 de ITIC Academy. Se conserva la referencia histórica a EFQM 2013 para sus criterios y su lógica REDER. [Guía de interpretación de EFQM 2013 para las administraciones públicas](https://www.clubexcelencia.org/system/files/migrated/knowledge/documents/files/guia_de_interpretacion_modelo_efqm_aapp.pdf).
 
 Se registró el encaje general de 706, 8355, 8614 y 10787 en modelos de excelencia del bloque 3 de ITIC Academy. La autoevaluación, los criterios y la gestión con agilidad se refieren a EFQM 2013. [Guía de interpretación de EFQM 2013 para las administraciones públicas](https://www.clubexcelencia.org/system/files/migrated/knowledge/documents/files/guia_de_interpretacion_modelo_efqm_aapp.pdf).
+
+Se registró el encaje general de 886, 965 y 4359 en modelos de excelencia del bloque 3 de ITIC Academy. Se corrigió el nombre del criterio Estrategia en 965 y se acotó a 2013 la división entre agentes facilitadores y resultados de 4359. [Guía de interpretación de EFQM 2013](https://www.clubexcelencia.org/system/files/migrated/knowledge/documents/files/guia_de_interpretacion_modelo_efqm_aapp.pdf).

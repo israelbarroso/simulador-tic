@@ -238,7 +238,7 @@
         "id": 4359,
         "bloque": 0,
         "tema": 0,
-        "texto": "Según EFQM, ¿en qué tipos se agrupan los criterios en que se basa el modelo?",
+        "texto": "En la edición de 2013 del modelo EFQM de excelencia, ¿en qué dos grupos se organizan los nueve criterios?",
         "opciones": [
           "Agentes y resultados.",
           "Procesos, personas y resultados.",
@@ -246,15 +246,15 @@
           "Procesos y resultados."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "El modelo EFQM vigente organiza su lógica en Direction (por qué existe y qué dirección sigue la organización), Execution (cómo lleva a cabo propósito y estrategia) y Results (qué logra y qué pretende lograr). «Agentes y resultados» corresponde a formulaciones de versiones anteriores, por lo que se explicita la versión vigente para evitar mezclar modelos. No se fuerza correspondencia A2: no hay epígrafe específico equivalente en el programa GSI. Clave A.",
+        "comentarios": "La edición de 2013 agrupaba los criterios en cinco agentes facilitadores y cuatro criterios de resultados.",
         "clasificacion": {
           "A1": [
             "A1-103"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 3. Encaje general en modelos de excelencia organizativa. Referencia histórica a EFQM 2013."
         },
         "etiquetas": [
           "EFQM",
@@ -279,9 +279,13 @@
             {
               "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938",
               "referencia": "Convocatoria A1 TIC AGE 2025, anexo I, tema 103: calidad en servicios de información, modelo EFQM e ISO 9004."
+            },
+            {
+              "url": "https://www.clubexcelencia.org/system/files/migrated/knowledge/documents/files/guia_de_interpretacion_modelo_efqm_aapp.pdf",
+              "referencia": "Guía de interpretación de EFQM 2013 para las administraciones públicas, sección 2."
             }
           ],
-          "observaciones": "El modelo EFQM vigente organiza su lógica en Direction (por qué existe y qué dirección sigue la organización), Execution (cómo lleva a cabo propósito y estrategia) y Results (qué logra y qué pretende lograr). «Agentes y resultados» corresponde a formulaciones de versiones anteriores, por lo que se explicita la versión vigente para evitar mezclar modelos. No se fuerza correspondencia A2: no hay epígrafe específico equivalente en el programa GSI. Clave A."
+          "observaciones": "La edición de 2013 agrupaba los criterios en cinco agentes facilitadores y cuatro criterios de resultados."
         }
       }
     },

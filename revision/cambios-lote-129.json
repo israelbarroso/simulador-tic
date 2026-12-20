@@ -313,21 +313,21 @@
         "tema": 0,
         "texto": "En el modelo histórico EFQM 2013, ¿cuáles eran los cinco criterios agentes facilitadores?",
         "opciones": [
-          "Liderazgo; personas; política y estrategia; alianzas y recursos; procesos, productos y servicios.",
+          "Liderazgo, Personas, Estrategia, Alianzas y recursos, y Procesos, productos y servicios.",
           "Liderazgo; personas; política y estrategia; innovación y aprendizaje; procesos.",
           "Rendimiento; personas; política y estrategia; alianzas y recursos; procesos.",
           "Ninguna de las anteriores."
         ],
         "respuesta_correcta": 0,
-        "comentarios": "Se conserva la clave A como respuesta al modelo EFQM 2013, pero se explicita el año y se completa «procesos» como «procesos, productos y servicios», nombre del quinto criterio facilitador de esa edición. Se clasifica como histórica: el modelo EFQM actual se estructura en Direction, Execution y Results y no conserva la división de criterios entre agentes y resultados. El documento de academia actualizado distingue EFQM 2025 del CAF 2020, que sí mantiene cinco agentes facilitadores; por eso no se presenta la respuesta de 2013 como modelo vigente. Correspondencia A1-103; el anexo IX A2 no contiene correspondencia directa específica.",
+        "comentarios": "La guía de EFQM 2013 denomina Estrategia al criterio 2. Junto con Liderazgo, Personas, Alianzas y recursos, y Procesos, productos y servicios, completa los cinco criterios de agentes facilitadores.",
         "clasificacion": {
           "A1": [
             "A1-103"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 3. Encaje general en modelos de excelencia organizativa. Referencia histórica a EFQM 2013."
         },
         "etiquetas": [
           "EFQM 2013",
@@ -357,9 +357,13 @@
             {
               "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
               "referencia": "BOE-A-2025-26262, anexo IX: programa oficial A2 de ingreso libre; cotejo de clasificación."
+            },
+            {
+              "url": "https://www.clubexcelencia.org/system/files/migrated/knowledge/documents/files/guia_de_interpretacion_modelo_efqm_aapp.pdf",
+              "referencia": "Guía de interpretación de EFQM 2013 para las administraciones públicas, sección 2."
             }
           ],
-          "observaciones": "Se conserva la clave A como respuesta al modelo EFQM 2013, pero se explicita el año y se completa «procesos» como «procesos, productos y servicios», nombre del quinto criterio facilitador de esa edición. Se clasifica como histórica: el modelo EFQM actual se estructura en Direction, Execution y Results y no conserva la división de criterios entre agentes y resultados. El documento de academia actualizado distingue EFQM 2025 del CAF 2020, que sí mantiene cinco agentes facilitadores; por eso no se presenta la respuesta de 2013 como modelo vigente. Correspondencia A1-103; el anexo IX A2 no contiene correspondencia directa específica."
+          "observaciones": "La guía de EFQM 2013 denomina Estrategia al criterio 2. Junto con Liderazgo, Personas, Alianzas y recursos, y Procesos, productos y servicios, completa los cinco criterios de agentes facilitadores."
         }
       }
     }
