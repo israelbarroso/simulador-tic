@@ -40,9 +40,9 @@
             "A2-II-8",
             "A2-IV-10"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 43,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 43, Protocolos. Encaminamiento OSPF por estado de enlace y cálculo SPF."
         },
         "etiquetas": [
           "OSPF",

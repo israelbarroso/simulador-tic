@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.672 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.670 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27227,3 +27227,5 @@ Se registró el encaje general de 10776, 10780 y 10783 en modelos de excelencia 
 Se registró el encaje de 4257, 8839, 8852, 8856, 8870, 8931, 10515 y 11984 en mejora de procesos del bloque 39 de ITIC Academy. Las preguntas tratan la finalidad de CMMI y sus niveles de madurez y capacidad. [CMMI Institute, niveles de capacidad y rendimiento](https://cmmiinstitute.com/learning/appraisals/levels).
 
 Se registró el encaje de 442, 911, 979, 7631, 8393, 8850, 8862, 8866 y 10772 en CMMI y mejora de procesos del bloque 39 de ITIC Academy. En 8866 se precisó la distinción entre las tres dimensiones de la figura 1.1 y los procesos que las coordinan. [SEI, CMMI-DEV 1.2](https://resources.sei.cmu.edu/asset_files/TechnicalReport/2006_005_001_14771.pdf), [SEI, CMMI-DEV 1.3](https://insights.sei.cmu.edu/documents/853/2010_005_001_15287.pdf) y [CMMI Institute, tipos de evaluación](https://cmmiinstitute.com/learning/appraisals/types).
+
+Se registró el encaje de 41 y 11541 en encaminamiento del bloque 43 de ITIC Academy. Se comprobó el uso del algoritmo de Dijkstra y el encaminamiento por estado de enlace en OSPF. [RFC 2328, secciones 2 y 16.1](https://www.rfc-editor.org/rfc/rfc2328#section-16.1).
