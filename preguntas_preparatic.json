@@ -17821,9 +17821,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Constelaciones históricas de CMMI 1.3."
       },
       "etiquetas": [
         "CMMI-1.3",
@@ -37695,9 +37695,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Modelos de la suite histórica CMMI 1.3."
       },
       "etiquetas": [
         "CMMI",
@@ -41139,9 +41139,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Capacidad en la representación continua de CMMI-DEV 1.2."
       },
       "etiquetas": [
         "CMMI v1.2",
@@ -404789,9 +404789,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Encaje general en CMMI. La práctica histórica REQM SP 1.4 se comprobó en el informe oficial del SEI."
       },
       "etiquetas": [
         "CMMI-DEV v1.3",
@@ -447468,9 +447468,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Arquitectura histórica de las constelaciones."
       },
       "etiquetas": [
         "CMMI",
@@ -465342,9 +465342,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Área de desarrollo de requisitos en CMMI-DEV 1.3."
       },
       "etiquetas": [
         "CMMI-DEV 1.3"
@@ -465810,9 +465810,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Evaluación Benchmark del CMMI Institute."
       },
       "etiquetas": [
         "CMMI Institute, tipos de evaluación"
@@ -465953,12 +465953,12 @@
       "texto": "Según la introducción de CMMI-DEV 1.3, ¿qué tres dimensiones principales influyen en la mejora del trabajo de una organización?",
       "opciones": [
         "Dirección, presupuesto y auditoría.",
-        "Personas, procesos y herramientas y equipos.",
+        "Personas, procedimientos y métodos, y herramientas y equipos.",
         "Contratos, datos y proveedores.",
         "Procedimientos y organigramas."
       ],
       "respuesta_correcta": 1,
-      "comentarios": "B. El modelo destaca las personas, los procesos y las herramientas y equipos. Los procesos ayudan a integrar y coordinar esas dimensiones.",
+      "comentarios": "B. La figura 1.1 distingue personas, procedimientos y métodos, y herramientas y equipos. Los procesos de la organización coordinan esas tres dimensiones.",
       "clasificacion": {
         "A1": [
           "A1-98"
@@ -465966,9 +465966,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Dimensiones de mejora del trabajo en CMMI-DEV 1.3."
       },
       "etiquetas": [
         "CMMI"
@@ -465982,7 +465982,7 @@
             "referencia": "CMMI-DEV 1.3, capítulo 1"
           }
         ],
-        "observaciones": "B. El modelo destaca las personas, los procesos y las herramientas y equipos. Los procesos ayudan a integrar y coordinar esas dimensiones."
+        "observaciones": "B. La figura 1.1 distingue personas, procedimientos y métodos, y herramientas y equipos. Los procesos de la organización coordinan esas tres dimensiones."
       }
     },
     {
@@ -536740,9 +536740,9 @@
         "A2": [
           "A2-III-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39, Calidad. Encaje en CMMI y mejora de procesos. Áreas de proceso y líneas base en CMMI-DEV 1.3."
       },
       "etiquetas": [],
       "revision": {
