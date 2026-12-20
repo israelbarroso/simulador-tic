@@ -4205,9 +4205,9 @@
           "A2-II-3",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Comité TC39 y normalización de ECMAScript."
       },
       "etiquetas": [
         "ECMAScript",
@@ -259160,9 +259160,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Ejecución en el navegador y en el servidor."
       },
       "etiquetas": [
         "JavaScript",
@@ -354055,9 +354055,9 @@
           "A2-II-3",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Transformación de código con Babel."
       },
       "etiquetas": [
         "Babel",
@@ -446988,9 +446988,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Intercambio de datos mediante JSON."
       },
       "etiquetas": [
         "JSON",
@@ -489850,9 +489850,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Promesas y resultados asíncronos."
       },
       "etiquetas": [
         "Promise"
@@ -490123,9 +490123,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Entorno de ejecución Node.js."
       },
       "etiquetas": [
         "Node.js"
@@ -490588,9 +490588,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Especificación ECMA-262."
       },
       "etiquetas": [
         "ECMAScript"
@@ -490665,9 +490665,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Tipos de TypeScript y generación de JavaScript."
       },
       "etiquetas": [
         "TypeScript"
@@ -490743,9 +490743,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. JavaScript y ECMAScript."
       },
       "etiquetas": [
         "JavaScript"
@@ -490899,9 +490899,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Peticiones HTTP mediante Fetch."
       },
       "etiquetas": [
         "Fetch"
@@ -539160,9 +539160,9 @@
         "A2": [
           "A2-II-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Características introducidas en ECMAScript 2015."
       },
       "etiquetas": [],
       "revision": {
