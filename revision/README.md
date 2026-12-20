@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.475 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.463 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27283,3 +27283,5 @@ Se cotejaron 7642, 10317, 11102, 11177, 11178 y 11206 con el entorno .NET del bl
 Se cotejaron 79, 80, 183, 184, 277, 281, 285, 290, 291, 310 y 323 con el entorno Java del bloque 30 de ITIC Academy. Se comprobaron métodos, herencia, acceso, excepciones, Swing, RMI y Jakarta Pages. [Java Language Specification](https://docs.oracle.com/en/java/javase/26/docs/specs/jls/), [modelo de objetos RMI](https://docs.oracle.com/en/java/javase/25/docs/specs/rmi/objmodel.html) y [Jakarta Pages](https://jakarta.ee/specifications/pages/4.0/).
 
 Se cotejaron 393, 395, 399, 818, 5062, 5092, 8808, 8964, 9334 y 9350 con el entorno Java empresarial del bloque 30 de ITIC Academy. Se comprobaron las especificaciones de transacciones, contenedores, servicios REST, componentes web, empaquetado y persistencia. [Especificaciones de Jakarta EE](https://jakarta.ee/specifications/), [Apache Tomcat](https://tomcat.apache.org/) y [Eclipse Jersey](https://eclipse-ee4j.github.io/jersey/).
+
+Se cotejaron 3918, 4366, 9354, 9488, 9555, 9854, 10152, 10212, 10671, 11352, 11415 y 12092 con el entorno Java empresarial del bloque 30 de ITIC Academy. Se comprobaron JDBC, persistencia, filtros, componentes web, empaquetado y servidores de aplicaciones. [Especificaciones de Jakarta EE](https://jakarta.ee/specifications/), [JDBC de Oracle](https://docs.oracle.com/en/database/oracle/oracle-database/26/jjdbc/introducing-JDBC.html) y [Apache TomEE](https://tomee.apache.org/).

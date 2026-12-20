@@ -147,9 +147,9 @@
           "A2": [
             "A2-II-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 30,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Controlador JDBC Thin de tipo 4."
         },
         "etiquetas": [],
         "revision": {
