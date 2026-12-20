@@ -19218,9 +19218,9 @@
         "A2": [
           "A2-IV-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, apartado de virtualización. Hipervisores de tipo 1 y tipo 2."
       },
       "etiquetas": [
         "hipervisor"
@@ -215553,9 +215553,9 @@
           "A2-II-1",
           "A2-IV-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, apartado de virtualización. Virtualización de hardware con ESXi."
       },
       "etiquetas": [
         "VMware ESXi",
@@ -454757,9 +454757,9 @@
         "A2": [
           "A2-II-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, apartado de virtualización. Presentación de hardware virtual y arbitraje de recursos físicos."
       },
       "etiquetas": [
         "virtualización"
@@ -560902,9 +560902,9 @@
         "A2": [
           "A2-II-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, apartado de virtualización. Aislamiento de sistemas invitados mediante máquinas virtuales."
       },
       "etiquetas": [],
       "revision": {
@@ -572112,9 +572112,9 @@
         "A2": [
           "A2-II-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, apartado de virtualización. ESXi como hipervisor de tipo 1."
       },
       "etiquetas": [],
       "revision": {
