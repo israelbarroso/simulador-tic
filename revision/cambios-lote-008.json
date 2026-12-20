@@ -548,9 +548,9 @@
             "A2-II-2",
             "A2-IV-1"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Selección inversa de líneas mediante grep -v."
         },
         "etiquetas": [
           "Linux",
@@ -606,9 +606,9 @@
             "A2-II-2",
             "A2-IV-1"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 27,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Archivos de configuración del sistema en /etc."
         },
         "etiquetas": [
           "Linux",
