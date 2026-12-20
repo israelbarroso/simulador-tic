@@ -139,14 +139,15 @@
         "comentarios": "MySQL es un gestor relacional. Las tablas representan los datos en filas y columnas y las claves permiten identificar filas y relacionarlas.",
         "clasificacion": {
           "A1": [
-            "A1-58"
+            "A1-63",
+            "A1-64"
           ],
           "A2": [
             "A2-II-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 29,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos. Encaje en el modelo relacional. MySQL como gestor relacional."
         },
         "etiquetas": [],
         "revision": {
