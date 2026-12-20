@@ -7013,9 +7013,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en gestión de memoria virtual. Caché TLB de traducciones."
       },
       "etiquetas": [
         "TLB",
@@ -259779,9 +259779,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en gestión de memoria virtual. Reserva de direcciones virtuales con VirtualAlloc."
       },
       "etiquetas": [
         "Windows",
@@ -476100,9 +476100,9 @@
           "A2-II-2",
           "A2-IV-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en gestión de memoria virtual. Páginas anónimas en RAM o en intercambio."
       },
       "etiquetas": [
         "Documentación del núcleo Linux, Memory Management Concepts"
@@ -539010,9 +539010,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en gestión de memoria virtual. Fallo de página en paginación bajo demanda."
       },
       "etiquetas": [],
       "revision": {
@@ -576560,9 +576560,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en gestión de memoria virtual. Traducción de direcciones mediante tablas de páginas."
       },
       "etiquetas": [],
       "revision": {
@@ -581063,9 +581063,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje en gestión de memoria virtual. Recuperación de páginas desde el área de intercambio."
       },
       "etiquetas": [],
       "revision": {

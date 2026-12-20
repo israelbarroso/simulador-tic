@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.808 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.802 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27175,3 +27175,5 @@ Se registró el encaje de la pregunta 9851 en el apartado de iSCSI del bloque 26
 Se registró el encaje de 8916, 10470, 10486, 10730 y 11009 en el apartado de NVMe y Fibre Channel del bloque 26 de ITIC Academy. [Especificaciones de NVM Express](https://nvmexpress.org/SPECIFICATIONS/) y [RFC 4172, iFCP](https://datatracker.ietf.org/doc/html/rfc4172).
 
 Se registró el encaje de 480, 498, 540, 571, 8382 y 9570 en sistemas de archivos del bloque 27 de ITIC Academy. [Documentación del núcleo Linux sobre ext4](https://docs.kernel.org/filesystems/ext4/index.html) y [Microsoft, descripción de NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview).
+
+Se registró el encaje de 174, 5096, 9129, 10835, 11869 y 11993 en gestión de memoria virtual del bloque 27 de ITIC Academy. [Linux, tablas de páginas](https://docs.kernel.org/mm/page_tables.html) y [Microsoft, VirtualAlloc](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualalloc).
