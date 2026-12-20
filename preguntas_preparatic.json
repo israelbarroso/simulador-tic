@@ -28461,9 +28461,9 @@
           "A1-103"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Encaje general en modelos de excelencia organizativa. Referencia histórica a EFQM 2013. Autoevaluación y nueve criterios."
       },
       "etiquetas": [
         "EFQM",
@@ -445936,9 +445936,9 @@
           "A1-103"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Encaje general en modelos de excelencia organizativa. Referencia histórica a EFQM 2013. Denominación de los criterios de excelencia."
       },
       "etiquetas": [
         "EFQM",
@@ -456017,9 +456017,9 @@
           "A1-103"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Encaje general en modelos de excelencia organizativa. Referencia histórica a EFQM 2013. Criterios facilitadores."
       },
       "etiquetas": [
         "EFQM"
@@ -537271,9 +537271,9 @@
           "A1-103"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Encaje general en modelos de excelencia organizativa. Referencia histórica a EFQM 2013. Gestión con agilidad como concepto fundamental."
       },
       "etiquetas": [],
       "revision": {
