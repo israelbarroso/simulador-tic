@@ -401417,9 +401417,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Encaje en COBIT 2019. Marco de gobierno y gestión de información y tecnología."
       },
       "etiquetas": [
         "COBIT 2019",
@@ -481917,9 +481917,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Encaje en COBIT 2019. Objetivo APO11 de gestión de calidad."
       },
       "etiquetas": [
         "COBIT 2019"
@@ -527978,9 +527978,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Encaje en COBIT 2019. Organización en cinco dominios."
       },
       "etiquetas": [],
       "revision": {
@@ -528469,9 +528469,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Encaje en COBIT 2019. Objetivos de gobierno en EDM."
       },
       "etiquetas": [],
       "revision": {
@@ -528504,9 +528504,9 @@
           "A1-106"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Encaje en COBIT 2019. Prácticas y actividades del proceso."
       },
       "etiquetas": [],
       "revision": {
@@ -574854,9 +574854,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 41,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 41, ITIL y COBIT. Encaje en COBIT 2019. Objetivo APO13 de gestión de seguridad."
       },
       "etiquetas": [],
       "revision": {
