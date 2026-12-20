@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.666 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.662 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27233,3 +27233,5 @@ Se registró el encaje de 41 y 11541 en encaminamiento del bloque 43 de ITIC Aca
 Se registró el encaje general de 50 y 10487 en comprensión del lenguaje natural, apartado 11 del bloque 32 de ITIC Academy. Se comprobó la función de Dialogflow y el uso de agentes para responder a consultas o ejecutar acciones. [Google Cloud, documentación de Dialogflow](https://docs.cloud.google.com/dialogflow/docs).
 
 Se cotejaron 53 y 58 con el bloque 27 de ITIC Academy. La primera trata la evitación de interbloqueos mediante el algoritmo del banquero y la segunda, la fragmentación externa al asignar segmentos contiguos. [Dijkstra, EWD 623](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD623.html) y [OSTEP, segmentación](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf).
+
+Se cotejaron 56, 185, 220 y 7683 con el apartado de PHP del bloque 30 de ITIC Academy. Se comprobó el operador de comparación, la ejecución en servidor, el despliegue y la extensión GD. Manual de PHP: [comparación](https://www.php.net/manual/en/language.operators.comparison.php), [introducción](https://www.php.net/manual/en/intro-whatis.php), [instalación](https://www.php.net/manual/en/install.php) y [GD](https://www.php.net/manual/en/book.image.php).
