@@ -1264,9 +1264,9 @@
             "A2-IV-2",
             "A2-IV-3"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 29,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 29, Bases de Datos, SQL y Modelado de Datos. Encaje general en Oracle Database. Copias y recuperación con RMAN."
         },
         "etiquetas": [
           "Oracle",
