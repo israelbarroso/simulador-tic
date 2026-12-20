@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.662 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.658 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27235,3 +27235,5 @@ Se registró el encaje general de 50 y 10487 en comprensión del lenguaje natura
 Se cotejaron 53 y 58 con el bloque 27 de ITIC Academy. La primera trata la evitación de interbloqueos mediante el algoritmo del banquero y la segunda, la fragmentación externa al asignar segmentos contiguos. [Dijkstra, EWD 623](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD623.html) y [OSTEP, segmentación](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf).
 
 Se cotejaron 56, 185, 220 y 7683 con el apartado de PHP del bloque 30 de ITIC Academy. Se comprobó el operador de comparación, la ejecución en servidor, el despliegue y la extensión GD. Manual de PHP: [comparación](https://www.php.net/manual/en/language.operators.comparison.php), [introducción](https://www.php.net/manual/en/intro-whatis.php), [instalación](https://www.php.net/manual/en/install.php) y [GD](https://www.php.net/manual/en/book.image.php).
+
+Se cotejaron 69, 8378, 9399 y 9472 con arquitectura y servidores web del bloque 30 de ITIC Academy. Se comprobó la función de Apache HTTP Server, cuándo evalúa sus secciones de configuración, qué recoge el registro de acceso y cómo carga el módulo de PHP. [Apache HTTP Server](https://httpd.apache.org/), [secciones de configuración](https://httpd.apache.org/docs/2.4/sections.html), [registros](https://httpd.apache.org/docs/2.4/logs.html#accesslog) y [manual de PHP](https://www.php.net/manual/en/install.unix.apache2.php).

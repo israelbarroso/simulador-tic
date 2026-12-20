@@ -2803,9 +2803,9 @@
           "A2-III-12",
           "A2-IV-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en arquitectura y servidores web. Secciones de configuración."
       },
       "etiquetas": [
         "Apache",
@@ -446869,9 +446869,9 @@
           "A1-69"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en arquitectura y servidores web. Función del servidor web."
       },
       "etiquetas": [
         "Apache HTTP Server",
@@ -486368,9 +486368,9 @@
       "clasificacion": {
         "A1": [],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en arquitectura y servidores web. Registro de acceso."
       },
       "etiquetas": [
         "registros web"
@@ -489087,9 +489087,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en arquitectura y servidores web. Integración de PHP mediante módulo."
       },
       "etiquetas": [
         "PHP"
