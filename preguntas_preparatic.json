@@ -405463,9 +405463,9 @@
           "A2-III-11",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en el entorno .NET. WCF como plataforma de servicios."
       },
       "etiquetas": [
         "WCF",
@@ -520379,9 +520379,9 @@
         "A2": [
           "A2-III-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en el entorno .NET. Operaciones expuestas mediante un contrato WCF."
       },
       "etiquetas": [],
       "revision": {
@@ -548665,9 +548665,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en el entorno .NET. Servicios dúplex y contrato de devolución de llamada."
       },
       "etiquetas": [],
       "revision": {
@@ -551387,9 +551387,9 @@
         "A2": [
           "A2-III-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en el entorno .NET. Aplicaciones de escritorio con Windows Forms."
       },
       "etiquetas": [],
       "revision": {
@@ -551424,9 +551424,9 @@
         "A2": [
           "A2-III-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en el entorno .NET. Enlace de datos en Windows Forms."
       },
       "etiquetas": [],
       "revision": {
@@ -552460,9 +552460,9 @@
           "A2-III-11",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en el entorno .NET. Alojamiento de ASP.NET Core en IIS."
       },
       "etiquetas": [],
       "revision": {
