@@ -144,9 +144,9 @@
           "A2": [
             "A2-IV-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 45,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 45, Correo, Mensajería y Servicios de Directorio. Encaje general en correo electrónico. Colas de entrega y reintentos en SMTP."
         },
         "etiquetas": [],
         "revision": {

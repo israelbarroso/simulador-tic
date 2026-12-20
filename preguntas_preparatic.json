@@ -220277,9 +220277,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 45,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 45, Correo, Mensajería y Servicios de Directorio. Encaje general en correo electrónico. Acceso al buzón mediante IMAP."
       },
       "etiquetas": [
         "IMAP4rev2",
@@ -507735,9 +507735,9 @@
         "A2": [
           "A2-IV-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 45,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 45, Correo, Mensajería y Servicios de Directorio. Encaje general en correo electrónico. Transferencia de correo entre servidores mediante SMTP."
       },
       "etiquetas": [],
       "revision": {
@@ -536093,9 +536093,9 @@
           "A1-122"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 45,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 45, Correo, Mensajería y Servicios de Directorio. Encaje general en correo electrónico. Thunderbird como cliente de correo de código abierto."
       },
       "etiquetas": [],
       "revision": {
@@ -556636,9 +556636,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 45,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 45, Correo, Mensajería y Servicios de Directorio. Encaje general en correo electrónico. Transferencia SMTP entre servidores de correo en Internet."
       },
       "etiquetas": [],
       "revision": {
@@ -564029,9 +564029,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 45,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 45, Correo, Mensajería y Servicios de Directorio. Encaje general en correo electrónico. Colas de entrega y reintentos en SMTP."
       },
       "etiquetas": [],
       "revision": {
