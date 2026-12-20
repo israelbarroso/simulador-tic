@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.768 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.767 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27199,3 +27199,5 @@ Se registró el encaje de 239, 8989, 9596, 9997, 10040, 10284 y 10466 en contene
 Se registró el encaje general de 9315, 9820 y 12004 en los modelos de servicio en la nube del bloque 26 de ITIC Academy. [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365), [Azure Virtual Machines](https://azure.microsoft.com/en-us/products/virtual-machines) y [Apache CloudStack](https://cloudstack.apache.org/).
 
 Se registró el encaje general de 88, 10795 y 11777 en tecnologías de memoria del bloque 26 de ITIC Academy. Las preguntas tratan la volatilidad, la organización de las celdas y el refresco. [Micron, tecnologías de memoria](https://www.micron.com/content/dam/micron/educatorhub/intro-to-memory/MicronIntroduction-to-Memory-Presentation.pdf#page=16).
+
+Se registró el encaje general de la pregunta 6739 en arquitectura de computadores del bloque 26 de ITIC Academy. La conclusión sobre el diseño de la unidad de control se limita a RISC I. [Patterson y Séquin, RISC I](https://people.eecs.berkeley.edu/~sequin/X/CCD_RISC_VLSI/RISC1_Patterson_Sequin_1981.pdf).

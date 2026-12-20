@@ -354219,9 +354219,9 @@
         "A2": [
           "A2-II-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Encaje general en arquitectura de computadores. El diseño histórico de RISC I se documenta en el artículo de Patterson y Séquin."
       },
       "etiquetas": [
         "RISC",
