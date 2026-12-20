@@ -563,9 +563,9 @@
           "A2": [
             "A2-III-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 32,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 32, Inteligencia Artificial y Ciencia de Datos, apartado 11. Encaje general en comprensión del lenguaje natural aplicada a interfaces conversacionales."
         },
         "etiquetas": [
           "Dialogflow",
