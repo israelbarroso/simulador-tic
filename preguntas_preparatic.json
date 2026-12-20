@@ -2304,9 +2304,9 @@
         "A2": [
           "A2-IV-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, apartado 7.3. Encaje en jerarquías digitales de transporte. Puntero AU-4 y comienzo del VC-4."
       },
       "etiquetas": [
         "SDH",
@@ -450944,9 +450944,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, apartado 7.3. Encaje en jerarquías digitales de transporte. Estructura de la trama STM-1."
       },
       "etiquetas": [
         "SDH"
@@ -451096,9 +451096,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, apartado 7.3. Encaje en jerarquías digitales de transporte. Multiplexores, ADM y conexiones cruzadas."
       },
       "etiquetas": [
         "SDH"
@@ -451398,9 +451398,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, apartado 7.3. Encaje en jerarquías digitales de transporte. Jerarquía digital síncrona."
       },
       "etiquetas": [
         "SDH"
@@ -451510,9 +451510,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, apartado 7.3. Encaje en jerarquías digitales de transporte. Interoperabilidad SDH y SONET."
       },
       "etiquetas": [
         "SDH"
@@ -452546,9 +452546,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, apartado 7.3. Encaje en jerarquías digitales de transporte. Normalización UIT-T y tributarios PDH."
       },
       "etiquetas": [
         "SDH"
@@ -547490,9 +547490,9 @@
           "A1-108"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 42,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 42, Redes, apartado 7.3. Encaje en jerarquías digitales de transporte. Topología en anillo y mecanismos de protección."
       },
       "etiquetas": [],
       "revision": {

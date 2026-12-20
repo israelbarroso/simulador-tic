@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.629 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.622 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27245,3 +27245,5 @@ Se cotejaron 62, 804, 9538, 9547, 9557, 9894, 10030, 10078, 11372, 11394, 11458 
 Se cotejaron 9552, 11354 y 11393 con el modelo relacional del bloque 29 de ITIC Academy. Se corrigió el encaje A1 de 11354 y 11393 para recoger el modelo relacional. [Reglas de Codd reproducidas por Rel](https://reldb.org/c/index.php/twelve-rules/), [manual de MySQL](https://dev.mysql.com/doc/refman/8.4/en/what-is-mysql.html) y [convocatoria A1](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938).
 
 Se cotejaron 70, 9269 y 10082 con los organismos de normalización del bloque 24 de ITIC Academy. Se comprobaron los tipos de publicación de ETSI y las clases de afiliación. [Tipos de documentos](https://www.etsi.org/standards/understanding-standards/) y [clases de contribución](https://www.etsi.org/membership/contribution-classes/).
+
+Se cotejaron 57, 8481, 8485, 8493, 8496, 8523 y 11069 con las jerarquías digitales de transporte del bloque 42 de ITIC Academy. Se comprobó la estructura STM-1, los elementos de red, la interoperabilidad con SONET y la protección en anillo. [UIT-T G.707](https://www.itu.int/rec/T-REC-G.707/en), [UIT-T G.783](https://www.itu.int/rec/T-REC-G.783/en) y [UIT-T G.841](https://www.itu.int/rec/T-REC-G.841/en).
