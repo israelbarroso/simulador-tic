@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.588 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.580 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27257,3 +27257,5 @@ Se cotejaron 68, 223, 852, 4271, 7522, 7578 y 7660 con Ethernet y redes de área
 Se cotejaron 4269, 8437, 8443, 8757, 8982, 9815, 9890 y 10177 con Ethernet y redes de área local del bloque 42 de ITIC Academy. Se comprobó el direccionamiento MAC, el reenvío, el dúplex completo, la latencia y la agregación de enlaces. [RFC 9542](https://www.rfc-editor.org/rfc/rfc9542.html), [IEEE 802.3bz](https://www.ieee802.org/3/bz/), [IEEE 802.1AX](https://1.ieee802.org/tsn/802-1ax-rev/) e [IEEE TSN](https://www.ieee802.org/1/pages/tsn.html).
 
 Se cotejaron 109, 3597, 8491, 9878, 10098, 10224, 10303 y 10383 con TCP en el bloque 43 de ITIC Academy. Se comprobaron los sockets, el establecimiento de la conexión, los acuses de recibo y el servicio de transporte. [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html).
+
+Se cotejaron 226, 227, 457, 460, 712, 713, 7581 y 9431 con IPv4 y protocolos asociados del bloque 43 de ITIC Academy. Se comprobaron los rangos privados, el cálculo de subred, la traducción de direcciones, ARP e ICMP. [RFC 1918](https://www.rfc-editor.org/rfc/rfc1918.html), [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022.html), [RFC 791](https://www.rfc-editor.org/rfc/rfc791.html), [RFC 826](https://www.rfc-editor.org/rfc/rfc826.html) y [RFC 792](https://www.rfc-editor.org/rfc/rfc792.html).

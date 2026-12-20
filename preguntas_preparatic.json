@@ -9103,9 +9103,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Bloques IPv4 privados."
       },
       "etiquetas": [
         "IPv4",
@@ -9144,9 +9144,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Traducción de direcciones IPv4."
       },
       "etiquetas": [
         "NAT"
@@ -18417,9 +18417,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Direccionamiento histórico por clases."
       },
       "etiquetas": [
         "IPv4",
@@ -18536,9 +18536,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Bloque privado 172.16.0.0/12."
       },
       "etiquetas": [
         "IPv4",
@@ -28715,9 +28715,9 @@
           "A2-II-8",
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Direcciones asignables en una subred /28."
       },
       "etiquetas": [
         "IPv4",
@@ -28757,9 +28757,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Especificación original del protocolo IPv4."
       },
       "etiquetas": [
         "IPv4",
@@ -401841,9 +401841,9 @@
           "A2-II-8",
           "A2-IV-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Resolución de dirección IPv4 a MAC mediante ARP."
       },
       "etiquetas": [
         "ARP",
@@ -487564,9 +487564,9 @@
         "A2": [
           "A2-II-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 43,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 43, Protocolos. Encaje general en IPv4 y protocolos asociados. Notificación de errores mediante ICMP."
       },
       "etiquetas": [
         "RFC 792"
