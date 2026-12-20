@@ -479331,9 +479331,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes Inalámbricas y Comunicaciones Móviles. Encaje general en GSM y UMTS. Interfaz UTRA FDD de UMTS."
       },
       "etiquetas": [
         "ETSI TS 125 201, descripción de la capa física UMTS"
@@ -513788,9 +513788,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes Inalámbricas y Comunicaciones Móviles. Encaje general en GSM y UMTS. Agregación de canales HSCSD en GSM."
       },
       "etiquetas": [],
       "revision": {
@@ -518551,9 +518551,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes Inalámbricas y Comunicaciones Móviles. Encaje general en GSM y UMTS. Capa física UTRA de UMTS."
       },
       "etiquetas": [],
       "revision": {
@@ -542393,9 +542393,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes Inalámbricas y Comunicaciones Móviles. Encaje general en GSM y UMTS. Modulación 64-QAM en evoluciones de HSDPA."
       },
       "etiquetas": [],
       "revision": {
@@ -549175,9 +549175,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes Inalámbricas y Comunicaciones Móviles. Encaje general en GSM y UMTS. W-CDMA en el modo UTRA FDD de UMTS."
       },
       "etiquetas": [],
       "revision": {
@@ -573885,9 +573885,9 @@
         "A2": [
           "A2-IV-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 46,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 46, Redes Inalámbricas y Comunicaciones Móviles. Encaje general en GSM y UMTS. Modulaciones de HSDPA Release 5."
       },
       "etiquetas": [],
       "revision": {

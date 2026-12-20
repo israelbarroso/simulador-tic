@@ -36,9 +36,9 @@
           "A2": [
             "A2-IV-15"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 46,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 46, Redes Inalámbricas y Comunicaciones Móviles. Encaje general en GSM y UMTS. Modulaciones de HSDPA Release 5."
         },
         "etiquetas": [],
         "revision": {

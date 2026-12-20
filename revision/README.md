@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.622 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.616 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27247,3 +27247,5 @@ Se cotejaron 9552, 11354 y 11393 con el modelo relacional del bloque 29 de ITIC 
 Se cotejaron 70, 9269 y 10082 con los organismos de normalización del bloque 24 de ITIC Academy. Se comprobaron los tipos de publicación de ETSI y las clases de afiliación. [Tipos de documentos](https://www.etsi.org/standards/understanding-standards/) y [clases de contribución](https://www.etsi.org/membership/contribution-classes/).
 
 Se cotejaron 57, 8481, 8485, 8493, 8496, 8523 y 11069 con las jerarquías digitales de transporte del bloque 42 de ITIC Academy. Se comprobó la estructura STM-1, los elementos de red, la interoperabilidad con SONET y la protección en anillo. [UIT-T G.707](https://www.itu.int/rec/T-REC-G.707/en), [UIT-T G.783](https://www.itu.int/rec/T-REC-G.783/en) y [UIT-T G.841](https://www.itu.int/rec/T-REC-G.841/en).
+
+Se cotejaron 9213, 10137, 10267, 10928, 11116 y 11796 con GSM y UMTS del bloque 46 de ITIC Academy. Las preguntas tratan la agregación de canales en HSCSD, UTRA FDD y las modulaciones de HSDPA. [ETSI TS 101 625](https://www.etsi.org/deliver/etsi_ts/101600_101699/101625/07.00.00_60/ts_101625v070000p.pdf), [ETSI TS 125 201](https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/19.00.00_60/ts_125201v190000p.pdf) y [ETSI TS 125 321](https://www.etsi.org/deliver/etsi_ts/125300_125399/125321/05.14.00_60/ts_125321v051400p.pdf).
