@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.797 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.793 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27181,3 +27181,5 @@ Se registró el encaje de 174, 5096, 9129, 10835, 11869 y 11993 en gestión de m
 Se registró el encaje general de 528 y 9130 en gestión y comunicación de procesos del bloque 27 de ITIC Academy. [Manual de Linux, fork](https://man7.org/linux/man-pages/man2/fork.2.html) y [pipe](https://man7.org/linux/man-pages/man2/pipe.2.html).
 
 Se registró el encaje general de 492, 497 y 10890 en interfaces y portabilidad del bloque 27 de ITIC Academy. [IEEE y The Open Group, POSIX.1-2024](https://standards.ieee.org/ieee/1003.1/7700/).
+
+Se registró el encaje general de 520, 9113, 9121 y 11961 en UNIX y POSIX del bloque 27 de ITIC Academy. Las referencias concretas de cada respuesta figuran en las fichas. [POSIX, vi](https://man7.org/linux/man-pages/man1/vi.1p.html), [POSIX, fg](https://man7.org/linux/man-pages/man1/fg.1p.html) y [manual de Linux, resolución de rutas](https://man7.org/linux/man-pages/man7/path_resolution.7.html).
