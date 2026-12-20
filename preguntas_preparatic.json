@@ -15852,9 +15852,9 @@
         "A2": [
           "A2-III-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Transacciones distribuidas en Jakarta Transactions."
       },
       "etiquetas": [
         "Jakarta-Transactions",
@@ -15932,9 +15932,9 @@
         "A2": [
           "A2-III-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Contenedor web Apache Tomcat."
       },
       "etiquetas": [
         "Tomcat",
@@ -16092,9 +16092,9 @@
         "A2": [
           "A2-III-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Contenedor de Jakarta Enterprise Beans."
       },
       "etiquetas": [
         "Jakarta-Enterprise-Beans",
@@ -33410,9 +33410,9 @@
           "A2-III-10",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Etiquetas estándar de Jakarta Pages."
       },
       "etiquetas": [
         "JSTL",
@@ -257845,9 +257845,9 @@
           "A2-III-10",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Jersey como implementación de Jakarta REST."
       },
       "etiquetas": [
         "JAX-RS",
@@ -259542,9 +259542,9 @@
         "A2": [
           "A2-II-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Contenedores en la plataforma Jakarta EE 11."
       },
       "etiquetas": [
         "Jakarta EE 11",
@@ -463696,9 +463696,9 @@
         "A2": [
           "A2-III-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Empaquetado de módulos web como WAR."
       },
       "etiquetas": [
         "Jakarta EE",
@@ -469745,9 +469745,9 @@
         "A2": [
           "A2-III-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Beans de sesión con estado."
       },
       "etiquetas": [
         "Jakarta Enterprise Beans 4.0, Stateful Session Beans"
@@ -483924,9 +483924,9 @@
         "A2": [
           "A2-III-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Componentes y eventos en Jakarta Faces."
       },
       "etiquetas": [
         "Jakarta Faces"
@@ -484521,9 +484521,9 @@
         "A2": [
           "A2-III-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en Java empresarial. Persistencia y mapeo objeto-relacional."
       },
       "etiquetas": [
         "Jakarta Persistence"
