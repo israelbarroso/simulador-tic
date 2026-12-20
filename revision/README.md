@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.800 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.797 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27179,3 +27179,5 @@ Se registró el encaje de 480, 498, 540, 571, 8382 y 9570 en sistemas de archivo
 Se registró el encaje de 174, 5096, 9129, 10835, 11869 y 11993 en gestión de memoria virtual del bloque 27 de ITIC Academy. [Linux, tablas de páginas](https://docs.kernel.org/mm/page_tables.html) y [Microsoft, VirtualAlloc](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualalloc).
 
 Se registró el encaje general de 528 y 9130 en gestión y comunicación de procesos del bloque 27 de ITIC Academy. [Manual de Linux, fork](https://man7.org/linux/man-pages/man2/fork.2.html) y [pipe](https://man7.org/linux/man-pages/man2/pipe.2.html).
+
+Se registró el encaje general de 492, 497 y 10890 en interfaces y portabilidad del bloque 27 de ITIC Academy. [IEEE y The Open Group, POSIX.1-2024](https://standards.ieee.org/ieee/1003.1/7700/).

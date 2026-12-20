@@ -19817,9 +19817,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en interfaces y portabilidad. Publicación conjunta de POSIX.1-2024 por IEEE y The Open Group."
       },
       "etiquetas": [
         "POSIX"
@@ -20017,9 +20017,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en interfaces y portabilidad. Interfaces y utilidades normalizadas de sistemas operativos."
       },
       "etiquetas": [
         "POSIX"
@@ -541008,9 +541008,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en interfaces y portabilidad. Portabilidad del código fuente mediante interfaces normalizadas."
       },
       "etiquetas": [],
       "revision": {
