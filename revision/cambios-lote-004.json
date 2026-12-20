@@ -581,9 +581,9 @@
             "A2-III-9",
             "A2-III-10"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 30,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en el entorno Java. Acceso a campos de instancia desde métodos estáticos."
         },
         "etiquetas": [
           "Java",
@@ -640,9 +640,9 @@
             "A2-II-3",
             "A2-III-9"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 30,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en el entorno Java. Herencia de clases y superclase directa."
         },
         "etiquetas": [
           "herencia-multiple",
