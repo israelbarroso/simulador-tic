@@ -9635,9 +9635,9 @@
           "A2-II-7",
           "A2-IV-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Contenedores y orquestación. Virtualización a nivel de sistema operativo."
       },
       "etiquetas": [
         "Docker",
@@ -470698,9 +470698,9 @@
         "A2": [
           "A2-II-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Contenedores y orquestación. Ejecución aislada de procesos a partir de una imagen."
       },
       "etiquetas": [
         "Docker"
@@ -493819,9 +493819,9 @@
         "A2": [
           "A2-III-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Contenedores y orquestación. Reversión de la plantilla de Pods de un Deployment."
       },
       "etiquetas": [
         "gestión de despliegues",
@@ -508648,9 +508648,9 @@
         "A2": [
           "A2-II-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Contenedores y orquestación. Núcleo compartido por los contenedores del mismo anfitrión."
       },
       "etiquetas": [],
       "revision": {
@@ -510229,9 +510229,9 @@
         "A2": [
           "A2-II-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Contenedores y orquestación. Compatibilidad de arquitectura del código nativo."
       },
       "etiquetas": [],
       "revision": {
@@ -519166,9 +519166,9 @@
         "A2": [
           "A2-II-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Contenedores y orquestación. Nodos de trabajo Linux y Windows en un mismo clúster."
       },
       "etiquetas": [],
       "revision": {
@@ -525750,9 +525750,9 @@
         "A2": [
           "A2-II-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Contenedores y orquestación. Encaje general de los repositorios públicos de imágenes."
       },
       "etiquetas": [],
       "revision": {

@@ -1078,9 +1078,9 @@
             "A2-II-7",
             "A2-IV-6"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 26,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Contenedores y orquestación. Virtualización a nivel de sistema operativo."
         },
         "etiquetas": [
           "Docker",

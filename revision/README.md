@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.781 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.774 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27193,3 +27193,5 @@ Se registró el cotejo de 122, 165, 803 y 10276 con el apartado 2.2 del bloque 2
 Se registró el encaje de 477, 4280, 8581, 11438 y 11746 en virtualización del bloque 26 de ITIC Academy. Las preguntas tratan los tipos de hipervisor, el acceso a recursos físicos y el aislamiento de máquinas virtuales. [VMware, hipervisores](https://www.vmware.com/topics/hypervisor).
 
 Se registró el encaje general de la pregunta 476 en virtualización del bloque 26 de ITIC Academy. La documentación de Xen detalla el uso de hipercalls y la reducción del coste de emulación. [Xen Project, conceptos de virtualización](https://handbook.xenproject.org/users/concepts.html).
+
+Se registró el encaje de 239, 8989, 9596, 9997, 10040, 10284 y 10466 en contenedores y orquestación del bloque 26 de ITIC Academy. [Docker, contenedores](https://docs.docker.com/learn/content/what-is-a-container/), [Docker, compilación multiplataforma](https://docs.docker.com/build/building/multi-platform/), [Kubernetes, Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) y [Kubernetes, nodos Windows](https://kubernetes.io/docs/concepts/windows/intro/).
