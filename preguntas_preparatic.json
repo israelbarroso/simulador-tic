@@ -21545,9 +21545,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Sistemas de archivos frente a intérpretes de órdenes."
       },
       "etiquetas": [
         "sistemas-de-archivos",
@@ -21585,9 +21585,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Jerarquía de configuración en /etc."
       },
       "etiquetas": [
         "FHS",
@@ -21666,9 +21666,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. FreeBSD y distribuciones Linux."
       },
       "etiquetas": [
         "distribuciones",
@@ -21787,9 +21787,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Procesos de servicio en segundo plano."
       },
       "etiquetas": [
         "daemons",
@@ -22233,9 +22233,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Arranque desde un medio óptico."
       },
       "etiquetas": [
         "arranque",
@@ -22356,9 +22356,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Recepción bloqueante en colas System V."
       },
       "etiquetas": [
         "IPC",
@@ -22396,9 +22396,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Registros de texto de rsyslog."
       },
       "etiquetas": [
         "registros",
@@ -22477,9 +22477,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Entorno de escritorio KDE Plasma."
       },
       "etiquetas": [
         "KDE",
@@ -22758,9 +22758,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Origen del intérprete Bourne."
       },
       "etiquetas": [
         "shell",
@@ -22799,9 +22799,9 @@
         "A2": [
           "A2-II-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 27,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 27, Sistemas Operativos. Encaje general en UNIX/Linux. Instalación de paquetes binarios en Debian."
       },
       "etiquetas": [
         "distribuciones",
