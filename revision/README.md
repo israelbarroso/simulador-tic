@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.767 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.763 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27201,3 +27201,5 @@ Se registró el encaje general de 9315, 9820 y 12004 en los modelos de servicio 
 Se registró el encaje general de 88, 10795 y 11777 en tecnologías de memoria del bloque 26 de ITIC Academy. Las preguntas tratan la volatilidad, la organización de las celdas y el refresco. [Micron, tecnologías de memoria](https://www.micron.com/content/dam/micron/educatorhub/intro-to-memory/MicronIntroduction-to-Memory-Presentation.pdf#page=16).
 
 Se registró el encaje general de la pregunta 6739 en arquitectura de computadores del bloque 26 de ITIC Academy. La conclusión sobre el diseño de la unidad de control se limita a RISC I. [Patterson y Séquin, RISC I](https://people.eecs.berkeley.edu/~sequin/X/CCD_RISC_VLSI/RISC1_Patterson_Sequin_1981.pdf).
+
+Se registró el encaje de 9563, 9608, 10490 y 10892 en interfaces y protocolos de almacenamiento del bloque 26 de ITIC Academy. Las referencias concretas figuran en las fichas. [SATA-IO, revisión 3.0](https://sata-io.org/sites/default/files/documents/SATA-Revision-3.0-FAQ-FINAL.pdf) y [RFC 7143, iSCSI](https://datatracker.ietf.org/doc/html/rfc7143).

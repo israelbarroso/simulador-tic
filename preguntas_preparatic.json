@@ -492559,9 +492559,9 @@
           "A1-56"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Encaje en interfaces y protocolos de almacenamiento. Enlaces serie punto a punto en SAS."
       },
       "etiquetas": [
         "Seagate, Serial Attached SCSI FAQ"
@@ -494293,9 +494293,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Encaje en interfaces y protocolos de almacenamiento. Velocidad nominal de 6 Gb/s de SATA 3.0."
       },
       "etiquetas": [
         "SATA"
@@ -526605,9 +526605,9 @@
         "A2": [
           "A2-IV-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Encaje en interfaces y protocolos de almacenamiento. Transporte de comandos SCSI sobre TCP/IP mediante iSCSI."
       },
       "etiquetas": [],
       "revision": {
@@ -541078,9 +541078,9 @@
           "A1-56"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 26,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 26, Hardware y Virtualización. Encaje en interfaces y protocolos de almacenamiento. Acceso a bloques mediante iSCSI."
       },
       "etiquetas": [],
       "revision": {
