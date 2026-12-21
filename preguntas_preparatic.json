@@ -2182,9 +2182,9 @@
           "A2-I-9",
           "A2-II-11"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Responsables de la autoevaluación de categoría básica."
       },
       "etiquetas": [
         "ENS",
@@ -4324,9 +4324,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Requisitos ENS en pliegos y servicios contratados."
       },
       "etiquetas": [
         "ENS",
@@ -6494,9 +6494,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Requisitos mínimos del artículo 12."
       },
       "etiquetas": [
         "ENS",
@@ -9471,9 +9471,9 @@
           "A2-I-9",
           "A2-II-13"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Dimensiones de seguridad del anexo I."
       },
       "etiquetas": [
         "ENS",
@@ -35896,9 +35896,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Aplicabilidad de la medida op.cont.2."
       },
       "etiquetas": [
         "ENS",
@@ -176010,9 +176010,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Medios alternativos de continuidad."
       },
       "etiquetas": [
         "ENS",
@@ -258310,9 +258310,9 @@
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Autoevaluación de sistemas de categoría básica."
       },
       "etiquetas": [
         "ENS",
@@ -405222,9 +405222,9 @@
           "A2-II-13",
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Funciones de coordinación y respuesta del CCN-CERT."
       },
       "etiquetas": [
         "RD 311/2022",
@@ -455414,9 +455414,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Objeto del Esquema Nacional de Seguridad."
       },
       "etiquetas": [
         "ENS"
@@ -455759,9 +455759,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Gestión continua de riesgos."
       },
       "etiquetas": [
         "ENS"
@@ -459393,9 +459393,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Declaración y certificación de conformidad."
       },
       "etiquetas": [
         "conformidad ENS"
@@ -459564,9 +459564,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Denominaciones de los principios básicos."
       },
       "etiquetas": [
         "ENS",
