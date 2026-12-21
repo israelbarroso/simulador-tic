@@ -36,9 +36,9 @@
             "A1-7"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Delegación legislativa mediante ley de bases."
         },
         "etiquetas": [
           "Constitución Española",
@@ -99,9 +99,9 @@
           "A2": [
             "A2-I-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Composición constitucional del Congreso."
         },
         "etiquetas": [
           "Constitución Española",
@@ -156,9 +156,9 @@
             "A1-2"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Nombramiento del presidente del Tribunal Supremo."
         },
         "etiquetas": [
           "Constitución Española",

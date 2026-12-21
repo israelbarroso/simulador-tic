@@ -5009,9 +5009,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Ubicación constitucional del derecho de propiedad."
       },
       "etiquetas": [
         "Constitucion",
@@ -5128,9 +5128,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Funciones del Rey respecto de las Cortes y elecciones."
       },
       "etiquetas": [
         "Corona"
@@ -5167,9 +5167,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Inviolabilidad del domicilio."
       },
       "etiquetas": [
         "domicilio",
@@ -5319,9 +5319,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Competencia autonómica en asistencia social."
       },
       "etiquetas": [
         "Comunidades-Autonomas"
@@ -26046,9 +26046,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Artículos del título preliminar."
       },
       "etiquetas": [
         "Constitución",
@@ -26086,9 +26086,9 @@
         "A2": [
           "A2-I-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Elecciones y convocatoria del Congreso."
       },
       "etiquetas": [
         "Congreso",
@@ -26166,9 +26166,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Sucesión en la Corona al extinguirse las líneas."
       },
       "etiquetas": [
         "Corona",
@@ -26206,9 +26206,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Procedimientos especiales de reforma constitucional."
       },
       "etiquetas": [
         "Constitución",
@@ -26404,9 +26404,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Organización territorial del Estado."
       },
       "etiquetas": [
         "Constitución",
@@ -30891,9 +30891,9 @@
           "A1-7"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Delegación legislativa mediante ley de bases."
       },
       "etiquetas": [
         "Constitución Española",
@@ -30937,9 +30937,9 @@
         "A2": [
           "A2-I-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Composición constitucional del Congreso."
       },
       "etiquetas": [
         "Constitución Española",
@@ -30977,9 +30977,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Nombramiento del presidente del Tribunal Supremo."
       },
       "etiquetas": [
         "Constitución Española",
