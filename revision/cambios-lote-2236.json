@@ -191,12 +191,12 @@
         "comentarios": "El concepto 626, Equipos para procesos de información, se incluye en el capítulo 6 de inversiones reales.",
         "clasificacion": {
           "A1": [
-            "A1-17"
+            "A1-12"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5. Inversiones reales locales en equipos para procesos de información (concepto 626)."
         },
         "etiquetas": [],
         "revision": {
