@@ -202,9 +202,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5. SDA 25/2022 para el suministro centralizado de software."
         },
         "etiquetas": [
           "Contratación Centralizada, ficha del SDA de suministro de software"

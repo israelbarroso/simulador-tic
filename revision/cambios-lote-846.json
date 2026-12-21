@@ -268,9 +268,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Clasificación oficial cotejada con BOE-A-2025-25938: A1-11; no se identifica tema A2 directo. No se asigna bloque de Academy sin correspondencia específica documentada."
+          "nota": "ITIC Academy, bloque 5. Aplicación AUNA para contratación centralizada."
         },
         "etiquetas": [
           "temario oficial",

@@ -229526,9 +229526,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Clasificación oficial cotejada con BOE-A-2025-25938: A1-11; no se identifica tema A2 directo. No se asigna bloque de Academy sin correspondencia específica documentada."
+        "nota": "ITIC Academy, bloque 5. Aplicación AUNA para contratación centralizada."
       },
       "etiquetas": [
         "temario oficial",
@@ -478609,9 +478609,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5. SDA 25/2022 para el suministro centralizado de software."
       },
       "etiquetas": [
         "Contratación Centralizada, ficha del SDA de suministro de software"
@@ -500569,9 +500569,9 @@
         "A2": [
           "A2-I-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. FACe, punto general de entrada de facturas electrónicas de la AGE."
       },
       "etiquetas": [],
       "revision": {
@@ -534563,9 +534563,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. FACe, punto general de entrada de facturas electrónicas de la AGE."
       },
       "etiquetas": [],
       "revision": {
@@ -537490,9 +537490,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5. Aplicación AUNA para contratos basados en acuerdos marco y contratos específicos."
       },
       "etiquetas": [],
       "revision": {
