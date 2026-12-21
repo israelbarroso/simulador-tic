@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.380 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.372 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27303,3 +27303,5 @@ Se cotejaron 75, 208, 240, 241, 244, 250, 253, 257, 259, 263, 266, 270, 271 y 27
 Se cotejaron 274, 282, 284, 288, 292, 296, 299, 300, 308, 311, 313 y 315 con modelado UML en el bloque 38 de ITIC Academy. Se revisaron las categorías de diagramas, los tipos primitivos, los casos de uso y la notación de relaciones. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/About-UML).
 
 Se cotejaron 318, 319, 324, 326, 331, 341, 352, 353, 356 y 426 con modelado UML en el bloque 38 de ITIC Academy. Se revisaron las asociaciones, las restricciones, la notación de clases y los diagramas de interacción y despliegue. [OMG, UML 2.5](https://www.omg.org/spec/UML/2.5/) y [UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/About-UML).
+
+Se cotejaron 434, 701, 916, 961, 5081, 6505, 7535 y 7689 con modelado UML en el bloque 38 de ITIC Academy. Se revisaron las relaciones de composición y dependencia, los clasificadores y los diagramas de secuencia, estados y paquetes. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/About-UML).

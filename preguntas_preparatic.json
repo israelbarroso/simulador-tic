@@ -17499,9 +17499,9 @@
         "A2": [
           "A2-III-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en modelado UML. Líneas de vida y orden de mensajes."
       },
       "etiquetas": [
         "UML",
@@ -28258,9 +28258,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en modelado UML. Rombo relleno en asociaciones de composición."
       },
       "etiquetas": [
         "UML",
@@ -37926,9 +37926,9 @@
         "A2": [
           "A2-III-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en modelado UML. Diagramas estructurales y de comportamiento."
       },
       "etiquetas": [
         "UML 2.5.1",
@@ -40102,9 +40102,9 @@
         "A2": [
           "A2-III-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en modelado UML. Dependencia expresada por el tipo de un parámetro."
       },
       "etiquetas": [
         "UML",
@@ -258937,9 +258937,9 @@
         "A2": [
           "A2-III-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en modelado UML. Tipos de diagramas UML."
       },
       "etiquetas": [
         "UML",
@@ -340452,9 +340452,9 @@
         "A2": [
           "A2-III-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en modelado UML. Comportamiento mediante máquinas de estados."
       },
       "etiquetas": [
         "UML",
@@ -399113,9 +399113,9 @@
         "A2": [
           "A2-III-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en modelado UML. Diagramas estructurales de paquetes."
       },
       "etiquetas": [
         "UML",
@@ -408254,9 +408254,9 @@
         "A2": [
           "A2-III-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en modelado UML. Distinción entre paquetes y clasificadores."
       },
       "etiquetas": [
         "UML",
