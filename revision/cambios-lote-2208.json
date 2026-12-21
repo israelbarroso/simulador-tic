@@ -33,14 +33,14 @@
         "comentarios": "Además de ajustarse al procedimiento del propio Estatuto, su reforma exige la aprobación de las Cortes Generales mediante ley orgánica.",
         "clasificacion": {
           "A1": [
-            "A1-8"
+            "A1-3"
           ],
           "A2": [
             "A2-I-3"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1. Aprobación de la reforma de los estatutos (art. 147.3 CE)."
         },
         "etiquetas": [],
         "revision": {
@@ -87,14 +87,14 @@
         "comentarios": "El artículo 139.1 establece la igualdad en derechos y obligaciones de todos los españoles en cualquier parte del territorio del Estado.",
         "clasificacion": {
           "A1": [
-            "A1-8"
+            "A1-3"
           ],
           "A2": [
             "A2-I-3"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1. Igualdad de derechos y obligaciones en el territorio (art. 139.1 CE)."
         },
         "etiquetas": [],
         "revision": {

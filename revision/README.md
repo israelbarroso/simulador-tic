@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.657 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.650 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27455,3 +27455,5 @@ Se cotejaron 778, 787 y 7622 con el bloque 2 de ITIC Academy. [EUR-Lex, marco b�
 Se cotejaron 138, 658, 768, 771, 8586, 8671 y 8942 con el bloque 3 de ITIC Academy. [BOE, Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) y [Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
 
 Se cotejaron 9464, 9466, 9470, 9475, 9714 y 9802 con el bloque 3 de ITIC Academy. [BOE, Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565), [Ley 29/1998](https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718) y [Real Decreto 931/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-13065).
+
+Se cotejaron 8667, 11299, 11340, 11341, 11342 y 11465 con el bloque 1 de ITIC Academy, y 9834 con el bloque 3. Se asignó A1-3 a los cinco reactivos de organización territorial. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [Ley 7/1985](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a11) y [Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34).

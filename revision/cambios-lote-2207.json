@@ -249,14 +249,14 @@
         "comentarios": "El artículo 11 define al municipio como entidad local básica y le reconoce personalidad jurídica y plena capacidad para cumplir sus fines.",
         "clasificacion": {
           "A1": [
-            "A1-8"
+            "A1-3"
           ],
           "A2": [
             "A2-I-3"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1. Municipio como entidad local básica (art. 11.1 de la Ley 7/1985)."
         },
         "etiquetas": [],
         "revision": {

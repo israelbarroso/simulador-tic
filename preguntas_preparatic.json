@@ -458071,9 +458071,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Decretos-leyes y control del Congreso (art. 86 CE)."
       },
       "etiquetas": [
         "decreto-ley"
@@ -502678,9 +502678,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Fecha de referencia y actualización de la indemnización (art. 34.3 de la Ley 40/2015)."
       },
       "etiquetas": [],
       "revision": {
@@ -555826,14 +555826,14 @@
       "comentarios": "El artículo 149.1.9.ª reserva al Estado la legislación sobre propiedad intelectual e industrial. Las demás opciones figuran entre las competencias que pueden asumir las comunidades autónomas en el artículo 148.1.",
       "clasificacion": {
         "A1": [
-          "A1-8"
+          "A1-3"
         ],
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Competencia estatal sobre legislación de propiedad intelectual e industrial (art. 149.1.9.ª CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -557326,14 +557326,14 @@
       "comentarios": "El artículo 11 define al municipio como entidad local básica y le reconoce personalidad jurídica y plena capacidad para cumplir sus fines.",
       "clasificacion": {
         "A1": [
-          "A1-8"
+          "A1-3"
         ],
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Municipio como entidad local básica (art. 11.1 de la Ley 7/1985)."
       },
       "etiquetas": [],
       "revision": {
@@ -557363,14 +557363,14 @@
       "comentarios": "Además de ajustarse al procedimiento del propio Estatuto, su reforma exige la aprobación de las Cortes Generales mediante ley orgánica.",
       "clasificacion": {
         "A1": [
-          "A1-8"
+          "A1-3"
         ],
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Aprobación de la reforma de los estatutos (art. 147.3 CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -557400,14 +557400,14 @@
       "comentarios": "El artículo 139.1 establece la igualdad en derechos y obligaciones de todos los españoles en cualquier parte del territorio del Estado.",
       "clasificacion": {
         "A1": [
-          "A1-8"
+          "A1-3"
         ],
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Igualdad de derechos y obligaciones en el territorio (art. 139.1 CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -561877,14 +561877,14 @@
       "comentarios": "La Constitución exige que concurra el interés general. Las Cortes Generales aprecian esa necesidad por mayoría absoluta de cada Cámara.",
       "clasificacion": {
         "A1": [
-          "A1-8"
+          "A1-3"
         ],
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Interés general y leyes de armonización (art. 150.3 CE)."
       },
       "etiquetas": [],
       "revision": {
