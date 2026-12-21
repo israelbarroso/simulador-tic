@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.171 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.146 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27339,3 +27339,5 @@ Se cotejaron 10680, 10802, 10867, 10883, 11008, 11017, 11159, 11237, 11239, 1126
 Se cotejaron 11330, 11338, 11353, 11355, 11360, 11404, 11431, 11461, 11462, 11463, 11493 y 11508 con MÉTRICA v3 en los bloques 38 y 39. Se registró el encaje en análisis de requisitos, modelado, viabilidad, revisión técnica e implantación. [PAe, Técnicas y Prácticas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=56).
 
 Se cotejaron 11511, 11514, 11519, 11521, 11624, 11677, 11711, 11754, 11758, 11759, 11802, 11862, 11875 y 11880 con MÉTRICA v3 en los bloques 38 y 39. Se registró el encaje en viabilidad, requisitos, modelado, diseño y aseguramiento de la calidad. [PAe, Técnicas y Prácticas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=157).
+
+Se cotejaron 25 preguntas de MÉTRICA v3, entre los identificadores 11882 y 12118, con los bloques 38 y 39. Se registró el encaje en análisis, diseño, planificación, pruebas y mantenimiento. Las fichas conservan los originales y las referencias específicas. [PAe, Técnicas y Prácticas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=34).

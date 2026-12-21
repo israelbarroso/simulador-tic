@@ -142,9 +142,9 @@
             "A1-96"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 39,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 39. Encaje general en MÉTRICA v3. Pruebas de regresión."
         },
         "etiquetas": [],
         "revision": {

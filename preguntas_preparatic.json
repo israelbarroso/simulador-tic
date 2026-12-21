@@ -577043,9 +577043,9 @@
         "A2": [
           "A2-III-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Alcance de la formación de usuarios."
       },
       "etiquetas": [],
       "revision": {
@@ -577226,9 +577226,9 @@
         "A2": [
           "A2-III-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Entorno tecnológico como producto de DSI."
       },
       "etiquetas": [],
       "revision": {
@@ -577368,9 +577368,9 @@
           "A1-88"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Estimación mediante puntos función MARK II."
       },
       "etiquetas": [],
       "revision": {
@@ -577514,9 +577514,9 @@
         "A2": [
           "A2-III-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Identificación de requisitos en EVS 3.2."
       },
       "etiquetas": [],
       "revision": {
@@ -577987,9 +577987,9 @@
         "A2": [
           "A2-III-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39. Encaje general en MÉTRICA v3. Pruebas del sistema en CSI 5."
       },
       "etiquetas": [],
       "revision": {
@@ -578570,9 +578570,9 @@
           "A1-30"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Aprobación del PSI por el Comité de Dirección."
       },
       "etiquetas": [],
       "revision": {
@@ -580161,9 +580161,9 @@
           "A1-96"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39. Encaje general en MÉTRICA v3. Pruebas de regresión."
       },
       "etiquetas": [],
       "revision": {
@@ -580710,9 +580710,9 @@
           "A1-96"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39. Encaje general en MÉTRICA v3. Finalidad de la interfaz de calidad."
       },
       "etiquetas": [],
       "revision": {
@@ -582228,9 +582228,9 @@
         "A2": [
           "A2-III-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 39,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 39. Encaje general en MÉTRICA v3. Mantenimiento como proceso principal independiente."
       },
       "etiquetas": [],
       "revision": {
@@ -583356,9 +583356,9 @@
         "A2": [
           "A2-II-15"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. ROI y valor actual en el análisis coste-beneficio."
       },
       "etiquetas": [],
       "revision": {
@@ -583578,9 +583578,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Semántica de los flujos entre procesos."
       },
       "etiquetas": [],
       "revision": {
@@ -583651,9 +583651,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Descomposición inicial del diagrama de contexto."
       },
       "etiquetas": [],
       "revision": {
@@ -583758,9 +583758,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Entidad externa en un DFD."
       },
       "etiquetas": [],
       "revision": {
@@ -583832,9 +583832,9 @@
         "A2": [
           "A2-III-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Orden de mensajes en el diagrama de secuencia."
       },
       "etiquetas": [],
       "revision": {
@@ -584011,9 +584011,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Representación repetida de almacenes."
       },
       "etiquetas": [],
       "revision": {
@@ -584119,9 +584119,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Prototipado de interfaces."
       },
       "etiquetas": [],
       "revision": {
@@ -584155,9 +584155,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Especificación de la lógica de procesos primitivos."
       },
       "etiquetas": [],
       "revision": {
@@ -584191,9 +584191,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Flujo de control en la notación ampliada."
       },
       "etiquetas": [],
       "revision": {
@@ -584227,9 +584227,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Flujos de consulta, actualización y diálogo."
       },
       "etiquetas": [],
       "revision": {
@@ -584299,9 +584299,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Diagrama de contexto."
       },
       "etiquetas": [],
       "revision": {
@@ -584701,9 +584701,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Diseño como proceso de desarrollo."
       },
       "etiquetas": [],
       "revision": {
@@ -584919,9 +584919,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Cohesión y acoplamiento."
       },
       "etiquetas": [],
       "revision": {
@@ -585136,9 +585136,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Acoplamiento de datos."
       },
       "etiquetas": [],
       "revision": {
@@ -585172,9 +585172,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Módulos en diagramas de estructura."
       },
       "etiquetas": [],
       "revision": {
@@ -585605,9 +585605,9 @@
           "A1-95"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 38,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Acoplamiento de marca."
       },
       "etiquetas": [],
       "revision": {
