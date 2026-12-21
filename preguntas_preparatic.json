@@ -447545,9 +447545,9 @@
           "A1-30"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Carácter preceptivo del informe técnico (art. 13.4 del RD 1125/2024)."
       },
       "etiquetas": [
         "contratación TIC",
@@ -569854,9 +569854,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Umbral armonizado para servicios de la AGE desde 2026 (art. 22.1.a LCSP)."
       },
       "etiquetas": [],
       "revision": {
@@ -583073,9 +583073,9 @@
           "A1-30"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Plazo de emisión del informe técnico (art. 14.4 del RD 1125/2024)."
       },
       "etiquetas": [],
       "revision": {
@@ -583109,9 +583109,9 @@
           "A1-30"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Competencia para declarar la contratación centralizada en materia TIC (art. 13.2 del RD 1125/2024)."
       },
       "etiquetas": [],
       "revision": {

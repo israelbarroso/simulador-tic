@@ -265,9 +265,9 @@
             "A1-30"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Carácter preceptivo del informe técnico (art. 13.4 del RD 1125/2024)."
         },
         "etiquetas": [
           "contratación TIC",
