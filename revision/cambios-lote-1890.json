@@ -92,9 +92,9 @@
           "A2": [
             "A2-I-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Definición de discriminación directa por razón de sexo (art. 6.1 de la LO 3/2007)."
         },
         "etiquetas": [],
         "revision": {

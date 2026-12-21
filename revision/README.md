@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.532 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.525 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27499,3 +27499,5 @@ Se cotejaron 8798, 9043, 9045 y 9050 con el bloque 6 de ITIC Academy. [Ministeri
 Se cotejaron 777, 8797 y 9952 con el bloque 6 de ITIC Academy. Se asignaron A1-16 y A2-I-5 a la pregunta de impacto de género. [INE, FRONTUR 2022](https://www.ine.es/daco/daco42/frontur/frontur1222.pdf), [INE, indicadores demográficos de 2024](https://www.ine.es/dyngs/Prensa/es/MNP2024.htm) y [BOE, LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a19).
 
 Se cotejaron 148, 662, 779, 782, 783, 7627 y 8633 con el bloque 6 de ITIC Academy y el tema oficial A2-I-5. [BOE, Ley Orgánica 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115) y [convocatoria A2 GSI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262).
+
+Se cotejaron 8661, 9182, 9678, 9679, 9691, 9752 y 9807 con el bloque 6 de ITIC Academy y el tema oficial A2-I-5. [BOE, Ley Orgánica 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115) y [convocatoria A2 GSI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262).
