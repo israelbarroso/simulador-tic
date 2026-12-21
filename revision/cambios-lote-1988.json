@@ -38,9 +38,9 @@
           "A2": [
             "A2-II-15"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Presentación de alternativas en EVS 6."
         },
         "etiquetas": [],
         "revision": {
@@ -198,9 +198,9 @@
             "A1-87"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Priorización mediante factores críticos de éxito."
         },
         "etiquetas": [],
         "revision": {
