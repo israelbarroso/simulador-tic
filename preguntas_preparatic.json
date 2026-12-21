@@ -30710,9 +30710,9 @@
           "A1-18"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Posición de España en datos abiertos, servicios públicos digitales y titulados TIC en el DESI 2022."
       },
       "etiquetas": [
         "DESI 2022",
@@ -30847,9 +30847,9 @@
           "A1-18"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Programa marco Horizonte Europa 2021–2027 (Reglamento 2021/695)."
       },
       "etiquetas": [
         "Horizonte Europa",
@@ -557517,14 +557517,14 @@
       "comentarios": "El apartado incluye los actos de violencia física y psicológica. Menciona expresamente las agresiones contra la libertad sexual, las amenazas, las coacciones y la privación arbitraria de libertad.",
       "clasificacion": {
         "A1": [
-          "A1-18"
+          "A1-16"
         ],
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Formas de violencia de género contempladas en el art. 1.3 de la LO 1/2004."
       },
       "etiquetas": [],
       "revision": {
@@ -558208,14 +558208,14 @@
       "comentarios": "La excepción que prevé el artículo 70 se limita a razones de protección de la salud de la mujer.",
       "clasificacion": {
         "A1": [
-          "A1-18"
+          "A1-16"
         ],
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Protección de la salud y acceso a bienes y servicios (art. 70 de la LO 3/2007)."
       },
       "etiquetas": [],
       "revision": {
