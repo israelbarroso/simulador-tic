@@ -5245,9 +5245,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Funciones del Ministerio Fiscal (art. 124.1)."
       },
       "etiquetas": [
         "Ministerio-Fiscal"
@@ -5282,9 +5282,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Gobierno del Poder Judicial (art. 122.2)."
       },
       "etiquetas": [
         "CGPJ"
@@ -26246,9 +26246,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Título VI de la Constitución (arts. 117 a 127)."
       },
       "etiquetas": [
         "Poder-Judicial"
@@ -452852,9 +452852,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Composición del Congreso (art. 68.1)."
       },
       "etiquetas": [
         "Congreso"
@@ -468741,9 +468741,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Exclusividad jurisdiccional (art. 117.3)."
       },
       "etiquetas": [
         "exclusividad jurisdiccional"
@@ -487905,9 +487905,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Nombramiento de la Presidencia del Tribunal Supremo y del CGPJ (arts. 122.3 y 123.2)."
       },
       "etiquetas": [
         "LO 6/1985, art. 586"
@@ -488338,9 +488338,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Intereses que defiende el Ministerio Fiscal (art. 124.1)."
       },
       "etiquetas": [
         "Constitución Española, art. 124.1"
@@ -488488,9 +488488,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Ejercicio de la potestad jurisdiccional (art. 117.3)."
       },
       "etiquetas": [
         "potestad jurisdiccional"
@@ -494530,9 +494530,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Principios del Ministerio Fiscal (art. 124.2)."
       },
       "etiquetas": [
         "Ministerio Fiscal"
@@ -494641,9 +494641,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Dependencia funcional de la policía judicial (art. 126)."
       },
       "etiquetas": [
         "Policía judicial"

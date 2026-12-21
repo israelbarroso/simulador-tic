@@ -489,9 +489,9 @@
             "A1-2"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Funciones del Ministerio Fiscal (art. 124.1)."
         },
         "etiquetas": [
           "Ministerio-Fiscal"
@@ -543,9 +543,9 @@
             "A1-2"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Gobierno del Poder Judicial (art. 122.2)."
         },
         "etiquetas": [
           "CGPJ"

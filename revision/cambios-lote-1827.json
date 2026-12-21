@@ -256,9 +256,9 @@
             "A1-2"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Nombramiento de la Presidencia del Tribunal Supremo y del CGPJ (arts. 122.3 y 123.2)."
         },
         "etiquetas": [
           "LO 6/1985, art. 586"
