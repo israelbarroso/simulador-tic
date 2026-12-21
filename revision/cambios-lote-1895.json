@@ -129,7 +129,7 @@
         "id": 9778,
         "bloque": 0,
         "tema": 0,
-        "texto": "Según el artículo 53.3 de la Ley General Presupuestaria, ¿de qué periodo del ejercicio anterior pueden proceder, excepcionalmente, ingresos que generen crédito en el ejercicio actual?",
+        "texto": "Según el artículo 53.5 de la Ley General Presupuestaria, ¿de qué periodo del ejercicio anterior pueden proceder, excepcionalmente, ingresos que generen crédito en el ejercicio actual?",
         "opciones": [
           "Del primer trimestre.",
           "Del primer semestre.",
@@ -143,9 +143,9 @@
             "A1-12"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Generación excepcional de crédito por ingresos del último trimestre (art. 53.5 de la Ley 47/2003)."
         },
         "etiquetas": [],
         "revision": {
@@ -154,10 +154,10 @@
           "fuentes": [
             {
               "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a53",
-              "referencia": "Ley 47/2003, art. 53.3"
+              "referencia": "Ley 47/2003, art. 53.5"
             }
           ],
-          "observaciones": "La excepción permite atender a los ingresos del último trimestre del ejercicio anterior."
+          "observaciones": "La excepción permite atender a los ingresos del último trimestre del ejercicio anterior. Se corrige la referencia al apartado 5 del artículo 53."
         }
       }
     },

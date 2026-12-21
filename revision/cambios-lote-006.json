@@ -1487,9 +1487,9 @@
             "A1-12"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Prórroga automática de los Presupuestos Generales del Estado (art. 134.4 CE)."
         },
         "etiquetas": [
           "presupuestos",
