@@ -199,9 +199,9 @@
             "A1-12"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Nacimiento y adquisición de derechos de naturaleza pública (art. 10.1 de la Ley 47/2003)."
         },
         "etiquetas": [],
         "revision": {

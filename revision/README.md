@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.581 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.575 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27481,3 +27481,5 @@ Se cotejaron 8389, 9592, 10449 y 10558 con el bloque 5 de ITIC Academy. Se expli
 Se cotejaron 147, 8795, 8947, 9146, 9778 y 10200 con el bloque 5 de ITIC Academy. En 9778 se corrigió la referencia al artículo 53.5 de la Ley General Presupuestaria. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [LO 2/2012](https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730) y [Ley 47/2003](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614).
 
 Se cotejaron 9706, 10071, 10291, 10694, 10850, 10894 y 11212 con el bloque 5 de ITIC Academy. [BOE, Ley General Presupuestaria](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614) y [Ley del Gobierno](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a5).
+
+Se cotejaron 9722, 9832, 10691, 10922, 11209 y 11260 con el bloque 5 de ITIC Academy. [BOE, Ley General Presupuestaria](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614), [LO 2/2012](https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730), [LO del Tribunal de Cuentas](https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584) y [RDL 1/1993](https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359).
