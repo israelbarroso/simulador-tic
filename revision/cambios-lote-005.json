@@ -838,9 +838,9 @@
             "A2-I-9",
             "A2-I-10"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 20,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 20. Puesta a disposición y acceso a notificaciones y comunicaciones por la DEHú (RD 203/2021)."
         },
         "etiquetas": [
           "DEHu",

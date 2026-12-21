@@ -94,8 +94,8 @@
           "Los ejes Mi Carpeta Ciudadana y App Factory.",
           "Los ejes 5G y Conectividad Digital."
         ],
-        "respuesta_correcta": 3,
-        "comentarios": "Se reformula: el original tenía varias respuestas defendibles, porque la actualización de España Digital añadió tanto PERTE (eje transversal 11) como RETECH (eje transversal 12), además de ampliar el horizonte a 2026 y alinearse con el Plan de Recuperación. Se pregunta por el par de ejes para que exista una sola respuesta correcta. Fuente: actualización oficial de julio de 2022.",
+        "respuesta_correcta": 0,
+        "comentarios": "La actualización de España Digital incorporó PERTE y RETECH como ejes transversales 11 y 12. La conectividad y el 5G ya figuraban entre los ejes estratégicos originales.",
         "clasificacion": {
           "A1": [
             "A1-22"
@@ -103,9 +103,9 @@
           "A2": [
             "A2-I-6"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6. Ejes transversales PERTE y RETECH de España Digital 2026."
         },
         "etiquetas": [
           "España Digital 2026",
@@ -126,7 +126,7 @@
               "referencia": "Informe de ejecución de España Digital 2026, esquema de ejes: los ejes 11 y 12 son PERTE y RETECH, respectivamente; la actualización amplía España Digital 2025 al horizonte 2026 y la alinea con el Plan de Recuperación."
             }
           ],
-          "observaciones": "Se reformula: el original tenía varias respuestas defendibles, porque la actualización de España Digital añadió tanto PERTE (eje transversal 11) como RETECH (eje transversal 12), además de ampliar el horizonte a 2026 y alinearse con el Plan de Recuperación. Se pregunta por el par de ejes para que exista una sola respuesta correcta. Fuente: actualización oficial de julio de 2022."
+          "observaciones": "Se reformula: el original tenía varias respuestas defendibles, porque la actualización de España Digital añadió tanto PERTE (eje transversal 11) como RETECH (eje transversal 12), además de ampliar el horizonte a 2026 y alinearse con el Plan de Recuperación. Se pregunta por el par de ejes para que exista una sola respuesta correcta. Fuente: actualización oficial de julio de 2022. Se restablece la clave A conforme al documento oficial de España Digital 2026."
         }
       }
     },

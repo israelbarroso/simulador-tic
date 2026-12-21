@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.464 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.461 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27529,3 +27529,5 @@ Se cotejaron 11257, 11258 y 11278 con el bloque 7 de ITIC Academy. [EIPA, Centro
 Se cotejaron 4552, 4647, 10959, 11099, 11933 y 12014 con el bloque 7 de ITIC Academy. [Maslow, teoría de la motivación](https://psychclassics.yorku.ca/Maslow/motivation.htm?frame=0), [Center for Leadership Studies, liderazgo situacional](https://situational.com/situational-leadership/) y [Lewin, Lippitt y White, experimento de 1939](https://doi.org/bg5p57).
 
 Se cotejaron 7628, 9616 y 10171 con el bloque 7 de ITIC Academy. [Blake y Mouton, The Managerial Grid](https://eric.ed.gov/?id=ED023049), [Harvard Program on Negotiation, ZOPA](https://www.pon.harvard.edu/wp-content/uploads/images/posts/Negotiation-The-Game-Has-Changed-PON-Live-Presentation-and-Notes-1.pdf#page=17) y [Herzberg, One More Time](https://hbr.org/2003/01/one-more-time-how-do-you-motivate-employees).
+
+Se cotejaron 115, 740 y 742 con los bloques 6 y 20 de ITIC Academy. Se corrigió la clave de 742: los ejes añadidos son PERTE y RETECH. [BOE, RD 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032), [EUR-Lex, Década Digital](https://eur-lex.europa.eu/eli/dec/2022/2481/oj/spa) y [España Digital 2026](https://espanadigital.gob.es/sites/espanadigital/files/2025-05/Folleto%20Espa%C3%B1a%20Digital%202026.pdf).
