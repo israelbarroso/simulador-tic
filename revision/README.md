@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.556 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.550 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27489,3 +27489,5 @@ Se cotejaron 135, 137, 7505, 8792, 9862, 9918, 10695 y 10700 con los bloques 1, 
 Se cotejaron 776, 9363, 9454, 9459, 9478 y 11157 con el bloque 5 de ITIC Academy. En 776 se delimitó la pregunta a la regla general de autorización previa. [BOE, Ley General de Subvenciones](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977).
 
 Se cotejaron 4554, 8796, 8948, 9031 y 9034 con el bloque 6 de ITIC Academy. Se asignó A2-I-4 a los cuatro reactivos sobre la Agenda 2030. [Naciones Unidas, Agenda 2030](https://sdgs.un.org/2030agenda), [BOE, Ley 2/2015 de desindexación](https://www.boe.es/buscar/act.php?id=BOE-A-2015-3443) y [convocatoria A2 GSI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262).
+
+Se cotejaron 7511, 9033, 9040, 9041, 9042 y 9049 con el bloque 6 de ITIC Academy. Se asignó A2-I-4 a los tres reactivos sobre Agenda 2030. [EUR-Lex, Europa 2020](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:52010DC2020), [BOE, Ley 2/2011](https://www.boe.es/buscar/act.php?id=BOE-A-2011-4117), [ONU, Agenda 2030](https://sdgs.un.org/2030agenda) y [Reglamento 2021/1119 consolidado](https://eur-lex.europa.eu/eli/reg/2021/1119/spa).
