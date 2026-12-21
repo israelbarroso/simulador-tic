@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.350 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.341 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27309,3 +27309,5 @@ Se cotejaron 434, 701, 916, 961, 5081, 6505, 7535 y 7689 con modelado UML en el 
 Se cotejaron 9857, 9896, 9958, 10049, 10264, 10364, 10428, 10823, 10840, 10992, 11236 y 11314 con modelado UML en el bloque 38 de ITIC Academy. Se revisaron las relaciones estructurales, los diagramas de estructura y comportamiento y las restricciones OCL. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/About-UML) y [OCL 2.4](https://www.omg.org/spec/OCL/2.4/About-OCL).
 
 Se cotejaron 202, 203, 918, 7651, 8650, 8923, 9068, 9087, 9093 y 9702 con Scrum en el bloque 15 de ITIC Academy. Se comprobaron los eventos, las responsabilidades, el Product Backlog y las reglas del Sprint. [Guía Scrum 2020](https://scrumguides.org/scrum-guide.html).
+
+Se cotejaron 49, 875, 925, 9845, 10002, 10398, 10427, 10885 y 10900 con metodologías ágiles en el bloque 15 de ITIC Academy. Se corrigió el enlace oficial de PI Planning. [Scaled Agile, PI Planning](https://framework.scaledagile.com/pi-planning/), [Guía Scrum 2020](https://scrumguides.org/scrum-guide.html) y [Planning Poker](https://wingman-sw.com/articles/planning-poker).

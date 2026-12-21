@@ -502,9 +502,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 15,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Planificación de intervalos con SAFe."
         },
         "etiquetas": [
           "SAFe",
@@ -515,7 +515,7 @@
           "fecha": "2026-10-01",
           "fuentes": [
             {
-              "url": "https://framework.scaledagile.com/pi-planning./",
+              "url": "https://framework.scaledagile.com/pi-planning/",
               "referencia": "SAFe: PI Planning"
             },
             {

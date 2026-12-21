@@ -294,9 +294,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 15,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Estimación colaborativa con Planning Poker."
         },
         "etiquetas": [
           "Planning Poker",

@@ -1968,9 +1968,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Planificación de intervalos con SAFe."
       },
       "etiquetas": [
         "SAFe",
@@ -1981,7 +1981,7 @@
         "fecha": "2026-10-01",
         "fuentes": [
           {
-            "url": "https://framework.scaledagile.com/pi-planning./",
+            "url": "https://framework.scaledagile.com/pi-planning/",
             "referencia": "SAFe: PI Planning"
           },
           {
@@ -36083,9 +36083,9 @@
           "A2-III-1",
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Origen histórico de Scrum."
       },
       "etiquetas": [
         "Scrum",
@@ -38342,9 +38342,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Estimación colaborativa con Planning Poker."
       },
       "etiquetas": [
         "Planning Poker",
@@ -503086,9 +503086,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Certificación Professional Scrum Master I."
       },
       "etiquetas": [],
       "revision": {
@@ -508839,9 +508839,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Duración máxima del Sprint."
       },
       "etiquetas": [],
       "revision": {
@@ -523317,9 +523317,9 @@
           "A1-88"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Refinamiento del Product Backlog."
       },
       "etiquetas": [],
       "revision": {
@@ -524352,9 +524352,9 @@
           "A1-88"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Responsabilidad sobre el Sprint Backlog."
       },
       "etiquetas": [],
       "revision": {
@@ -540833,9 +540833,9 @@
           "A1-88"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Participantes de la Daily Scrum."
       },
       "etiquetas": [],
       "revision": {
@@ -541377,9 +541377,9 @@
           "A1-88"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje general en agilidad. Responsabilidades en el Scrum Team."
       },
       "etiquetas": [],
       "revision": {
