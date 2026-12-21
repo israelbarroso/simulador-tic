@@ -36,9 +36,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Clasificación empresarial y contratos de suministro (art. 77 LCSP)."
         },
         "etiquetas": [
           "Ley 9/2017, art. 77.1.c"
@@ -146,9 +146,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Instrumentos de racionalización de la contratación (art. 218 LCSP)."
         },
         "etiquetas": [
           "Ley 9/2017, art. 218"

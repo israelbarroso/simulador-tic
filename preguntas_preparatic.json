@@ -5862,9 +5862,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Pliego de prescripciones técnicas particulares (art. 124 LCSP)."
       },
       "etiquetas": [
         "PPTP",
@@ -220928,9 +220928,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Finalidad de la garantía provisional excepcional (art. 106.1 LCSP)."
       },
       "etiquetas": [
         "garantía provisional",
@@ -478116,9 +478116,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Clasificación empresarial y contratos de suministro (art. 77 LCSP)."
       },
       "etiquetas": [
         "Ley 9/2017, art. 77.1.c"
@@ -478192,9 +478192,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Instrumentos de racionalización de la contratación (art. 218 LCSP)."
       },
       "etiquetas": [
         "Ley 9/2017, art. 218"
@@ -478683,9 +478683,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Asistencia técnica de las mesas de contratación (art. 326.2 LCSP)."
       },
       "etiquetas": [
         "Ley 9/2017, artículo 326"
@@ -486620,9 +486620,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Nulidad por falta de publicidad preceptiva (arts. 39.2.c y 135 LCSP)."
       },
       "etiquetas": [
         "derecho público"
