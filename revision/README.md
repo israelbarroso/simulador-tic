@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.791 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.782 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27413,3 +27413,5 @@ Se cotejaron 11439, 11445, 11446, 11454, 11464, 11578, 11931 y 12085 con el bloq
 Se cotejaron 125, 8908, 9646 y 11339 con el bloque 1 de ITIC Academy, y 9177 con el bloque 5. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [Ley Orgánica del Poder Judicial](https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#a567) y [Ley General Presupuestaria](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50).
 
 Se cotejaron 129, 130, 652, 8531, 8938, 9440, 9452, 9456, 9614 y 9617 con el bloque 1 de ITIC Academy. Se comprobó el encaje en Cortes Generales, Poder Judicial, Ministerio Fiscal y policía judicial. [BOE, Constitución Española consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).
+
+Se cotejaron 9859, 10008, 10582, 10692, 11011, 11100, 11441, 11611 y 11886 con el bloque 1 de ITIC Academy. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [Ley Orgánica del Poder Judicial](https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666) y [Estatuto Orgánico del Ministerio Fiscal](https://www.boe.es/buscar/act.php?id=BOE-A-1982-837).
