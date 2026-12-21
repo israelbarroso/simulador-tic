@@ -29574,9 +29574,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6. Década Digital y capacidades digitales básicas (art. 4.1.1.a de la Decisión 2022/2481)."
       },
       "etiquetas": [
         "Década Digital",
@@ -343970,7 +343970,7 @@
       "tema": 0,
       "texto": "Como regla general, ¿cuándo debe un organismo del sector público realizar la evaluación de interoperabilidad que exige el artículo 3.1 del Reglamento (UE) 2024/903?",
       "opciones": [
-        "Antes de decidir sobre requisitos vinculantes nuevos o modificados sustancialmente que afecten a la interoperabilidad transfronteriza de servicios públicos digitales transeuropeos.",
+        "Antes de decidir sobre requisitos vinculantes nuevos o modificados que afecten a la interoperabilidad transfronteriza de servicios públicos digitales transeuropeos.",
         "Después de poner en funcionamiento cualquier servicio digital, aunque carezca de efectos transfronterizos.",
         "Al finalizar cada ejercicio presupuestario, aunque no se hayan adoptado requisitos.",
         "Únicamente cuando se produzca una interrupción de un servicio público digital."
@@ -343985,9 +343985,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Interoperabilidad de los servicios públicos digitales en la Unión Europea. Bloque de academia pendiente de cotejo."
+        "nota": "ITIC Academy, bloque 20. Evaluación de interoperabilidad transfronteriza (arts. 2.15 y 3.1 del Reglamento 2024/903)."
       },
       "etiquetas": [
         "Unión Europea",
@@ -344003,7 +344003,7 @@
             "referencia": "Reglamento (UE) 2024/903, artículos 2.15 y 3.1–2."
           }
         ],
-        "observaciones": "Se sustituye el acrónimo ambiguo por una obligación verificable de cooperación digital europea. Se conserva el enunciado anterior y el problema de identificación en el registro."
+        "observaciones": "Se sustituye el acrónimo ambiguo por una obligación verificable de cooperación digital europea. Se conserva el enunciado anterior y el problema de identificación en el registro. Se elimina la condición de que la modificación sea sustancial, que no figura en el artículo 3.1."
       }
     },
     {
@@ -398774,9 +398774,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6. Programa Europa Digital (art. 1 del Reglamento 2021/694)."
       },
       "etiquetas": [
         "Programa Europa Digital",
