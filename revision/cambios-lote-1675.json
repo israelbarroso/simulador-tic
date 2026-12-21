@@ -146,9 +146,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Elección e independencia del Defensor del Pueblo Europeo (art. 228 TFUE)."
         },
         "etiquetas": [
           "Defensor del Pueblo Europeo"
@@ -204,9 +204,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Categorías de competencias de la Unión (art. 2 TFUE)."
         },
         "etiquetas": [
           "competencias de la Unión"

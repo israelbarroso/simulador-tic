@@ -90,9 +90,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Adopción del euro por Malta en 2008 (Decisión 2007/504/CE)."
         },
         "etiquetas": [
           "Unión Europea, ficha de Malta"
@@ -198,9 +198,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Valor de referencia del déficit público (Protocolo n.º 12)."
         },
         "etiquetas": [
           "Protocolo n.º 12 sobre el procedimiento aplicable en caso de déficit excesivo, art. 1"
