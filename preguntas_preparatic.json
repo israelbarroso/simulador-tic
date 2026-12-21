@@ -446417,9 +446417,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Función supletoria e informadora de los principios generales del Derecho (art. 1.4 CC)."
       },
       "etiquetas": [
         "fuentes del derecho",
@@ -453268,9 +453268,9 @@
           "A1-8"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Efectos de la STC 79/2017 sobre la redacción original de la Ley 20/2013."
       },
       "etiquetas": [
         "unidad de mercado"
@@ -473384,9 +473384,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Tablón Edictal Único en el BOE (Ley 15/2014)."
       },
       "etiquetas": [
         "BOE, Ley 15/2014, preámbulo y artículo 25"
@@ -494677,9 +494677,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Efectos de la notificación practicada por ambos sistemas electrónicos (RD 203/2021)."
       },
       "etiquetas": [
         "Notificaciones electrónicas"
@@ -501550,9 +501550,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Trámites con identificación o firma por personal funcionario habilitado (RD 203/2021)."
       },
       "etiquetas": [],
       "revision": {
