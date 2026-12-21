@@ -87,14 +87,12 @@
         "comentarios": "El artículo 124.1 encomienda al Ministerio Fiscal velar por la independencia de los tribunales y procurar ante ellos la satisfacción del interés social.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Defensa de la independencia de los tribunales por el Ministerio Fiscal (art. 124.1 CE). Sin correspondencia directa en el programa común A2 GSI."
         },
         "etiquetas": [],
         "revision": {
@@ -141,14 +139,12 @@
         "comentarios": "El artículo 127.1 remite a la ley el sistema de asociaciones profesionales y prohíbe que jueces, magistrados y fiscales en activo pertenezcan a partidos políticos o sindicatos.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Asociación profesional de jueces, magistrados y fiscales (art. 127.1 CE). Sin correspondencia directa en el programa común A2 GSI."
         },
         "etiquetas": [],
         "revision": {
@@ -195,14 +191,12 @@
         "comentarios": "El artículo 120.2 establece la oralidad predominante del procedimiento, especialmente en materia criminal.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Oralidad del procedimiento judicial (art. 120.2 CE). Sin correspondencia directa en el programa común A2 GSI."
         },
         "etiquetas": [],
         "revision": {

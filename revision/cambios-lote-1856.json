@@ -89,12 +89,12 @@
         "comentarios": "C. El artículo 81.1 reserva a la ley orgánica la aprobación de los Estatutos de Autonomía.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-3"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Estatutos de Autonomía y reserva de ley orgánica (art. 81.1 CE). Sin correspondencia directa en el programa común A2 GSI."
         },
         "etiquetas": [
           "Estatutos de Autonomía"

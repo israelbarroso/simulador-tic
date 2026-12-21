@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.759 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.749 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27421,3 +27421,5 @@ Se cotejaron 653, 654, 655, 657, 7508, 9148, 9458, 9692, 10102 y 10261 con el bl
 Se cotejaron 10322, 10399, 10408, 10413, 10443, 10581, 10664, 10790, 10816 y 11139 con el bloque 1 de ITIC Academy. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [Ley del Gobierno](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a1) y [Ley de Bases del Régimen Local](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a11).
 
 Se cotejaron 10697, 11140 y 11479 con el bloque 1 de ITIC Academy. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69), [Código de Castilla y León](https://www.boe.es/biblioteca_juridica/codigos/pdf/241_Codigo_de_Castilla_y_Leon.pdf) y [Estatuto de Autonomía para Andalucía](https://www.boe.es/buscar/act.php?id=BOE-A-2007-5825#a58).
+
+Se cotejaron 9582, 11440, 11442, 11443, 11444, 11447, 11448, 11449, 11450 y 11451 con el bloque 1 de ITIC Academy. Se asignó A1-3 a los estatutos y A1-2 a las preguntas de Justicia. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [Ley Orgánica del Tribunal del Jurado](https://www.boe.es/buscar/act.php?id=BOE-A-1995-12095#a2), [convocatoria A1](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938) y [convocatoria A2 GSI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262).

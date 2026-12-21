@@ -87,14 +87,12 @@
         "comentarios": "El artículo 122.3 exige tres quintos de los miembros de cada Cámara para la elección de sus cuatro vocales de procedencia jurídica.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Mayoría para proponer vocales juristas del CGPJ (art. 122.3 CE). Sin correspondencia directa en el programa común A2 GSI."
         },
         "etiquetas": [],
         "revision": {
@@ -141,14 +139,12 @@
         "comentarios": "El artículo 152.1 atribuye al Tribunal Superior de Justicia esa posición dentro de la organización judicial de la comunidad autónoma.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Tribunales superiores de justicia (art. 152.1 CE). Sin correspondencia directa en el programa común A2 GSI."
         },
         "etiquetas": [],
         "revision": {
@@ -195,14 +191,12 @@
         "comentarios": "La justicia emana del pueblo y se administra en nombre del Rey por los jueces y magistrados integrantes del Poder Judicial.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Ejercicio de la justicia en nombre del Rey (art. 117.1 CE). Sin correspondencia directa en el programa común A2 GSI."
         },
         "etiquetas": [],
         "revision": {
@@ -249,14 +243,12 @@
         "comentarios": "El Tribunal del Jurado se compone de nueve jurados titulares y un magistrado que lo preside. Al juicio asisten además dos jurados suplentes.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Composición del Tribunal del Jurado (art. 2.1 de la LO 5/1995). Sin correspondencia directa en el programa común A2 GSI."
         },
         "etiquetas": [],
         "revision": {
