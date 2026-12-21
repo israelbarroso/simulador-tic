@@ -5709,9 +5709,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Nulidad por omisión total del procedimiento."
       },
       "etiquetas": [
         "nulidad"
@@ -6522,7 +6522,7 @@
       "opciones": [
         "FACe",
         "VALIDe",
-        "Plataforma de intermedicación",
+        "Plataforma de Intermediación de Datos.",
         "NEDAES"
       ],
       "respuesta_correcta": 2,
@@ -6535,9 +6535,9 @@
           "A2-I-9",
           "A2-I-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Derecho a no aportar documentos e intermediación de datos."
       },
       "etiquetas": [
         "intermediacion",
@@ -6552,7 +6552,7 @@
             "referencia": "OBSAE: Intermediación de datos"
           }
         ],
-        "observaciones": "La Plataforma de Intermediación facilita consultas de datos entre administraciones para evitar solicitar documentos a la ciudadanía. Se conserva la respuesta."
+        "observaciones": "La Plataforma de Intermediación facilita consultas de datos entre administraciones para evitar solicitar documentos a la ciudadanía. Se conserva la respuesta. Se corrigió la errata en el nombre del servicio."
       }
     },
     {
@@ -26562,9 +26562,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Actos de instrucción."
       },
       "etiquetas": [
         "procedimiento-administrativo",
@@ -26602,9 +26602,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Certificación del silencio administrativo."
       },
       "etiquetas": [
         "silencio-administrativo"
@@ -31156,9 +31156,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Entrada en vigor de la Ley 39/2015."
       },
       "etiquetas": [
         "Ley 39/2015",
@@ -31374,9 +31374,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Metadatos de copias electrónicas auténticas."
       },
       "etiquetas": [
         "Ley 39/2015",
@@ -218408,9 +218408,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Interposición del recurso de alzada."
       },
       "etiquetas": [
         "recurso de alzada",
@@ -218517,9 +218517,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Acumulación de procedimientos."
       },
       "etiquetas": [
         "Ley 39/2015",
@@ -229447,9 +229447,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Clasificación oficial cotejada con BOE-A-2025-25938: A1-8; A2-I-8. No se asigna bloque de Academy sin correspondencia específica documentada."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Plazo de la tramitación simplificada."
       },
       "etiquetas": [
         "temario oficial",
@@ -255637,9 +255637,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Titulares de la potestad reglamentaria."
       },
       "etiquetas": [
         "Ley 39/2015",
@@ -255801,9 +255801,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Interoperabilidad de registros de apoderamientos."
       },
       "etiquetas": [
         "REA",
@@ -397642,9 +397642,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Anulabilidad y desviación de poder."
       },
       "etiquetas": [
         "Ley 39/2015",

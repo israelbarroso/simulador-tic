@@ -154,9 +154,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Clasificación oficial cotejada con BOE-A-2025-25938: A1-8; A2-I-8. No se asigna bloque de Academy sin correspondencia específica documentada."
+          "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Plazo de la tramitación simplificada."
         },
         "etiquetas": [
           "temario oficial",
