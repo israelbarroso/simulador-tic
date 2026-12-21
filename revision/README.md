@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.134 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.126 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27343,3 +27343,5 @@ Se cotejaron 11511, 11514, 11519, 11521, 11624, 11677, 11711, 11754, 11758, 1175
 Se cotejaron 25 preguntas de MÉTRICA v3, entre los identificadores 11882 y 12118, con los bloques 38 y 39. Se registró el encaje en análisis, diseño, planificación, pruebas y mantenimiento. Las fichas conservan los originales y las referencias específicas. [PAe, Técnicas y Prácticas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=34).
 
 Se cotejaron 54, 106, 161, 235, 871, 3591, 5070, 7638, 8598, 8607, 8700 y 8704 con el bloque 22 de ITIC Academy. Se registró el encaje en principios, requisitos, continuidad, incidentes y evaluación de la conformidad del ENS. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191).
+
+Se cotejaron 8710, 8715, 8717, 8722, 8727, 8738, 9749 y 10687 con el bloque 22 de ITIC Academy. Se corrigió la referencia de 8727 al artículo 33.7, que regula la notificación de los prestadores privados al INCIBE-CERT. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-5).

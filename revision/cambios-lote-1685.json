@@ -82,7 +82,7 @@
         "id": 8727,
         "bloque": 0,
         "tema": 0,
-        "texto": "Según el artículo 33.4 del Real Decreto 311/2022, ¿a través de qué equipo notifican a INCIBE los incidentes que les afecten las organizaciones privadas que prestan servicios a entidades públicas?",
+        "texto": "Según el artículo 33.7 del Real Decreto 311/2022, ¿a qué centro de respuesta deben notificar los incidentes que les afecten las organizaciones privadas que prestan servicios a entidades públicas?",
         "opciones": [
           "CCN-CERT, como único canal directo.",
           "INCIBE-CERT.",
@@ -90,7 +90,7 @@
           "El equipo de respuesta de cualquier ministerio."
         ],
         "respuesta_correcta": 1,
-        "comentarios": "B. El equipo de respuesta de INCIBE recibe la notificación y pone el incidente inmediatamente en conocimiento de CCN-CERT.",
+        "comentarios": "B. El artículo 33.7 establece que los prestadores privados notifiquen al INCIBE-CERT, que debe informar inmediatamente al CCN-CERT.",
         "clasificacion": {
           "A1": [
             "A1-48"
@@ -98,9 +98,9 @@
           "A2": [
             "A2-I-9"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 22,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Notificación al INCIBE-CERT por prestadores privados."
         },
         "etiquetas": [
           "notificación",
@@ -112,10 +112,10 @@
           "fuentes": [
             {
               "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a33",
-              "referencia": "Real Decreto 311/2022, artículo 33.4"
+              "referencia": "Real Decreto 311/2022, artículo 33.7"
             }
           ],
-          "observaciones": "B. El equipo de respuesta de INCIBE recibe la notificación y pone el incidente inmediatamente en conocimiento de CCN-CERT."
+          "observaciones": "B. El artículo 33.7 establece que los prestadores privados notifiquen al INCIBE-CERT, que debe informar inmediatamente al CCN-CERT. Se corrigió la cita al apartado 33.4 el 21 de diciembre de 2026."
         }
       }
     },
