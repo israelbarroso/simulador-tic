@@ -200,9 +200,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Actualización del catálogo de requisitos en DSI."
         },
         "etiquetas": [],
         "revision": {
