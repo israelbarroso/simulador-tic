@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.730 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.724 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27429,3 +27429,5 @@ Se cotejaron 8532, 9933, 11452, 11453, 11455 y 11630 con el bloque 1 de ITIC Aca
 Se cotejaron 132, 133, 134, 136, 764, 765 y 766 con el bloque 2 de ITIC Academy. Se asignó A1-5 a la pregunta 764 sobre el Comité Europeo de las Regiones. [EUR-Lex, Tratado de la Unión Europea](https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es), [Tratado de Funcionamiento de la Unión Europea](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) y [Europa 2020](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:52010DC2020).
 
 Se cotejaron 4326, 4327, 4328, 4385 y 8676 con el bloque 2 de ITIC Academy. La pregunta 8365 se cotejó con el bloque 1 y se reasignó a A1-3. [EUR-Lex, Tratados y protocolos](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ%3AC%3A2016%3A202%3AFULL) y [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152).
+
+Se cotejaron 9170, 9175, 9178, 9586, 9684 y 9699 con el bloque 2 de ITIC Academy. [EUR-Lex, Tratados de la UE](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ%3AC%3A2016%3A202%3AFULL) y [Decisión 88/591 sobre el Tribunal de Primera Instancia](https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A31988D0591).

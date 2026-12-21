@@ -477697,9 +477697,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Orientaciones y prioridades políticas del Consejo Europeo (art. 15.1 TUE)."
       },
       "etiquetas": [
         "Consejo Europeo, How the European Council works"
@@ -477888,9 +477888,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Tribunal de Cuentas en el marco institucional de la UE (art. 13.1 TUE)."
       },
       "etiquetas": [
         "Tratado de la Unión Europea, artículo 13"
@@ -478001,9 +478001,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Ejecución del presupuesto de la UE por la Comisión (art. 317 TFUE)."
       },
       "etiquetas": [
         "Tratado de Funcionamiento de la Unión Europea, artículo 317"
@@ -493443,9 +493443,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Efectos jurídicos de las directivas (art. 288 TFUE)."
       },
       "etiquetas": [
         "Directivas"
@@ -497211,9 +497211,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Creación del Tribunal de Primera Instancia (Decisión 88/591)."
       },
       "etiquetas": [
         "Tribunal de Primera Instancia"
@@ -497767,9 +497767,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Convocatoria del Consejo (art. 237 TFUE)."
       },
       "etiquetas": [],
       "revision": {

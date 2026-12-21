@@ -146,9 +146,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Ejecución del presupuesto de la UE por la Comisión (art. 317 TFUE)."
         },
         "etiquetas": [
           "Tratado de Funcionamiento de la Unión Europea, artículo 317"

@@ -258,9 +258,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Orientaciones y prioridades políticas del Consejo Europeo (art. 15.1 TUE)."
         },
         "etiquetas": [
           "Consejo Europeo, How the European Council works"
