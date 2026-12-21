@@ -163,7 +163,7 @@
         "id": 4373,
         "bloque": 0,
         "tema": 0,
-        "texto": "En relación a la reforma constitucional:",
+        "texto": "¿Cuál de las siguientes afirmaciones sobre la reforma constitucional es correcta?",
         "opciones": [
           "La iniciativa para la reforma constitucional corresponde al Gobierno, al Congreso, al Senado y a la Corona.",
           "No podrá iniciarse la reforma constitucional en tiempo de vigencia del estado de alarma.",
@@ -171,7 +171,7 @@
           "Aprobada la reforma por las Cortes Generales, será sometida a referéndum para su ratificación, en el cual debe alcanzar una mayoría de dos tercios."
         ],
         "respuesta_correcta": 1,
-        "comentarios": "Se corrigen tres afirmaciones incorrectas del reactivo original para dejar una sola respuesta falsa. El artículo 167 prevé la mayoría de tres quintos y un referéndum solo si lo solicita, en quince días, una décima parte de cualquiera de las Cámaras; la mayoría de dos tercios y referéndum obligatorio corresponden al procedimiento agravado del artículo 168. El artículo 169 prohíbe iniciar la reforma en guerra o durante los estados del artículo 116. Clave D.",
+        "comentarios": "La opción B es correcta: el artículo 169 impide iniciar la reforma en tiempo de guerra o durante cualquiera de los estados del artículo 116, incluido el de alarma. La Corona carece de iniciativa de reforma (arts. 166 y 87.1 y 87.2). La regla ordinaria es de tres quintos en cada Cámara. El artículo 167.3 regula el referéndum a petición de una décima parte de cualquiera de las Cámaras, sin exigir dos tercios de los votos del referéndum.",
         "clasificacion": {
           "A1": [
             "A1-1"
@@ -179,9 +179,9 @@
           "A2": [
             "A2-I-1"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Reforma constitucional y estados excepcionales (arts. 116 y 166 a 169)."
         },
         "etiquetas": [
           "reforma constitucional",
@@ -210,7 +210,7 @@
               "referencia": "Convocatoria A2 GSI 2025, anexo IX, tema I-1: Constitución, derechos y garantías."
             }
           ],
-          "observaciones": "Se corrigen tres afirmaciones incorrectas del reactivo original para dejar una sola respuesta falsa. El artículo 167 prevé la mayoría de tres quintos y un referéndum solo si lo solicita, en quince días, una décima parte de cualquiera de las Cámaras; la mayoría de dos tercios y referéndum obligatorio corresponden al procedimiento agravado del artículo 168. El artículo 169 prohíbe iniciar la reforma en guerra o durante los estados del artículo 116. Clave D."
+          "observaciones": "La opción B es correcta: el artículo 169 impide iniciar la reforma en tiempo de guerra o durante cualquiera de los estados del artículo 116, incluido el de alarma. La Corona carece de iniciativa de reforma (arts. 166 y 87.1 y 87.2). La regla ordinaria es de tres quintos en cada Cámara. El artículo 167.3 regula el referéndum a petición de una décima parte de cualquiera de las Cámaras, sin exigir dos tercios de los votos del referéndum."
         }
       }
     },
