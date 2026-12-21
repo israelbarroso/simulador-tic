@@ -212,14 +212,14 @@
         "id": 749,
         "bloque": 0,
         "tema": 0,
-        "texto": "¿Qué conjunto de metas de servicios públicos digitales establece para 2030 el artículo 4.4 de la Decisión (UE) 2022/2481?",
+        "texto": "¿Qué conjunto de metas de servicios públicos digitales establece para 2030 el artículo 4.1.4 de la Decisión (UE) 2022/2481?",
         "opciones": [
-          "Que todos los servicios públicos clave estén disponibles en línea, toda la ciudadanía tenga acceso a sus historiales médicos electrónicos y todas las personas puedan acceder a una identificación electrónica segura y reconocida.",
+          "Prestación en línea accesible del 100 % de los servicios públicos esenciales y acceso de toda la ciudadanía de la Unión tanto a sus historiales médicos electrónicos como a una identificación electrónica segura y reconocida en toda la Unión.",
           "Que el 80 % de la ciudadanía utilice una identidad electrónica y que la mitad de los servicios públicos estén disponibles en línea.",
           "Que todos los historiales médicos sean públicos y que las identificaciones electrónicas sean obligatorias.",
           "Que cada Estado miembro digitalice únicamente los servicios relacionados con la sanidad."
         ],
-        "respuesta_correcta": 3,
+        "respuesta_correcta": 0,
         "comentarios": "Se corrige: el original daba por válida la opción «todas» aunque el 80 % de uso de identidad electrónica no es el objetivo final aprobado. La Decisión (UE) 2022/2481 establece tres metas del 100 %: servicios públicos clave disponibles en línea, acceso a historiales médicos electrónicos y acceso a una identificación electrónica segura y reconocida. El 80 % corresponde a otros indicadores o propuestas previas, no a este objetivo final.",
         "clasificacion": {
           "A1": [
@@ -227,9 +227,9 @@
             "A1-22"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Metas de digitalización de los servicios públicos (art. 4.1.4 de la Decisión 2022/2481)."
         },
         "etiquetas": [
           "Década Digital 2030",

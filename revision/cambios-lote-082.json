@@ -215,12 +215,12 @@
         "texto": "Según el Índice de Acceso Digital (IAD o DAI) presentado por la UIT en 2003, ¿qué mide este índice?",
         "opciones": [
           "Brecha Digital.",
-          "Índice de Acceso Digital.",
+          "La capacidad general de las personas de un país para acceder a las TIC y utilizarlas.",
           "Índice de Uso Digital.",
           "Brecha de Acceso."
         ],
         "respuesta_correcta": 1,
-        "comentarios": "Se mantiene B. La denominación española es Índice de Acceso Digital (IAD), equivalente al Digital Access Index (DAI) de la UIT. La pregunta queda fechada en el índice presentado en 2003; no se afirma que sea el indicador vigente de la UIT.",
+        "comentarios": "El índice histórico de la UIT mide la capacidad de acceso y uso de las TIC. Tiene en cuenta infraestructura, asequibilidad, conocimientos, calidad y uso efectivo.",
         "clasificacion": {
           "A1": [
             "A1-18"
@@ -228,9 +228,9 @@
           "A2": [
             "A2-I-6"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Índice de Acceso Digital de la UIT de 2003."
         },
         "etiquetas": [
           "UIT",
