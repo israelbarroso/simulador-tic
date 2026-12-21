@@ -257628,9 +257628,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Lenguajes de marcado HTML y XML."
       },
       "etiquetas": [
         "XML",
@@ -260073,9 +260073,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Celdas de datos de una tabla HTML."
       },
       "etiquetas": [
         "HTML",
@@ -260249,9 +260249,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Relación histórica entre HTML 4.01 y SGML."
       },
       "etiquetas": [
         "HTML",
@@ -344607,9 +344607,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Elementos estándar y nombres de elementos personalizados."
       },
       "etiquetas": [
         "HTML Living Standard",
@@ -354404,9 +354404,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Hojas de estilo CSS."
       },
       "etiquetas": [
         "CSS",
@@ -407999,9 +407999,9 @@
           "A2-II-9",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Declaración DOCTYPE de HTML."
       },
       "etiquetas": [
         "HTML",
@@ -463851,9 +463851,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Declaración DOCTYPE de HTML."
       },
       "etiquetas": [
         "HTML",
@@ -487640,9 +487640,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Comillas en atributos XHTML."
       },
       "etiquetas": [
         "W3C, XHTML 1.0"
@@ -490312,9 +490312,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Elementos heredados de HTML 4."
       },
       "etiquetas": [
         "HTML"
@@ -490626,9 +490626,9 @@
         "A2": [
           "A2-III-14"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en desarrollo web. Consultas de medios según la ventana gráfica."
       },
       "etiquetas": [
         "Media Queries"
