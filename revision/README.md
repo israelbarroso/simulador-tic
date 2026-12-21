@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.317 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.305 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27315,3 +27315,5 @@ Se cotejaron 49, 875, 925, 9845, 10002, 10398, 10427, 10885 y 10900 con metodolo
 Se cotejaron 211, 212, 306, 363, 370, 422, 428, 435, 436, 437, 438 y 700 con MÉTRICA v3 en los bloques 38 y 39 de ITIC Academy. Se registró el encaje de planificación, diseño, técnicas, perfiles, configuración, calidad y mantenimiento. [PAe, mantenimiento en MÉTRICA v3](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Ae15c0c5b-dd9c-4e48-82e3-9e36ba18e839/METRICA_V3_Mantenimiento_de_Sistemas_de_Informacion.pdf).
 
 Se cotejaron 704, 840, 841, 842, 879, 880, 888, 891, 894, 897, 898 y 903 con procesos y técnicas de MÉTRICA v3 del bloque 38 de ITIC Academy. Las fichas conservan las referencias de cada proceso y actividad. [PAe, técnicas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf).
+
+Se cotejaron 908, 910, 915, 927, 929, 932, 939, 940, 954, 964, 967 y 971 con MÉTRICA v3 en los bloques 38 y 39 de ITIC Academy. Se registró el encaje de planificación, prototipos, diagramas de flujo de datos, diseño, documentación, aseguramiento de calidad y regresión. [PAe, introducción a MÉTRICA v3](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Afa21fe9d-7790-4cb4-be89-023b6f8fe954/METRICA_V3_Introduccion.pdf).

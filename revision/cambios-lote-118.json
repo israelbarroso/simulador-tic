@@ -166,9 +166,9 @@
           "A2": [
             "A2-III-6"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 39,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 39, Calidad y mantenimiento. Encaje general en MÉTRICA v3. Revisión de la formación de usuarios en CSI-CAL 4."
         },
         "etiquetas": [
           "MÉTRICA v3",
@@ -283,9 +283,9 @@
           "A2": [
             "A2-III-3"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en MÉTRICA v3. Participación de usuarios en el prototipado."
         },
         "etiquetas": [
           "prototipos",
