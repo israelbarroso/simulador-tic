@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.014 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.005 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27365,3 +27365,5 @@ Se cotejaron 141, 162, 660, 661, 767, 772, 4330, 4332, 4553, 5021, 5024 y 7509 c
 Se cotejaron 7625, 8363, 8403, 8534, 8541, 8680, 8941, 8943, 9144, 9361 y 9445 con el bloque 3 de ITIC Academy. Se precisó en 8941 la distinción entre dictar electrónicamente una resolución y el medio para notificarla. [BOE, Ley 39/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).
 
 Se cotejaron 9474, 9479, 9804, 9879, 10104, 10324 y 10386 con el bloque 3 de ITIC Academy. Se registró el encaje en revisión de oficio, expediente, consulta de documentos, vía administrativa e iniciación. [BOE, Ley 39/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).
+
+Se cotejaron 10584, 10693, 10701, 10702, 10874, 10898, 10901, 11013 y 11221 con el bloque 3 de ITIC Academy. Se ajustó la redacción de la opción correcta en 10702, sobre la declaración de lesividad. [BOE, Ley 39/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).

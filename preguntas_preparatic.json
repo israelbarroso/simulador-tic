@@ -529986,9 +529986,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Calificación de recursos."
       },
       "etiquetas": [],
       "revision": {
@@ -533895,9 +533895,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Plazo de resolución de alzada."
       },
       "etiquetas": [],
       "revision": {
@@ -534175,9 +534175,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Capacidad de actuación de menores."
       },
       "etiquetas": [],
       "revision": {
@@ -534200,7 +534200,7 @@
       "opciones": [
         "Siempre puede impugnarlo",
         "Cuando el acto sea perjudicial para el interesado",
-        "Cuando lo haya declarado lesivo para el interés público",
+        "La declaración de lesividad para el interés público.",
         "Nunca puede impugnarlo"
       ],
       "respuesta_correcta": 2,
@@ -534212,9 +534212,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Declaración de lesividad."
       },
       "etiquetas": [],
       "revision": {
@@ -540435,9 +540435,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Recurso extraordinario de revisión."
       },
       "etiquetas": [],
       "revision": {
@@ -541304,9 +541304,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Apoderamiento apud acta."
       },
       "etiquetas": [],
       "revision": {
@@ -541415,9 +541415,9 @@
           "A2-I-8",
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Habilitación de representantes."
       },
       "etiquetas": [],
       "revision": {
@@ -545476,9 +545476,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Intereses legítimos colectivos."
       },
       "etiquetas": [],
       "revision": {
@@ -553006,9 +553006,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Nulidad por omisión total del procedimiento."
       },
       "etiquetas": [],
       "revision": {
