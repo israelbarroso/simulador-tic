@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.416 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.402 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27297,3 +27297,5 @@ Se cotejaron 173, 674, 5097, 9320, 9335, 9485, 9548, 10419 y 11105 con servicios
 Se cotejaron 676, 806, 9497, 9571, 10720 y 11598 con arquitectura orientada a servicios y servicios web del bloque 28 de ITIC Academy. Se comprobaron las restricciones de REST, las descripciones de servicios y el caso histórico de JAX-RPC. [Fielding, estilo REST](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm), [W3C, arquitectura de servicios web](https://www.w3.org/TR/ws-arch/), [OASIS, modelo de referencia SOA](https://docs.oasis-open.org/soa-rm/v1.0/soa-rm.html) y [Oracle, JAX-RPC](https://docs.oracle.com/javaee/1.4/tutorial/doc/JAXRPC3.html).
 
 Se cotejaron 63, 93, 102 y 8391 con pruebas de software del bloque 39 de ITIC Academy. Se comprobaron el origen de BDD, las pruebas de regresión y la distinción entre verificación y validación. [Dan North, BDD](https://dannorth.net/blog/introducing-bdd/), [NASA, verificación y validación](https://www.nasa.gov/reference/2-4-distinctions-between-product-verification-and-product-validation/) e [ISTQB, programa CTFL](https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf).
+
+Se cotejaron 75, 208, 240, 241, 244, 250, 253, 257, 259, 263, 266, 270, 271 y 273 con modelado UML en el bloque 38 de ITIC Academy. Se comprobaron los tipos de diagramas, sus usos y la representación de asociaciones. [OMG, UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/About-UML).
