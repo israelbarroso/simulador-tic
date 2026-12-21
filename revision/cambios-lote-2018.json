@@ -200,9 +200,9 @@
             "A2-I-1",
             "A2-I-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Garantías frente al uso de la informática (art. 18.4)."
         },
         "etiquetas": [],
         "revision": {
