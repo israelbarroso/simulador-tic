@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.001 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.991 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27369,3 +27369,5 @@ Se cotejaron 9474, 9479, 9804, 9879, 10104, 10324 y 10386 con el bloque 3 de ITI
 Se cotejaron 10584, 10693, 10701, 10702, 10874, 10898, 10901, 11013 y 11221 con el bloque 3 de ITIC Academy. Se ajustó la redacción de la opción correcta en 10702, sobre la declaración de lesividad. [BOE, Ley 39/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).
 
 Se cotejaron 9171, 11223, 11975 y 12084 con el bloque 3 de ITIC Academy. Las preguntas tratan la identificación electrónica en su contexto histórico, la jerarquía reglamentaria, el régimen jurídico del sector público y las copias auténticas. [BOE, Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) y [Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
+
+Se cotejaron 139, 697, 769, 770, 790, 4329, 4331, 7621, 7623 y 7624 con los bloques 1 y 3 de ITIC Academy. Se registró el encaje en organización de la AGE, régimen jurídico del sector público y actuación electrónica. [BOE, Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).

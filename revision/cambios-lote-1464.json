@@ -38,9 +38,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Planes de actuación y distribución de competencias."
         },
         "etiquetas": [
           "Ley 40/2015",
@@ -184,9 +184,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Nombramiento de delegados del Gobierno."
         },
         "etiquetas": [
           "AGE",
@@ -260,9 +260,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Rango de los subdelegados del Gobierno."
         },
         "etiquetas": [
           "AGE",
