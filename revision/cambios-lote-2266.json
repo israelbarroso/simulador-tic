@@ -38,9 +38,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1. Subdelegaciones del Gobierno por provincia."
         },
         "etiquetas": [],
         "revision": {
@@ -92,9 +92,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1. Coordinación y colaboración por los delegados."
         },
         "etiquetas": [],
         "revision": {
@@ -254,9 +254,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 3. Naturaleza de las entidades públicas empresariales."
         },
         "etiquetas": [],
         "revision": {

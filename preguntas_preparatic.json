@@ -552897,9 +552897,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Convenios interadministrativos."
       },
       "etiquetas": [],
       "revision": {
@@ -555871,9 +555871,9 @@
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Composición del sector público institucional estatal."
       },
       "etiquetas": [],
       "revision": {
@@ -555908,9 +555908,9 @@
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Definición de Administraciones Públicas."
       },
       "etiquetas": [],
       "revision": {
@@ -557556,9 +557556,9 @@
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Delegaciones del Gobierno por comunidad autónoma."
       },
       "etiquetas": [],
       "revision": {
@@ -558901,9 +558901,9 @@
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Selección de personal directivo de agencias estatales."
       },
       "etiquetas": [],
       "revision": {
@@ -559556,9 +559556,9 @@
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Régimen de las universidades públicas."
       },
       "etiquetas": [],
       "revision": {
@@ -567860,9 +567860,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Organización central, territorial y exterior."
       },
       "etiquetas": [],
       "revision": {
@@ -567897,9 +567897,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Funciones de la Subsecretaría del ministerio."
       },
       "etiquetas": [],
       "revision": {
@@ -567971,9 +567971,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Subdelegaciones del Gobierno por provincia."
       },
       "etiquetas": [],
       "revision": {
@@ -568008,9 +568008,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Coordinación y colaboración por los delegados."
       },
       "etiquetas": [],
       "revision": {
@@ -568119,9 +568119,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Naturaleza de las entidades públicas empresariales."
       },
       "etiquetas": [],
       "revision": {
@@ -577116,9 +577116,9 @@
           "A1-6"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Principios de organización de la AGE."
       },
       "etiquetas": [],
       "revision": {
@@ -577732,9 +577732,9 @@
           "A1-4"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Regla contra la duplicación de órganos."
       },
       "etiquetas": [],
       "revision": {
@@ -578858,9 +578858,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Economía, suficiencia y adecuación de medios."
       },
       "etiquetas": [],
       "revision": {
