@@ -95,9 +95,9 @@
           "A2": [
             "A2-I-9"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 22,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Condiciones de autenticación en zonas controladas."
         },
         "etiquetas": [
           "autenticación",
@@ -208,9 +208,9 @@
           "A2": [
             "A2-I-9"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 22,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Plan de Adecuación y guía CCN-STIC 806."
         },
         "etiquetas": [
           "CCN-STIC 806",
