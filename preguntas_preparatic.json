@@ -534037,9 +534037,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Reforma del Estatuto de Castilla y León (art. 91.2)."
       },
       "etiquetas": [],
       "revision": {
@@ -550041,9 +550041,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Competencia andaluza sobre tecnologías de la sociedad de la información (art. 58.1.2.º del Estatuto)."
       },
       "etiquetas": [],
       "revision": {
@@ -562423,9 +562423,9 @@
         "A2": [
           "A2-I-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Elección provincial y designación autonómica de senadores (art. 69.2 y 69.5 CE)."
       },
       "etiquetas": [],
       "revision": {

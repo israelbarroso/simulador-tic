@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.762 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.759 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27419,3 +27419,5 @@ Se cotejaron 9859, 10008, 10582, 10692, 11011, 11100, 11441, 11611 y 11886 con e
 Se cotejaron 653, 654, 655, 657, 7508, 9148, 9458, 9692, 10102 y 10261 con el bloque 1 de ITIC Academy. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) y [Ley 7/1985, reguladora de las Bases del Régimen Local](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392).
 
 Se cotejaron 10322, 10399, 10408, 10413, 10443, 10581, 10664, 10790, 10816 y 11139 con el bloque 1 de ITIC Academy. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [Ley del Gobierno](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a1) y [Ley de Bases del Régimen Local](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a11).
+
+Se cotejaron 10697, 11140 y 11479 con el bloque 1 de ITIC Academy. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69), [Código de Castilla y León](https://www.boe.es/biblioteca_juridica/codigos/pdf/241_Codigo_de_Castilla_y_Leon.pdf) y [Estatuto de Autonomía para Andalucía](https://www.boe.es/buscar/act.php?id=BOE-A-2007-5825#a58).
