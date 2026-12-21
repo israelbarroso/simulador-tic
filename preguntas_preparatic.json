@@ -176836,9 +176836,9 @@
         "A2": [
           "A2-II-16"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6. Flexibilidad organizativa en el trabajo a distancia (preámbulo de la Ley 10/2021)."
       },
       "etiquetas": [
         "teletrabajo",
@@ -518813,9 +518813,9 @@
           "A1-46"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 49,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 49. Informe REINA sobre recursos TIC de la Administración del Estado."
       },
       "etiquetas": [],
       "revision": {
@@ -555943,14 +555943,14 @@
       "comentarios": "La ley distingue dependencia moderada, dependencia severa y gran dependencia, correspondientes a los grados I, II y III.",
       "clasificacion": {
         "A1": [
-          "A1-19"
+          "A1-16"
         ],
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6. Grados de dependencia (art. 26.1 de la Ley 39/2006)."
       },
       "etiquetas": [],
       "revision": {

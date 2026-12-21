@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.479 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.476 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27521,3 +27521,5 @@ Se cotejaron 729, 749, 752 y 754 con el bloque 6 de ITIC Academy. Se corrigieron
 Se cotejaron 738, 744, 746 y 759 con el bloque 6 de ITIC Academy. Se comprobó el denominador del indicador STEM y la diferencia entre los ejes originales y los añadidos en la actualización de España Digital. [ONTSI, Brecha digital de género 2023](https://www.ontsi.es/en/node/15659) y [agenda España Digital 2026](https://espanadigital.gob.es/sites/espanadigital/files/2025-05/Folleto%20Espa%C3%B1a%20Digital%202026.pdf).
 
 Se cotejaron 757, 760, 11345 y 11364 con el bloque 6 de ITIC Academy. Se reclasificaron 11345 y 11364 en A1-16 y A2-I-5. [Comisión Europea, DESI 2022](https://www.parlament.gv.at/dokument/XXVII/EU/110047/imfname_11171401.pdf#page=155), [EUR-Lex, Horizonte Europa](https://eur-lex.europa.eu/eli/reg/2021/695/oj/spa), [BOE, LO 1/2004](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a1) y [LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a70).
+
+Se cotejaron 3605 y 11302 con el bloque 6 de ITIC Academy y 10274 con el bloque 49, Servicios Comunes. Se reclasificó la pregunta sobre dependencia en A1-16 y A2-I-5. [BOE, Ley 10/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-11472), [Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a26) y [PAe, informe REINA](https://administracionelectronica.gob.es/pae_Home/pae_OBSAE/pae_Informes/pae_InformeREINA.html).
