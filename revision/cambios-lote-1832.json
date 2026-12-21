@@ -88,9 +88,9 @@
             "A1-3"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Personalidad jurídica de los municipios (art. 140)."
         },
         "etiquetas": [
           "municipios"
@@ -250,9 +250,9 @@
             "A1-2"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Indemnización por funcionamiento anormal de la Administración de Justicia (art. 121)."
         },
         "etiquetas": [
           "Administración de Justicia"

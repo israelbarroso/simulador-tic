@@ -146,9 +146,9 @@
             "A1-1"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Título X y procedimientos de reforma (arts. 166 a 169)."
         },
         "etiquetas": [
           "reforma constitucional"
@@ -200,9 +200,9 @@
             "A1-1"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Límites temporales de la iniciativa de reforma (arts. 116 y 169)."
         },
         "etiquetas": [
           "reforma constitucional"
@@ -242,7 +242,7 @@
         "tema": 0,
         "texto": "Según el artículo 137 de la Constitución Española, ¿cómo se organiza territorialmente el Estado?",
         "opciones": [
-          "Municipios, en provincias y en las Comunidades Autónomas que se constituyan",
+          "En municipios, provincias y las comunidades autónomas que se constituyan.",
           "Provincias y en Comunidades Autónomas",
           "Municipios y provincias",
           "Comunidades Autónomas"
@@ -254,9 +254,9 @@
             "A1-3"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Organización territorial del Estado (art. 137)."
         },
         "etiquetas": [
           "organización territorial"

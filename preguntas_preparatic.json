@@ -478082,9 +478082,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Composición y nombramiento del Tribunal Constitucional (art. 159.1)."
       },
       "etiquetas": [
         "Constitución Española, artículo 159.1"
@@ -484815,9 +484815,9 @@
           "A1-1"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Título X y procedimientos de reforma (arts. 166 a 169)."
       },
       "etiquetas": [
         "reforma constitucional"
@@ -484852,9 +484852,9 @@
           "A1-1"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Límites temporales de la iniciativa de reforma (arts. 116 y 169)."
       },
       "etiquetas": [
         "reforma constitucional"
@@ -484877,7 +484877,7 @@
       "tema": 0,
       "texto": "Según el artículo 137 de la Constitución Española, ¿cómo se organiza territorialmente el Estado?",
       "opciones": [
-        "Municipios, en provincias y en las Comunidades Autónomas que se constituyan",
+        "En municipios, provincias y las comunidades autónomas que se constituyan.",
         "Provincias y en Comunidades Autónomas",
         "Municipios y provincias",
         "Comunidades Autónomas"
@@ -484889,9 +484889,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Organización territorial del Estado (art. 137)."
       },
       "etiquetas": [
         "organización territorial"
@@ -486510,9 +486510,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Suspensión de magistrados del Tribunal Constitucional (art. 24 de la LO 2/1979)."
       },
       "etiquetas": [
         "Tribunal Constitucional"
@@ -488157,9 +488157,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Composición del Consejo General del Poder Judicial (art. 122.3)."
       },
       "etiquetas": [
         "Constitución Española, art. 122.3"
@@ -488194,9 +488194,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Personalidad jurídica de la provincia (art. 141.1)."
       },
       "etiquetas": [
         "Constitución Española, art. 141.1"
@@ -488712,9 +488712,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Personalidad jurídica de los municipios (art. 140)."
       },
       "etiquetas": [
         "municipios"
@@ -488823,9 +488823,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Indemnización por funcionamiento anormal de la Administración de Justicia (art. 121)."
       },
       "etiquetas": [
         "Administración de Justicia"
@@ -493254,9 +493254,9 @@
         "A2": [
           "A2-I-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Elección de senadores en Ceuta y Melilla (art. 69.4)."
       },
       "etiquetas": [
         "Senado"

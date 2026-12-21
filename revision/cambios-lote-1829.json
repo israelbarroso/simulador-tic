@@ -86,9 +86,9 @@
             "A1-2"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Composición del Consejo General del Poder Judicial (art. 122.3)."
         },
         "etiquetas": [
           "Constitución Española, art. 122.3"
@@ -140,9 +140,9 @@
             "A1-3"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Personalidad jurídica de la provincia (art. 141.1)."
         },
         "etiquetas": [
           "Constitución Española, art. 141.1"
