@@ -94,9 +94,9 @@
           "A2": [
             "A2-I-9"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 22,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Distinción entre requisitos mínimos y principios básicos."
         },
         "etiquetas": [
           "ENS",
@@ -248,12 +248,12 @@
         "tema": 0,
         "texto": "Según el artículo 32.2 del ENS, ¿quién articula los procedimientos para recoger y consolidar la información del informe del estado de la seguridad?",
         "opciones": [
-          "Comité Sectorial de Administración Electrónica",
+          "Comisión Sectorial de Administración Electrónica",
           "Centro Criptológico Nacional",
           "INCIBE",
           "Consejo de Ministros"
         ],
-        "respuesta_correcta": 0,
+        "respuesta_correcta": 1,
         "comentarios": "B. El CCN articula los procedimientos y los aspectos metodológicos para tratar y explotar la información. El apartado 1 atribuye a la Comisión Sectorial la recogida de la información.",
         "clasificacion": {
           "A1": [
@@ -262,9 +262,9 @@
           "A2": [
             "A2-I-9"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 22,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Responsabilidades en el informe del estado de seguridad."
         },
         "etiquetas": [
           "ENS",
@@ -279,7 +279,7 @@
               "referencia": "Real Decreto 311/2022, artículo 32.2"
             }
           ],
-          "observaciones": "B. El CCN articula los procedimientos y los aspectos metodológicos para tratar y explotar la información. El apartado 1 atribuye a la Comisión Sectorial la recogida de la información."
+          "observaciones": "B. El CCN articula los procedimientos y los aspectos metodológicos para tratar y explotar la información. El apartado 1 atribuye a la Comisión Sectorial la recogida de la información. Se corrigieron la clave de respuesta y la denominación de la Comisión el 21 de diciembre de 2026."
         }
       }
     }
