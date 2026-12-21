@@ -8133,9 +8133,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Product Backlog."
       },
       "etiquetas": [
         "Scrum",
@@ -8173,9 +8173,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Protección del Objetivo del Sprint."
       },
       "etiquetas": [
         "Scrum",
@@ -38021,9 +38021,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Propósito de la Daily Scrum."
       },
       "etiquetas": [
         "Scrum",
@@ -405992,9 +405992,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Temas de Sprint Planning."
       },
       "etiquetas": [
         "Scrum",
@@ -457411,9 +457411,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Eventos definidos y ausencia de Sprint 0."
       },
       "etiquetas": [
         "Scrum"
@@ -468161,9 +468161,9 @@
         "A2": [
           "A2-III-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Denominaciones de los eventos."
       },
       "etiquetas": [
         "Scrum"
@@ -473688,9 +473688,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Responsabilidad del Scrum Master."
       },
       "etiquetas": [
         "Schwaber y Sutherland, Guía Scrum, Scrum Master"
@@ -474435,9 +474435,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Sprint como contenedor de los demás eventos."
       },
       "etiquetas": [
         "Guía Scrum 2020, eventos y artefactos"
@@ -474673,9 +474673,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Inspección y adaptación en la Sprint Review."
       },
       "etiquetas": [
         "Guía Scrum 2020, Sprint Review"
@@ -497877,9 +497877,9 @@
         "A2": [
           "A2-III-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 15,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 15, Metodologías ágiles y ciclo de vida. Encaje en Scrum. Ciclos de aprendizaje y duración del Sprint."
       },
       "etiquetas": [],
       "revision": {
