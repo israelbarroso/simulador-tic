@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.588 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.581 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27479,3 +27479,5 @@ Se cotejaron 7626, 9649, 9656, 9657 y 11213 con el bloque 5 de ITIC Academy. En 
 Se cotejaron 8389, 9592, 10449 y 10558 con el bloque 5 de ITIC Academy. Se explicitó en 8389 la derogación de la Orden EHA/1049/2008. [BOE, orden derogada](https://www.boe.es/buscar/act.php?id=BOE-A-2008-6804), [orden derogatoria](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-10307), [RD 1098/2001](https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995#a67), [SSD-AAPP](https://administracionelectronica.gob.es/ctt/ssd) y [SDA 26/2021](https://contratacioncentralizada.gob.es/es-ES/web/dgrcc/-/ficha-sda-servicios-de-desarrollo).
 
 Se cotejaron 147, 8795, 8947, 9146, 9778 y 10200 con el bloque 5 de ITIC Academy. En 9778 se corrigió la referencia al artículo 53.5 de la Ley General Presupuestaria. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [LO 2/2012](https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730) y [Ley 47/2003](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614).
+
+Se cotejaron 9706, 10071, 10291, 10694, 10850, 10894 y 11212 con el bloque 5 de ITIC Academy. [BOE, Ley General Presupuestaria](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614) y [Ley del Gobierno](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a5).
