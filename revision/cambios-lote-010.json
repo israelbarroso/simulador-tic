@@ -613,9 +613,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en MÉTRICA v3. Definición de la arquitectura tecnológica en PSI."
         },
         "etiquetas": [
           "METRICA",
@@ -670,9 +670,9 @@
           "A2": [
             "A2-III-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 39,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 39, Calidad y mantenimiento. Encaje general en MÉTRICA v3. Mantenimiento perfectivo."
         },
         "etiquetas": [
           "METRICA",

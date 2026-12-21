@@ -267,9 +267,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en MÉTRICA v3. Gestión de configuración durante el ciclo de vida."
         },
         "etiquetas": [
           "Metrica-v3",
@@ -324,9 +324,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en MÉTRICA v3. Denominación de la actividad PSI 7."
         },
         "etiquetas": [
           "Metrica-v3",
@@ -381,9 +381,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en MÉTRICA v3. Requisitos de implantación en DSI."
         },
         "etiquetas": [
           "Metrica-v3",
@@ -438,9 +438,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38, Análisis, Diseño y Construcción. Encaje general en MÉTRICA v3. Estructura alternativa en diseño modular."
         },
         "etiquetas": [
           "Metrica-v3",
