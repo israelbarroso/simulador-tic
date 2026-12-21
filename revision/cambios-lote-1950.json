@@ -92,9 +92,9 @@
           "A2": [
             "A2-II-15"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Procesos y necesidades de información en PSI."
         },
         "etiquetas": [],
         "revision": {
@@ -146,9 +146,9 @@
           "A2": [
             "A2-II-15"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Alineación estratégica del PSI."
         },
         "etiquetas": [],
         "revision": {
@@ -200,9 +200,9 @@
           "A2": [
             "A2-III-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 39,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 39. Encaje general en MÉTRICA v3. Pruebas de integración."
         },
         "etiquetas": [],
         "revision": {
@@ -254,9 +254,9 @@
           "A2": [
             "A2-III-4"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Modelo lógico como base del modelo físico."
         },
         "etiquetas": [],
         "revision": {

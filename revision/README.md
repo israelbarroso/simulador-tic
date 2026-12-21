@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.245 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.233 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27327,3 +27327,5 @@ Se cotejaron 8815, 8926, 8976, 8979, 9001, 9006, 9193, 9208, 9279, 9389, 9391 y 
 Se cotejaron 9393, 9394, 9439, 9632, 9635, 9637, 9668, 9669, 9695, 9730, 9739 y 9765 con MÉTRICA v3 en los bloques 38 y 39. En 9393 se ajustó la redacción de dos opciones a la sintaxis del enunciado. [PAe, introducción a MÉTRICA v3](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Afa21fe9d-7790-4cb4-be89-023b6f8fe954/METRICA_V3_Introduccion.pdf).
 
 Se cotejaron 9766, 9767, 9768, 9795, 9816, 9843, 9850, 9932, 10004, 10028, 10029 y 10031 con MÉTRICA v3 en los bloques 38 y 39. Se registró el encaje en diseño estructurado, viabilidad, interfaces, migración y pruebas. [PAe, Técnicas y Prácticas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=30).
+
+Se cotejaron 10035, 10038, 10042, 10043, 10046, 10048, 10052, 10053, 10054, 10055, 10060 y 10093 con MÉTRICA v3 en los bloques 38 y 39. Se registró el encaje en dirección de proyectos, viabilidad, planificación, diseño estructurado, modelado y pruebas de integración. [PAe, Técnicas y Prácticas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=24).
