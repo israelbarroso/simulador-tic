@@ -94,9 +94,9 @@
           "A2": [
             "A2-III-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 39,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 39, Calidad. Encaje general en pruebas de software. Pruebas de regresión tras cambios."
         },
         "etiquetas": [
           "regresion",

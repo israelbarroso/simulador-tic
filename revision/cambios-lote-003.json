@@ -1324,9 +1324,9 @@
             "A2-III-2",
             "A2-III-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 39,
           "estado": "revisada",
-          "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 39, Calidad. Encaje general en pruebas de software. BDD como evolución de prácticas de TDD."
         },
         "etiquetas": [
           "BDD",
