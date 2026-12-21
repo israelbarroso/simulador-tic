@@ -214,13 +214,12 @@
         "comentarios": "Se sustituye la expresión imprecisa «disponen de algún mecanismo para interactuar» por una pregunta sobre el órgano consultivo que representa a las autoridades regionales y locales. La opción A es correcta. El Comité no sustituye la representación de los Estados en el Consejo ni es una institución legislativa.",
         "clasificacion": {
           "A1": [
-            "A1-3",
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Comité Europeo de las Regiones (arts. 300.3 y 305 a 307 TFUE)."
         },
         "etiquetas": [
           "Comité Europeo de las Regiones",
@@ -279,9 +278,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Composición del Consejo Europeo (art. 15.2 TUE)."
         },
         "etiquetas": [
           "Consejo Europeo",

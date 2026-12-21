@@ -651,9 +651,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Funciones legislativa y presupuestaria (arts. 14.1 y 16.1 TUE)."
         },
         "etiquetas": [
           "UE",
@@ -706,9 +706,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Representación de los Gobiernos en el Consejo (art. 16.2 TUE)."
         },
         "etiquetas": [
           "UE",
@@ -761,9 +761,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Tratados y Derecho originario de la Unión."
         },
         "etiquetas": [
           "UE",
@@ -872,9 +872,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Efectos jurídicos de las directivas (art. 288 TFUE)."
         },
         "etiquetas": [
           "UE",

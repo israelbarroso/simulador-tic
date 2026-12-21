@@ -5356,9 +5356,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Funciones legislativa y presupuestaria (arts. 14.1 y 16.1 TUE)."
       },
       "etiquetas": [
         "UE",
@@ -5394,9 +5394,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Representación de los Gobiernos en el Consejo (art. 16.2 TUE)."
       },
       "etiquetas": [
         "UE",
@@ -5432,9 +5432,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Tratados y Derecho originario de la Unión."
       },
       "etiquetas": [
         "UE",
@@ -5509,9 +5509,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Efectos jurídicos de las directivas (art. 288 TFUE)."
       },
       "etiquetas": [
         "UE",
@@ -31018,13 +31018,12 @@
       "comentarios": "Se sustituye la expresión imprecisa «disponen de algún mecanismo para interactuar» por una pregunta sobre el órgano consultivo que representa a las autoridades regionales y locales. La opción A es correcta. El Comité no sustituye la representación de los Estados en el Consejo ni es una institución legislativa.",
       "clasificacion": {
         "A1": [
-          "A1-3",
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Comité Europeo de las Regiones (arts. 300.3 y 305 a 307 TFUE)."
       },
       "etiquetas": [
         "Comité Europeo de las Regiones",
@@ -31066,9 +31065,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Composición del Consejo Europeo (art. 15.2 TUE)."
       },
       "etiquetas": [
         "Consejo Europeo",
@@ -31110,9 +31109,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Prioridades históricas de Europa 2020 (COM(2010) 2020)."
       },
       "etiquetas": [
         "Europa 2020",
