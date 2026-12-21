@@ -29489,9 +29489,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Posición general de España en el DESI 2022."
       },
       "etiquetas": [
         "DESI",
@@ -29983,9 +29983,9 @@
           "A2-I-6",
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Adopción de banda ancha fija de al menos 1 Gbps en el DESI 2022."
       },
       "etiquetas": [
         "DESI 2022",
@@ -30167,9 +30167,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Posición de España en la dimensión de conectividad del DESI 2022."
       },
       "etiquetas": [
         "DESI 2022",
@@ -30256,9 +30256,9 @@
           "A1-18"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Especialistas y titulados TIC en España frente a la UE en el DESI 2022."
       },
       "etiquetas": [
         "DESI 2022",

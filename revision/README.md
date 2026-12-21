@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.495 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.491 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27513,3 +27513,5 @@ Se cotejaron 149, 150, 10072, 10106, 10199 y 10904 con el bloque 6 de ITIC Acade
 Se cotejaron 7507, 10550, 10589, 11014 y 11121 con el bloque 6 de ITIC Academy. [BOE, Garantía Juvenil Plus](https://www.boe.es/buscar/doc.php?id=BOE-A-2021-10587), [componente 23 del PRTR](https://planderecuperacion.gob.es/index.php/politicas_y_componentes/componente-23-nuevas-politicas-publicas-para-un-mercado-de-trabajo-dinamico-resiliente-e-inclusivo), [RDL 2/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-2849), [Ley 7/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447#a27) y [RD 99/2023](https://www.boe.es/eli/es/rd/2023/02/14/99).
 
 Se cotejaron 10846, 11145 y 11276 con el bloque 6 de ITIC Academy. La pregunta 11484 se cotejó con el bloque 5 y se reasignó a A1-12. [FMI, desempleo y ciclo económico](https://www.imf.org/external/pubs/ft/fandd/basics/unemploy.htm), [BOE, RDL 8/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-3824), [Ley 3/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365) y [Orden EHA/3565/2008](https://www.boe.es/buscar/act.php?id=BOE-A-2008-19916).
+
+Se cotejaron 730, 741, 745 y 747 con el bloque 6 de ITIC Academy. Se comprobaron los datos en las tablas de España del informe de la Comisión, que sitúan la proporción de titulados TIC en el 4,0 % frente al 3,9 % de la UE. [Comisión Europea, DESI 2022](https://www.parlament.gv.at/dokument/XXVII/EU/110047/imfname_11171401.pdf#page=155).
