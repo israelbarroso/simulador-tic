@@ -112,9 +112,9 @@
             "A1-22"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 7,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 7. Competencia de Gobernanza Pública en programas de calidad (art. 11.1.e del RD 210/2024)."
         },
         "etiquetas": [
           "calidad de los servicios públicos",

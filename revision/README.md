@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.449 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.445 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27535,3 +27535,5 @@ Se cotejaron 115, 740 y 742 con los bloques 6 y 20 de ITIC Academy. Se corrigió
 Se cotejaron 731, 743, 755 y 789 con el bloque 6 de ITIC Academy, y 369 con el bloque 20. [BOE, reglamento de la Conferencia Sectorial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-22239), [España Digital 2026, metas y objetivos](https://espanadigital.gob.es/sites/espanadigital/files/2025-05/Folleto%20Espa%C3%B1a%20Digital%202026.pdf#page=7) y [Consejo de Ministros de 5 de julio de 2022](https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2022/refc20220705_cc.aspx).
 
 Se cotejaron 7629, 10202, 10290, 10792, 10813, 10845 y 10875 con los bloques 3 y 20 de ITIC Academy. [BOE, Ley 34/2002](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758) y [Real Decreto 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032).
+
+Se cotejaron 972 y 11859 con el bloque 7 de ITIC Academy, y 10193 y 10822 con el bloque 49 de servicios comunes. [BOE, RD 210/2024](https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796#a11), [RD 951/2005](https://www.boe.es/buscar/act.php?id=BOE-A-2005-14836) y [Centro de Transferencia de Tecnología, ORVE y SIR](https://administracionelectronica.gob.es/ctt/orve).
