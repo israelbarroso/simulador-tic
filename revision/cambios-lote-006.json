@@ -1324,9 +1324,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Umbral general del contrato menor."
         },
         "etiquetas": [
           "contratos-menores"
@@ -1433,9 +1433,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Aptitud para contratar con el sector público."
         },
         "etiquetas": [
           "aptitud-contratar"

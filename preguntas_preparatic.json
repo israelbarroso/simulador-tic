@@ -2923,9 +2923,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Correspondencia con el bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Calificación del software a medida."
       },
       "etiquetas": [
         "contratacion-publica",
@@ -5825,9 +5825,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Umbral general del contrato menor."
       },
       "etiquetas": [
         "contratos-menores"
@@ -5900,9 +5900,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Aptitud para contratar con el sector público."
       },
       "etiquetas": [
         "aptitud-contratar"
@@ -31456,9 +31456,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Aprobación del gasto y factura del contrato menor."
       },
       "etiquetas": [
         "Ley 9/2017",
@@ -31501,9 +31501,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Umbral de regulación armonizada para obras y concesiones."
       },
       "etiquetas": [
         "Ley 9/2017",
@@ -218569,9 +218569,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Aprobación de pliegos técnicos."
       },
       "etiquetas": [
         "Ley 9/2017",
@@ -221152,9 +221152,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Contratos de fabricación."
       },
       "etiquetas": [
         "Ley 9/2017",
@@ -229363,9 +229363,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Clasificación oficial cotejada con BOE-A-2025-25938: A1-11; no se identifica tema A2 directo. No se asigna bloque de Academy sin correspondencia específica documentada."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Responsabilidad por vicios ocultos en obras."
       },
       "etiquetas": [
         "temario oficial",
@@ -397374,9 +397374,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Causas de nulidad contractual."
       },
       "etiquetas": [
         "LCSP",
@@ -397478,9 +397478,9 @@
           "A1-11"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Inicio de la ejecución en tramitación urgente."
       },
       "etiquetas": [
         "LCSP",
