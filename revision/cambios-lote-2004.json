@@ -88,9 +88,9 @@
             "A1-3"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Elementos del municipio (art. 11.2 LBRL)."
         },
         "etiquetas": [],
         "revision": {

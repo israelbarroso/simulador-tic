@@ -194,9 +194,9 @@
             "A1-3"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Leyes marco y potestad legislativa autonómica (art. 150.1 CE)."
         },
         "etiquetas": [],
         "revision": {
