@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.075 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.063 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27353,3 +27353,5 @@ Se cotejaron 8713, 8719, 8720, 8721, 8724, 8725, 8726, 8728, 8729, 8730, 8737 y 
 Se cotejaron 8735, 8736, 8741, 8743, 8956, 8999, 9627, 9780, 9871, 9886, 11026, 11235, 11457 y 11477 con el bloque 22 de ITIC Academy. Se registró el encaje en principios, política de seguridad, auditoría, medidas y glosario del ENS. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191).
 
 Se cotejaron 4346, 8707, 8712, 8714, 8742, 10988, 11671, 11679, 11696, 11821, 11837, 11861, 11917 y 11958 con el bloque 22 de ITIC Academy. Se registró el encaje en autenticación, continuidad, política de seguridad, auditoría y guías del ENS. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191) y [CCN-STIC 806](https://www.ccn-cert.cni.es/es/800-guia-esquema-nacional-de-seguridad/511-ccn-stic-806-plan-de-adecuacion-al-ens/file.html).
+
+Se cotejaron 157, 4341, 4342, 7532, 7649, 8685, 8802, 8914, 9155, 9374, 9375 y 9600 con el bloque 20 de ITIC Academy. Se reformuló 4342 porque su enunciado adelantaba la respuesta. [BOE, Real Decreto 4/2010 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331).

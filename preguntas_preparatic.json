@@ -6331,9 +6331,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Catálogo de Normas Técnicas de Interoperabilidad."
       },
       "etiquetas": [
         "NTI",
@@ -218986,9 +218986,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Relación de modelos de datos de intercambio."
       },
       "etiquetas": [
         "ENI",
@@ -219024,7 +219024,7 @@
       "id": 4342,
       "bloque": 0,
       "tema": 0,
-      "texto": "En el Esquema Nacional de Interoperabilidad, ¿qué norma establece las condiciones de recuperación y conservación de los documentos electrónicos, sin perjuicio del archivo electrónico único previsto en la Ley 39/2015?",
+      "texto": "¿Qué marco normativo concreta las condiciones de recuperación y conservación de documentos electrónicos, sin perjuicio de la obligación de archivo electrónico único prevista en la Ley 39/2015?",
       "opciones": [
         "La Ley General de Telecomunicaciones.",
         "La Ley Orgánica de Protección de Datos Personales.",
@@ -219040,9 +219040,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Recuperación y conservación de documentos electrónicos."
       },
       "etiquetas": [
         "ENI",
@@ -219075,7 +219075,7 @@
             "referencia": "Convocatoria A2 GSI 2025, anexo IX, tema I-9: gestión electrónica y ENI."
           }
         ],
-        "observaciones": "Se precisa que el ENI (RD 4/2010, arts. 21–22) concreta condiciones de recuperación y conservación; la Ley 39/2015, art. 17, establece además la obligación general de archivo electrónico único. Con la pregunta delimitada al marco de interoperabilidad, la respuesta es C."
+        "observaciones": "Se precisa que el ENI (RD 4/2010, arts. 21–22) concreta condiciones de recuperación y conservación; la Ley 39/2015, art. 17, establece además la obligación general de archivo electrónico único. Con la pregunta delimitada al marco de interoperabilidad, la respuesta es C. Se retiró del enunciado la mención al ENI que adelantaba la respuesta."
       }
     },
     {
@@ -398946,9 +398946,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Estándares abiertos y de uso generalizado."
       },
       "etiquetas": [
         "Esquema Nacional de Interoperabilidad",
@@ -405872,9 +405872,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Definición de digitalización."
       },
       "etiquetas": [
         "digitalización",
@@ -458789,9 +458789,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Metadatos y medidas de conservación."
       },
       "etiquetas": [
         "ENI",
@@ -463455,9 +463455,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Política de gestión de documentos electrónicos."
       },
       "etiquetas": [
         "ENI",
@@ -467812,9 +467812,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Interoperabilidad semántica."
       },
       "etiquetas": [
         "Real Decreto 4/2010, anexo, glosario"
@@ -477125,9 +477125,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Ámbito de la NTI de Documento Electrónico."
       },
       "etiquetas": [
         "NTI de Documento Electrónico, apartado II"
@@ -485419,9 +485419,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Materias cubiertas por el ENI."
       },
       "etiquetas": [
         "ENI"
@@ -485458,9 +485458,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Interpretación y reutilización de datos."
       },
       "etiquetas": [
         "interoperabilidad semántica"
@@ -493986,9 +493986,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Definición de interoperabilidad semántica."
       },
       "etiquetas": [
         "ENI"
