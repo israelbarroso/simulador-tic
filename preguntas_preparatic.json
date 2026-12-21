@@ -5669,9 +5669,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Recurso extraordinario de revisión contra actos firmes (art. 125.1 de la Ley 39/2015)."
       },
       "etiquetas": [
         "recurso-extraordinario-revision"
@@ -5748,9 +5748,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Plazo de alzada y firmeza de un acto expreso (art. 122.1 de la Ley 39/2015)."
       },
       "etiquetas": [
         "alzada",
@@ -31415,9 +31415,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Silencio en el recurso extraordinario de revisión (art. 126.3 de la Ley 39/2015)."
       },
       "etiquetas": [
         "Ley 39/2015",
@@ -515104,9 +515104,9 @@
           "A1-9"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Emplazamiento de la Administración demandada (art. 50.1 de la Ley 29/1998)."
       },
       "etiquetas": [],
       "revision": {
@@ -519496,9 +519496,9 @@
           "A1-9"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Plazo de la prueba en el procedimiento ordinario (art. 60.4 de la Ley 29/1998)."
       },
       "etiquetas": [],
       "revision": {
@@ -528579,9 +528579,9 @@
           "A1-9"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Cuantía máxima del procedimiento abreviado (art. 78.1 de la Ley 29/1998)."
       },
       "etiquetas": [],
       "revision": {
@@ -533743,9 +533743,9 @@
           "A1-9"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Plazo del recurso contra acto expreso (art. 46.1 de la Ley 29/1998)."
       },
       "etiquetas": [],
       "revision": {
@@ -552640,9 +552640,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Nulidad por incompetencia manifiesta por razón de la materia (art. 47.1.b de la Ley 39/2015)."
       },
       "etiquetas": [],
       "revision": {
