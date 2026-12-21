@@ -187,7 +187,7 @@
         "id": 8389,
         "bloque": 0,
         "tema": 0,
-        "texto": "¿Qué servicios recogen las letras a y b del artículo 2 de la Orden EHA/1049/2008 como servicios de contratación centralizada en su ámbito?",
+        "texto": "¿Qué servicios recogían las letras a y b del artículo 2 de la derogada Orden EHA/1049/2008 como servicios de contratación centralizada en su ámbito?",
         "opciones": [
           "Determinados servicios de desarrollo de la administración electrónica con presupuesto de licitación de hasta 862.000 euros sin IVA y con alguno de los objetos enumerados en la letra a).",
           "Servicios de telecomunicaciones.",
@@ -195,15 +195,15 @@
           "Ninguna de las dos categorías."
         ],
         "respuesta_correcta": 2,
-        "comentarios": "Corregida C. La letra a) exige tanto el importe como un objeto comprendido en el precepto. La letra b) comprende los servicios de telecomunicaciones.",
+        "comentarios": "Corregida C. La letra a) exige tanto el importe como un objeto comprendido en el precepto. La letra b) comprende los servicios de telecomunicaciones. La regulación histórica de esta pregunta fue derogada por la orden publicada en el BOE el 12 de mayo de 2026 (BOE-A-2026-10307).",
         "clasificacion": {
           "A1": [
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Servicios de contratación centralizada en la derogada Orden EHA/1049/2008."
         },
         "etiquetas": [
           "contratación centralizada",
@@ -216,6 +216,10 @@
             {
               "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-6804#a2",
               "referencia": "Orden EHA/1049/2008, artículo 2, letras a y b."
+            },
+            {
+              "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-10307",
+              "referencia": "Disposición derogatoria de la Orden EHA/1049/2008."
             }
           ],
           "observaciones": "Corregida C. La letra a) exige tanto el importe como un objeto comprendido en el precepto. La letra b) comprende los servicios de telecomunicaciones."
