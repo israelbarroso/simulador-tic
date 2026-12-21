@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.269 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.257 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27323,3 +27323,5 @@ Se cotejaron 975, 977, 981, 988, 4249, 4250, 5033, 5039, 5046, 5082, 6488 y 6591
 Se cotejaron 6592, 6593, 7518, 7632, 7653, 8384, 8556, 8561, 8562, 8620, 8690 y 8691 con MÉTRICA v3 en los bloques 38 y 39 de ITIC Academy. Se registró el encaje en viabilidad, gestión de proyectos, análisis, diseño, construcción y pruebas. [PAe, Diseño del Sistema de Información](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Diseno_del_Sistema_de_Informacion.pdf).
 
 Se cotejaron 8815, 8926, 8976, 8979, 9001, 9006, 9193, 9208, 9279, 9389, 9391 y 9392 con MÉTRICA v3 en los bloques 38 y 39 de ITIC Academy. Se registró el encaje en planificación, análisis, diseño, pruebas y mantenimiento. [PAe, Diseño del Sistema de Información](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Diseno_del_Sistema_de_Informacion.pdf).
+
+Se cotejaron 9393, 9394, 9439, 9632, 9635, 9637, 9668, 9669, 9695, 9730, 9739 y 9765 con MÉTRICA v3 en los bloques 38 y 39. En 9393 se ajustó la redacción de dos opciones a la sintaxis del enunciado. [PAe, introducción a MÉTRICA v3](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Afa21fe9d-7790-4cb4-be89-023b6f8fe954/METRICA_V3_Introduccion.pdf).

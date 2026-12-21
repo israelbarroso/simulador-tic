@@ -136,9 +136,9 @@
         "tema": 0,
         "texto": "¿Qué abarca la planificación, el seguimiento y el control en la interfaz de Gestión de Proyectos de MÉTRICA v3?",
         "opciones": [
-          "Las actividades y de los recursos humanos que intervienen en el desarrollo de un Sistema de Información (S.I).",
+          "Las actividades y los recursos humanos que intervienen en el desarrollo de un Sistema de Información (S.I).",
           "Las actividades que intervienen en el desarrollo de un S.I.",
-          "Las actividades y de los recursos humanos y materiales que intervienen en el desarrollo de un S.I.",
+          "Las actividades y los recursos humanos y materiales que intervienen en el desarrollo de un S.I.",
           "Los recursos humanos y materiales que intervienen en el desarrollo de un S.I."
         ],
         "respuesta_correcta": 2,
@@ -150,9 +150,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Alcance de la gestión de proyectos."
         },
         "etiquetas": [
           "MÉTRICA v3"
@@ -206,9 +206,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 38,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 38. Encaje general en MÉTRICA v3. Desarrollo estructurado y orientado a objetos."
         },
         "etiquetas": [
           "MÉTRICA v3"
