@@ -6974,9 +6974,9 @@
           "A2-II-6",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Interfaz de servicio en WSDL 2.0."
       },
       "etiquetas": [
         "WSDL"
@@ -27126,9 +27126,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Organismos responsables de SOAP, WSDL y UDDI."
       },
       "etiquetas": [
         "WSDL",
@@ -259847,9 +259847,9 @@
           "A2-II-6",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Patrón solicit-response de WSDL 1.1."
       },
       "etiquetas": [
         "WSDL",
@@ -483396,9 +483396,9 @@
       "clasificacion": {
         "A1": [],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Enlace HTTP definido en SOAP 1.2."
       },
       "etiquetas": [
         "tecnologías web"
@@ -483963,9 +483963,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Mensajes SOAP basados en XML."
       },
       "etiquetas": [
         "SOAP"
@@ -489577,9 +489577,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Intercambio de mensajes SOAP mediante HTTP."
       },
       "etiquetas": [
         "W3C, SOAP 1.2 Part 2"
@@ -491998,9 +491998,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Elementos estructurales del mensaje SOAP."
       },
       "etiquetas": [
         "SOAP"
@@ -524068,9 +524068,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Descripción de la interfaz y del acceso al servicio."
       },
       "etiquetas": [],
       "revision": {
@@ -548772,9 +548772,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 28,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 28, Arquitectura SOA y requisitos no funcionales. Encaje general en servicios web. Marco de enlaces con protocolos subyacentes."
       },
       "etiquetas": [],
       "revision": {

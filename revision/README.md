@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.435 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.426 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27291,3 +27291,5 @@ Se cotejaron 103, 5085, 6736, 8381, 9492, 9499, 9511, 9513, 9515, 9519 y 10839 c
 Se cotejaron 5058, 5101, 5104, 6577, 6742, 7685, 8812, 9433, 9504 y 9512 con desarrollo web del bloque 30 de ITIC Academy. Se comprobaron la sintaxis HTML, las referencias históricas a HTML 4 y XHTML, y el uso de CSS y consultas de medios. [HTML Living Standard](https://html.spec.whatwg.org/), [HTML 4.01](https://www.w3.org/TR/REC-html40/), [XHTML 1.0](https://www.w3.org/TR/xhtml1/) y [Media Queries](https://www.w3.org/TR/mediaqueries-4/).
 
 Se cotejaron 190, 409, 6578, 7523, 8348, 8969 y 9212 con XML en el bloque 30 de ITIC Academy. Se comprobaron validación, enlaces, transformación, sintaxis de atributos y análisis por eventos. [XML](https://www.w3.org/TR/xml/), [XLink](https://www.w3.org/TR/xlink11/), [XSLT](https://www.w3.org/TR/xslt-30/) y [SAX](https://docs.oracle.com/en/java/javase/25/docs/api/java.xml/org/xml/sax/package-summary.html).
+
+Se cotejaron 173, 674, 5097, 9320, 9335, 9485, 9548, 10419 y 11105 con servicios web del bloque 28 de ITIC Academy. Se comprobaron la descripción de servicios con WSDL, la estructura de los mensajes SOAP y su transporte mediante enlaces a otros protocolos. [WSDL 1.1](https://www.w3.org/TR/wsdl.html), [WSDL 2.0](https://www.w3.org/TR/wsdl20/), [SOAP 1.2, parte 1](https://www.w3.org/TR/soap12-part1/) y [parte 2](https://www.w3.org/TR/soap12-part2/).
