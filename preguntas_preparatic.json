@@ -404683,9 +404683,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Personalización y proactividad de los servicios electrónicos (art. 2.f del RD 203/2021)."
       },
       "etiquetas": [
         "Administración digital",
@@ -516174,9 +516174,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Excepción por relación contractual previa en comunicaciones comerciales (art. 21.2 LSSI)."
       },
       "etiquetas": [],
       "revision": {
@@ -519399,9 +519399,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Multa por infracciones muy graves (art. 39.1.a LSSI)."
       },
       "etiquetas": [],
       "revision": {
@@ -537463,9 +537463,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Enlace a sugerencias y quejas en la sede electrónica (art. 11.2.b del RD 203/2021)."
       },
       "etiquetas": [],
       "revision": {
@@ -538215,9 +538215,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Notificaciones en la Dirección Electrónica Habilitada única (art. 44 del RD 203/2021)."
       },
       "etiquetas": [],
       "revision": {
@@ -539380,9 +539380,9 @@
           "A1-22"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Legitimación del Ministerio Fiscal para la acción de cesación (art. 31.d LSSI)."
       },
       "etiquetas": [],
       "revision": {
@@ -540474,9 +540474,9 @@
           "A1-22"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Dirección de correo electrónico del prestador (art. 10.1.a LSSI)."
       },
       "etiquetas": [],
       "revision": {
