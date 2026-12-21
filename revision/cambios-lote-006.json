@@ -1598,9 +1598,9 @@
             "A1-17"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Cálculo de la tasa de actividad de la EPA."
         },
         "etiquetas": [
           "EPA",
@@ -1653,9 +1653,9 @@
             "A1-17"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Tasa de paro de la nota original de la EPA del cuarto trimestre de 2022."
         },
         "etiquetas": [
           "EPA",

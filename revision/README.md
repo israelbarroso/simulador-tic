@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.510 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.504 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27507,3 +27507,5 @@ Se cotejaron 9683, 9806, 10587, 10588, 10910 y 11144 con el bloque 6 de ITIC Aca
 Se cotejaron 4334, 7502, 8911, 10817 y 11883 con el bloque 6 de ITIC Academy. Se corrigió en 4334 la referencia al artículo 9 de la Ley Orgánica 1/2004. [BOE, LO 1/2004](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760), [RDL 1/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632), [TREBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) y [LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115).
 
 Se cotejaron 4376, 10818, 11224 y 12015 con el bloque 6 de ITIC Academy. Se actualizó en 12015 la denominación de las empresas para la inclusión laboral. [BOE, LO 10/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630), [Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990), [Ley 27/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18476) y [RDL 1/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a43).
+
+Se cotejaron 149, 150, 10072, 10106, 10199 y 10904 con el bloque 6 de ITIC Academy. [INE, tasa de actividad](https://www.ine.es/DEFIne/concepto.htm?c=4632), [INE, EPA del cuarto trimestre de 2022](https://www.ine.es/daco/daco42/daco4211/epa0422.pdf), [BOE, Ley 3/2023 de Empleo](https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365) y [Estatuto de los Trabajadores](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a43).
