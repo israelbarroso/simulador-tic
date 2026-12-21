@@ -5588,9 +5588,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Derecho a conocer el estado del procedimiento (art. 53.1.a de la Ley 39/2015)."
       },
       "etiquetas": [
         "procedimiento",
@@ -26482,9 +26482,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Concepto de procedimiento administrativo (preámbulo de la Ley 39/2015)."
       },
       "etiquetas": [
         "procedimiento-administrativo",
@@ -31197,9 +31197,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Acreditación de la representación (art. 5.4 de la Ley 39/2015)."
       },
       "etiquetas": [
         "Ley 39/2015",
@@ -31332,9 +31332,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Documentos públicos administrativos (art. 26.1 de la Ley 39/2015)."
       },
       "etiquetas": [
         "Ley 39/2015",
@@ -454949,9 +454949,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Cuestiones incidentales y recusación (art. 74 de la Ley 39/2015)."
       },
       "etiquetas": [
         "cuestiones incidentales"
@@ -458227,9 +458227,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Efectos de la inobservancia del deber de abstención (art. 23.4 y 23.5 de la Ley 40/2015)."
       },
       "etiquetas": [
         "abstención"
@@ -468892,9 +468892,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Actuación mediante representante (art. 5.1 de la Ley 39/2015)."
       },
       "etiquetas": [
         "representación"

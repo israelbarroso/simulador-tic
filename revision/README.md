@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.670 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.663 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27451,3 +27451,5 @@ Se cotejaron 9577, 10583 y 10980 con el bloque 2 de ITIC Academy. Se cotejaron 9
 Se cotejaron 4380, 11481 y 11614 con el bloque 2 de ITIC Academy. [Consejo de la UE, negociaciones de adhesión de Ucrania](https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/), [EUR-Lex, Plan de Inversiones para Europa](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52014DC0903) y [política industrial para 2020](https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A52012DC0582).
 
 Se cotejaron 778, 787 y 7622 con el bloque 2 de ITIC Academy. [EUR-Lex, marco básico de la política pesquera común](https://eur-lex.europa.eu/eli/reg/2013/1380/oj/spa), [TJUE, primacía y efecto directo](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62017CJ0573) y [Consejo de la UE, Unión Bancaria](https://www.consilium.europa.eu/es/policies/banking-union/).
+
+Se cotejaron 138, 658, 768, 771, 8586, 8671 y 8942 con el bloque 3 de ITIC Academy. [BOE, Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) y [Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
