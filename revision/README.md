@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.673 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.670 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27449,3 +27449,5 @@ Se cotejaron 732 y 7529 con el bloque 6 de ITIC Academy y 6566 con el bloque 20.
 Se cotejaron 9577, 10583 y 10980 con el bloque 2 de ITIC Academy. Se cotejaron 9935 y 10069 con el bloque 1 y se reasignaron a A1-3. [Parlamento Europeo, oficinas de enlace](https://liaison-offices.europarl.europa.eu/es), [EUR-Lex, artículo 144 del Tratado constitutivo](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A11992E144), [BOE, Ley 2/1997](https://www.boe.es/buscar/act.php?id=BOE-A-1997-5630#a3) y [Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).
 
 Se cotejaron 4380, 11481 y 11614 con el bloque 2 de ITIC Academy. [Consejo de la UE, negociaciones de adhesión de Ucrania](https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/), [EUR-Lex, Plan de Inversiones para Europa](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52014DC0903) y [política industrial para 2020](https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A52012DC0582).
+
+Se cotejaron 778, 787 y 7622 con el bloque 2 de ITIC Academy. [EUR-Lex, marco básico de la política pesquera común](https://eur-lex.europa.eu/eli/reg/2013/1380/oj/spa), [TJUE, primacía y efecto directo](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62017CJ0573) y [Consejo de la UE, Unión Bancaria](https://www.consilium.europa.eu/es/policies/banking-union/).

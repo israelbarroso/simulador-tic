@@ -31630,9 +31630,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Marco básico de la política pesquera común (Reglamento 1380/2013)."
       },
       "etiquetas": [
         "política pesquera común",
@@ -32033,9 +32033,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Primacía y efecto directo ante una incompatibilidad con la norma nacional."
       },
       "etiquetas": [
         "RGPD",
@@ -404276,9 +404276,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Unión Bancaria y propuesta de un sistema europeo de garantía de depósitos."
       },
       "etiquetas": [
         "Unión Europea",
