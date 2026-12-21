@@ -29842,9 +29842,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Participación de las mujeres en la población ocupada con formación STEM (ONTSI 2023)."
       },
       "etiquetas": [
         "brecha digital de género",
@@ -30121,9 +30121,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Infrarrepresentación de las mujeres en la formación STEM (ONTSI 2023)."
       },
       "etiquetas": [
         "brecha digital de género",
@@ -30212,9 +30212,9 @@
           "A1-22"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Diez ejes estratégicos y dos transversales de España Digital 2026."
       },
       "etiquetas": [
         "España Digital 2026",
@@ -30803,9 +30803,9 @@
           "A1-18"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Diez ejes estratégicos originales de España Digital 2025."
       },
       "etiquetas": [
         "España Digital 2025",

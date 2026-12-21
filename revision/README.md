@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.487 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.483 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27517,3 +27517,5 @@ Se cotejaron 10846, 11145 y 11276 con el bloque 6 de ITIC Academy. La pregunta 1
 Se cotejaron 730, 741, 745 y 747 con el bloque 6 de ITIC Academy. Se comprobaron los datos en las tablas de España del informe de la Comisión, que sitúan la proporción de titulados TIC en el 4,0 % frente al 3,9 % de la UE. [Comisión Europea, DESI 2022](https://www.parlament.gv.at/dokument/XXVII/EU/110047/imfname_11171401.pdf#page=155).
 
 Se cotejaron 729, 749, 752 y 754 con el bloque 6 de ITIC Academy. Se corrigieron la definición del Índice de Acceso Digital en 729 y la clave y referencia normativa de 749. [UIT, Índice de Acceso Digital](https://www.itu.int/ITU-D/ict/dai/index.html), [EUR-Lex, Década Digital](https://eur-lex.europa.eu/eli/dec/2022/2481/oj/spa) y [PRTR, ejes y políticas palanca](https://planderecuperacion.gob.es/index.php/ejes-transversales).
+
+Se cotejaron 738, 744, 746 y 759 con el bloque 6 de ITIC Academy. Se comprobó el denominador del indicador STEM y la diferencia entre los ejes originales y los añadidos en la actualización de España Digital. [ONTSI, Brecha digital de género 2023](https://www.ontsi.es/en/node/15659) y [agenda España Digital 2026](https://espanadigital.gob.es/sites/espanadigital/files/2025-05/Folleto%20Espa%C3%B1a%20Digital%202026.pdf).
