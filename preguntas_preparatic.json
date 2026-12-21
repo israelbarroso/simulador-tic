@@ -489165,9 +489165,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Revisión de oficio de actos nulos."
       },
       "etiquetas": [
         "revisión de oficio"
@@ -489350,9 +489350,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Silencio en la revisión solicitada por el interesado."
       },
       "etiquetas": [
         "derecho público"
@@ -501591,9 +501591,9 @@
           "A2-I-8",
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Índice numerado al remitir un expediente."
       },
       "etiquetas": [],
       "revision": {
@@ -504347,9 +504347,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Consulta de documentos en inspección o sanción."
       },
       "etiquetas": [],
       "revision": {
@@ -512584,9 +512584,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Actos que ponen fin a la vía administrativa."
       },
       "etiquetas": [],
       "revision": {
@@ -520630,9 +520630,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Condición de interesado al promover el procedimiento."
       },
       "etiquetas": [],
       "revision": {
@@ -522884,9 +522884,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Contenido general de una solicitud de iniciación."
       },
       "etiquetas": [],
       "revision": {
