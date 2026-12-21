@@ -494795,9 +494795,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Control de los órganos autonómicos (art. 153)."
       },
       "etiquetas": [
         "Control autonómico"
@@ -496945,9 +496945,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Contenido de los estatutos de autonomía (art. 147.2)."
       },
       "etiquetas": [
         "Estatutos de Autonomía"
@@ -497325,9 +497325,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Ejercicio de la Regencia (art. 59.5)."
       },
       "etiquetas": [
         "Regencia"
@@ -497951,9 +497951,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Partidos políticos y democracia interna (art. 6)."
       },
       "etiquetas": [],
       "revision": {
@@ -503642,9 +503642,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Igualdad ante la ley y prohibición de discriminación (art. 14)."
       },
       "etiquetas": [],
       "revision": {
@@ -503679,9 +503679,9 @@
         "A2": [
           "A2-I-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Moción de censura y responsabilidad política del Gobierno (art. 113)."
       },
       "etiquetas": [],
       "revision": {
@@ -505885,9 +505885,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Sujeción al ordenamiento jurídico (art. 9.1)."
       },
       "etiquetas": [],
       "revision": {
@@ -516025,9 +516025,9 @@
         "A2": [
           "A2-I-2"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Mandato y renovación del Tribunal Constitucional (art. 159.3)."
       },
       "etiquetas": [],
       "revision": {
@@ -520523,9 +520523,9 @@
           "A1-2"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Composición del Consejo General del Poder Judicial (art. 122.3)."
       },
       "etiquetas": [],
       "revision": {
@@ -520593,9 +520593,9 @@
           "A1-4"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Principios de actuación de la Administración Pública (art. 103.1)."
       },
       "etiquetas": [],
       "revision": {
