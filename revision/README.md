@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.967 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.955 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27375,3 +27375,5 @@ Se cotejaron 139, 697, 769, 770, 790, 4329, 4331, 7621, 7623 y 7624 con los bloq
 Se cotejaron 8362, 8590, 8632, 8651, 8793, 8940, 9145, 9404, 9405, 9482, 9619 y 9623 con los bloques 1 y 3 de ITIC Academy. Se registró el encaje en organización de la AGE, abstención y recusación, convenios y potestad sancionadora. [BOE, Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
 
 Se cotejaron 9647, 9703, 9748, 9751, 9953, 10025, 10070, 10074, 10103, 10107, 10172 y 10201 con los bloques 1, 3 y 20 de ITIC Academy. Se registró el encaje en organización de la AGE, régimen jurídico, identificación y reutilización de aplicaciones. [BOE, Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
+
+Se cotejaron 10445, 10585, 10615, 10661, 10696, 10706, 10707, 10843, 10848, 10873, 10978 y 11217 con los bloques 1, 3 y 20 de ITIC Academy. Se registró el encaje en organización ministerial, convenios, medios propios, reutilización y responsabilidad patrimonial. [BOE, Ley 40/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566).
