@@ -493099,9 +493099,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Oficinas de enlace del Parlamento Europeo."
       },
       "etiquetas": [
         "Parlamento Europeo"
@@ -506385,14 +506385,14 @@
       "comentarios": "El artículo 152.1 atribuye a la Presidencia autonómica la dirección del Consejo de Gobierno, la suprema representación de la comunidad y la representación ordinaria del Estado en ella.",
       "clasificacion": {
         "A1": [
-          "A1-5"
+          "A1-3"
         ],
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Suprema representación de la comunidad autónoma (art. 152.1 CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -511298,14 +511298,14 @@
       "comentarios": "El artículo 148.1.11 incluye la caza y la pesca fluvial. Las demás opciones corresponden a competencias estatales del artículo 149.1.",
       "clasificacion": {
         "A1": [
-          "A1-5"
+          "A1-3"
         ],
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Caza y pesca fluvial en el reparto competencial (art. 148.1.11.ª CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -529946,9 +529946,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Moción de censura en el artículo 144 del Tratado de Roma."
       },
       "etiquetas": [],
       "revision": {
@@ -544287,9 +544287,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Cooperación para la participación autonómica en asuntos europeos (art. 3 de la Ley 2/1997)."
       },
       "etiquetas": [],
       "revision": {

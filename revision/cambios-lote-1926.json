@@ -249,14 +249,14 @@
         "comentarios": "El artículo 152.1 atribuye a la Presidencia autonómica la dirección del Consejo de Gobierno, la suprema representación de la comunidad y la representación ordinaria del Estado en ella.",
         "clasificacion": {
           "A1": [
-            "A1-5"
+            "A1-3"
           ],
           "A2": [
             "A2-I-5"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Suprema representación de la comunidad autónoma (art. 152.1 CE)."
         },
         "etiquetas": [],
         "revision": {
