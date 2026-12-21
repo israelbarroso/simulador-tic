@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.814 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.806 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27407,3 +27407,5 @@ Se cotejaron 9180, 9358, 9359, 9360, 9403, 9447, 9448, 9462, 9465 y 9581 con el 
 Se cotejaron 9621, 9677, 9687, 9704, 9860, 9861, 9921, 10198, 10321 y 10323 con el bloque 1 de ITIC Academy. Se comprobó el encaje en organización autonómica, Corona, derechos, Gobierno, órganos constitucionales y Administración Pública. [BOE, Constitución Española consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).
 
 Se cotejaron 10375, 10394, 10407, 10444, 10548, 10549, 10580, 10705, 11138 y 11386 con el bloque 1 de ITIC Academy. Se comprobó el encaje en Poder Judicial, uso de la informática, organización territorial, Corona y Tribunal Constitucional. [BOE, Constitución Española consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).
+
+Se cotejaron 11439, 11445, 11446, 11454, 11464, 11578, 11931 y 12085 con el bloque 1 de ITIC Academy. Se comprobó el encaje en Tribunal Constitucional, Poder Judicial, soberanía nacional, representación parlamentaria, organización territorial y derecho de reunión. [BOE, Constitución Española consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).
