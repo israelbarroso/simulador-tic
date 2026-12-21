@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.197 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.185 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27335,3 +27335,5 @@ Se cotejaron 10094, 10125, 10139, 10175, 10186, 10220, 10234, 10235, 10241, 1024
 Se cotejaron 10250, 10255, 10257, 10258, 10259, 10260, 10311, 10337, 10396, 10410, 10431 y 10601 con MÉTRICA v3 en el bloque 38. Se registró el encaje en planificación, viabilidad, modelado y técnicas de diseño. [PAe, Planificación de Sistemas de Información](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3A8d2cfee5-5617-4dea-8cf8-7b7a0131de84/METRICA_V3_Panificacion_de_Sistemas_de_Informacion.pdf#page=2).
 
 Se cotejaron 10680, 10802, 10867, 10883, 11008, 11017, 11159, 11237, 11239, 11266, 11288 y 11315 con MÉTRICA v3 en los bloques 38 y 39. Se registró el encaje en planificación, análisis, técnicas de seguimiento, mantenimiento y aceptación. [PAe, Técnicas y Prácticas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=125).
+
+Se cotejaron 11330, 11338, 11353, 11355, 11360, 11404, 11431, 11461, 11462, 11463, 11493 y 11508 con MÉTRICA v3 en los bloques 38 y 39. Se registró el encaje en análisis de requisitos, modelado, viabilidad, revisión técnica e implantación. [PAe, Técnicas y Prácticas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf#page=56).
