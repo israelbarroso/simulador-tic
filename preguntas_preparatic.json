@@ -31589,9 +31589,9 @@
           "A1-15"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Comunidad autónoma de destino principal de los turistas internacionales en 2022 (FRONTUR)."
       },
       "etiquetas": [
         "INE",
@@ -463263,9 +463263,9 @@
           "A1-15"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Esperanza de vida al nacimiento en España en 2024 (INE)."
       },
       "etiquetas": [
         "esperanza de vida",
@@ -506992,14 +506992,14 @@
       "comentarios": "Deben incorporar un informe de impacto por razón de género.",
       "clasificacion": {
         "A1": [
-          "A1-15"
+          "A1-16"
         ],
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Informe de impacto por razón de género (art. 19 de la LO 3/2007)."
       },
       "etiquetas": [],
       "revision": {
