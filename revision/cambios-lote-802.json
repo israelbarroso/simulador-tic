@@ -307,21 +307,21 @@
         "tema": 0,
         "texto": "Según el artículo 4.1 de la Ley 53/1984, cumplidas las restantes exigencias legales, ¿qué compatibilidad podrá autorizarse en la esfera docente?",
         "opciones": [
-          "No podrá autorizarse la compatibilidad para un puesto de profesor universitario asociado con dedicación no superior a tiempo parcial y duración determinada.",
-          "Podrá autorizarse para un puesto de profesor universitario asociado con dedicación no superior a tiempo parcial y duración determinada.",
+          "No puede autorizarse para ningún puesto docente universitario.",
+          "Podrá autorizarse para un puesto de profesor universitario asociado o sustituto con dedicación no superior a la de tiempo parcial.",
           "Podrá autorizarse para un puesto de profesor universitario titular con dedicación parcial y duración indeterminada.",
           "Podrá autorizarse para un puesto de profesor universitario asociado con dedicación superior a tiempo parcial y duración determinada."
         ],
         "respuesta_correcta": 1,
-        "comentarios": "El artículo 4.1 permite autorizar esa compatibilidad si se cumplen las restantes exigencias: profesor universitario asociado, dedicación no superior a tiempo parcial y duración determinada. Se conserva B; la regla no constituye una autorización automática.",
+        "comentarios": "El artículo 4.1 permite autorizar la compatibilidad para profesorado universitario asociado o sustituto con dedicación no superior a tiempo parcial, siempre que se cumplan las demás exigencias de la Ley 53/1984.",
         "clasificacion": {
           "A1": [
             "A1-24"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 7,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Compatibilidad docente del profesorado universitario asociado o sustituto (art. 4.1 de la Ley 53/1984)."
         },
         "etiquetas": [
           "Ley 53/1984",
@@ -335,7 +335,7 @@
           "fuentes": [
             {
               "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151",
-              "referencia": "BOE, Ley 53/1984, texto consolidado, art. 4.1: podrá autorizarse, cumpliendo las demás exigencias, compatibilidad para un puesto docente como profesor universitario asociado con dedicación no superior a tiempo parcial y duración determinada."
+              "referencia": "BOE, Ley 53/1984, texto consolidado, art. 4.1."
             },
             {
               "url": "https://drive.google.com/file/d/11xq0o8TLESDT7JPLC_MVbZHGoqWmGa2/view?usp=drivesdk",
@@ -346,7 +346,7 @@
               "referencia": "Convocatoria A1 TIC AGE 2025, anexo I, tema 24: empleo público e incompatibilidades del personal al servicio de las Administraciones públicas. La convocatoria A2 GSI 2025 no incluye un epígrafe específico sobre la Ley 53/1984."
             }
           ],
-          "observaciones": "El artículo 4.1 permite autorizar esa compatibilidad si se cumplen las restantes exigencias: profesor universitario asociado, dedicación no superior a tiempo parcial y duración determinada. Se conserva B; la regla no constituye una autorización automática."
+          "observaciones": "El artículo 4.1 permite autorizar la compatibilidad para profesorado universitario asociado o sustituto con dedicación no superior a tiempo parcial, siempre que se cumplan las demás exigencias de la Ley 53/1984."
         }
       }
     }
