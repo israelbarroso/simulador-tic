@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.519 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.514 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27503,3 +27503,5 @@ Se cotejaron 148, 662, 779, 782, 783, 7627 y 8633 con el bloque 6 de ITIC Academ
 Se cotejaron 8661, 9182, 9678, 9679, 9691, 9752 y 9807 con el bloque 6 de ITIC Academy y el tema oficial A2-I-5. [BOE, Ley Orgánica 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115) y [convocatoria A2 GSI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262).
 
 Se cotejaron 9683, 9806, 10587, 10588, 10910 y 11144 con el bloque 6 de ITIC Academy y el tema oficial A2-I-5. [BOE, Ley Orgánica 1/2004](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760), [Ley Orgánica 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115) y [Real Decreto-ley 6/2019](https://www.boe.es/buscar/act.php?id=BOE-A-2019-3244).
+
+Se cotejaron 4334, 7502, 8911, 10817 y 11883 con el bloque 6 de ITIC Academy. Se corrigió en 4334 la referencia al artículo 9 de la Ley Orgánica 1/2004. [BOE, LO 1/2004](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760), [RDL 1/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632), [TREBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) y [LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115).

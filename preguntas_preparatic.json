@@ -218602,7 +218602,7 @@
       "id": 4334,
       "bloque": 0,
       "tema": 0,
-      "texto": "Según el artículo 7.3 de la Ley Orgánica 1/2004, ¿quién vela en el sistema educativo por el cumplimiento y aplicación de los principios y valores de su capítulo I del título I, destinados a fomentar la igualdad real entre mujeres y hombres?",
+      "texto": "Según el artículo 9 de la Ley Orgánica 1/2004, ¿quién vela en el sistema educativo por el cumplimiento y aplicación de los principios y valores de su capítulo I del título I, destinados a fomentar la igualdad real entre mujeres y hombres?",
       "opciones": [
         "El profesorado.",
         "Los Consejos Escolares.",
@@ -218610,7 +218610,7 @@
         "Los servicios de inspección educativa."
       ],
       "respuesta_correcta": 3,
-      "comentarios": "El artículo 7.3 de la Ley Orgánica 1/2004 atribuye expresamente esta función a los servicios de inspección educativa. Se conserva D.",
+      "comentarios": "El artículo 9 atribuye a los servicios de inspección educativa la vigilancia del cumplimiento y la aplicación de los principios y valores de ese capítulo.",
       "clasificacion": {
         "A1": [
           "A1-16"
@@ -218618,9 +218618,9 @@
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Funciones de la inspección educativa (art. 9 de la LO 1/2004)."
       },
       "etiquetas": [
         "LO 1/2004",
@@ -218647,9 +218647,13 @@
           {
             "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
             "referencia": "Convocatoria A2 GSI 2025, anexo IX, tema I-5: igualdad y políticas contra la violencia de género."
+          },
+          {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a9",
+            "referencia": "LO 1/2004, artículo 9. Actuación de la inspección educativa."
           }
         ],
-        "observaciones": "El artículo 7.3 de la Ley Orgánica 1/2004 atribuye expresamente esta función a los servicios de inspección educativa. Se conserva D."
+        "observaciones": "El artículo 7.3 de la Ley Orgánica 1/2004 atribuye expresamente esta función a los servicios de inspección educativa. Se conserva D. La atribución a la inspección educativa se recoge en el artículo 9."
       }
     },
     {
@@ -397264,9 +397268,9 @@
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Definición de acoso por razón de discapacidad (art. 2.f del RDL 1/2013)."
       },
       "etiquetas": [
         "discapacidad",
@@ -467696,9 +467700,9 @@
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Suspensión de la cotización de trabajadoras autónomas (art. 21.5 de la LO 1/2004)."
       },
       "etiquetas": [
         "Ley Orgánica 1/2004, artículo 21.5"
@@ -538356,12 +538360,11 @@
           "A1-24"
         ],
         "A2": [
-          "A2-I-5",
-          "A2-I-8"
+          "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Cómputo de los primeros seis meses de excedencia por violencia de género (art. 89.5 TREBEP)."
       },
       "etiquetas": [],
       "revision": {
@@ -577056,9 +577059,9 @@
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Consejo de Participación de la Mujer (art. 78 de la LO 3/2007)."
       },
       "etiquetas": [],
       "revision": {
