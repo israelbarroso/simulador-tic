@@ -460799,9 +460799,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Principios básicos y continuidad."
       },
       "etiquetas": [
         "ENS",
@@ -460839,9 +460839,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Norma reguladora del ENS."
       },
       "etiquetas": [
         "ENS"
@@ -461035,9 +461035,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Elaboración y difusión de guías CCN-STIC."
       },
       "etiquetas": [
         "ENS",
@@ -461115,9 +461115,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Periodicidad de la auditoría ordinaria."
       },
       "etiquetas": [
         "auditoría ordinaria"
@@ -469435,9 +469435,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Trazabilidad en el glosario."
       },
       "etiquetas": [
         "ENS, anexo IV"
@@ -471082,9 +471082,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Definición de sistema de información."
       },
       "etiquetas": [
         "Real Decreto 311/2022, anexo IV"
@@ -495025,9 +495025,9 @@
         "A2": [
           "A2-IV-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Pruebas de copia y restauración."
       },
       "etiquetas": [
         "Copias de seguridad"
@@ -500712,9 +500712,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Diferenciación de responsabilidades."
       },
       "etiquetas": [],
       "revision": {
@@ -504051,9 +504051,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Difusión interna de la política de seguridad."
       },
       "etiquetas": [],
       "revision": {
@@ -504604,9 +504604,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Control de acceso físico a locales."
       },
       "etiquetas": [],
       "revision": {
@@ -545947,9 +545947,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Gestión de la seguridad basada en riesgos."
       },
       "etiquetas": [],
       "revision": {
@@ -553517,9 +553517,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Declaración de Aplicabilidad."
       },
       "etiquetas": [],
       "revision": {
@@ -561613,9 +561613,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Protección de dispositivos portátiles."
       },
       "etiquetas": [],
       "revision": {
@@ -562349,9 +562349,9 @@
         "A2": [
           "A2-IV-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 22,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 22, Seguridad, ENS y Ciberseguridad. Gestión continua de riesgos."
       },
       "etiquetas": [],
       "revision": {

@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.103 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.089 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27349,3 +27349,5 @@ Se cotejaron 8710, 8715, 8717, 8722, 8727, 8738, 9749 y 10687 con el bloque 22 d
 Se cotejaron 160, 671, 798, 5080, 8372, 8686, 8695, 8696, 8699, 8701 y 8709 con el bloque 22 de ITIC Academy. Se registró el encaje en ámbito, categorización, medidas operacionales y auditoría del ENS. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191) y [CCN-CERT, guías de la serie 800](https://www.ccn-cert.cni.es/es/seguridad-al-dia/novedades-ccn-cert/13082-actualizacion-de-cinco-guias-ccn-stic-de-la-serie-800-conforme-al-real-decreto-311-2022-y-a-los-nuevos-retos-de-la-ciberseguridad.html).
 
 Se cotejaron 8713, 8719, 8720, 8721, 8724, 8725, 8726, 8728, 8729, 8730, 8737 y 8740 con el bloque 22 de ITIC Academy. En 8740 se corrigió la clave a Centro Criptológico Nacional, que articula los procedimientos del informe de seguridad según el artículo 32.2. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-4).
+
+Se cotejaron 8735, 8736, 8741, 8743, 8956, 8999, 9627, 9780, 9871, 9886, 11026, 11235, 11457 y 11477 con el bloque 22 de ITIC Academy. Se registró el encaje en principios, política de seguridad, auditoría, medidas y glosario del ENS. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191).
