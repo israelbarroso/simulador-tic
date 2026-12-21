@@ -92,9 +92,9 @@
             "A1-12"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Presupuestos. Informe del Gobierno sobre el Fondo de Contingencia (art. 50 de la Ley 47/2003)."
         },
         "etiquetas": [
           "Ley 47/2003, artículo 50"
