@@ -258134,9 +258134,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Política de firma electrónica y autorización de excepciones."
       },
       "etiquetas": [
         "ENI",
@@ -493869,9 +493869,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Aprobación y publicación de normas técnicas."
       },
       "etiquetas": [
         "ENI"
@@ -496213,9 +496213,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Intercambio de referencias a documentos."
       },
       "etiquetas": [
         "ENI"
@@ -562131,9 +562131,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Clasificación de controles en la guía de auditoría."
       },
       "etiquetas": [],
       "revision": {
@@ -580490,9 +580490,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Denominaciones de normas técnicas de interoperabilidad."
       },
       "etiquetas": [],
       "revision": {
