@@ -151,9 +151,9 @@
           "A2": [
             "A2-III-2"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 39,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 39. Encaje general en MÉTRICA v3. Tareas de mantenimiento MSI 3."
         },
         "etiquetas": [
           "Métrica v3, Mantenimiento de Sistemas de Información, MSI 3"
