@@ -36,9 +36,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Plataformas y perfiles autonómicos."
         },
         "etiquetas": [
           "LCSP"
@@ -90,9 +90,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Recurso especial en el sector público estatal."
         },
         "etiquetas": [
           "LCSP"
@@ -144,9 +144,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Clasificación del software a medida."
         },
         "etiquetas": [
           "LCSP"
