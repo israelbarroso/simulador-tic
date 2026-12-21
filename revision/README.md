@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.445 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.442 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27537,3 +27537,5 @@ Se cotejaron 731, 743, 755 y 789 con el bloque 6 de ITIC Academy, y 369 con el b
 Se cotejaron 7629, 10202, 10290, 10792, 10813, 10845 y 10875 con los bloques 3 y 20 de ITIC Academy. [BOE, Ley 34/2002](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758) y [Real Decreto 203/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032).
 
 Se cotejaron 972 y 11859 con el bloque 7 de ITIC Academy, y 10193 y 10822 con el bloque 49 de servicios comunes. [BOE, RD 210/2024](https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796#a11), [RD 951/2005](https://www.boe.es/buscar/act.php?id=BOE-A-2005-14836) y [Centro de Transferencia de Tecnología, ORVE y SIR](https://administracionelectronica.gob.es/ctt/orve).
+
+Se cotejaron 10188 y 10190 con el bloque 20 de ITIC Academy y 11858 con el bloque 3. [BOE, NTI de Documento Electrónico](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-13169), [NTI de Expediente Electrónico](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13170) y [Ley 34/2002](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a40).
