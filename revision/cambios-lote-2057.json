@@ -196,9 +196,9 @@
             "A1-17"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Prórroga histórica de los ERTE hasta el 31 de marzo de 2022 (DA 1.ª del RDL 2/2022)."
         },
         "etiquetas": [],
         "revision": {
