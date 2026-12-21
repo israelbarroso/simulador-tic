@@ -467657,9 +467657,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Gobernanza de la Agenda 2030 en 2019 y Grupo de Trabajo Interministerial."
       },
       "etiquetas": [
         "Agenda 2030"
@@ -472452,9 +472452,9 @@
           "A1-14"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Interpretación del cociente de desigualdad de renta S80/S20 (INE)."
       },
       "etiquetas": [
         "INE, Metodología de Indicadores de Calidad de Vida, indicador 1.1.4"
@@ -472489,9 +472489,9 @@
           "A1-14"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Tasa de paro de la nota original de la EPA del cuarto trimestre de 2022 (INE)."
       },
       "etiquetas": [
         "INE, nota original de la EPA del cuarto trimestre de 2022"
@@ -472904,9 +472904,9 @@
           "A1-14"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Pacto Verde Europeo (COM(2019) 640)."
       },
       "etiquetas": [
         "Comisión Europea, COM(2019) 640 final"
