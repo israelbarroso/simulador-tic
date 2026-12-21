@@ -185,9 +185,9 @@
             "A1-21"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 7,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Cinco posiciones de referencia de la rejilla gerencial de Blake y Mouton."
         },
         "etiquetas": [
           "liderazgo",

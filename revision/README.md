@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.467 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.464 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27527,3 +27527,5 @@ Se cotejaron 3605 y 11302 con el bloque 6 de ITIC Academy y 10274 con el bloque 
 Se cotejaron 11257, 11258 y 11278 con el bloque 7 de ITIC Academy. [EIPA, Centro Europeo de Recursos CAF](https://www.eipa.eu/caf-resource-centre/), [Hood, A Public Management for All Seasons?](https://doi.org/10.1111/j.1467-9299.1991.tb00779.x) y [BOE, Ley 3/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-3444#a11).
 
 Se cotejaron 4552, 4647, 10959, 11099, 11933 y 12014 con el bloque 7 de ITIC Academy. [Maslow, teoría de la motivación](https://psychclassics.yorku.ca/Maslow/motivation.htm?frame=0), [Center for Leadership Studies, liderazgo situacional](https://situational.com/situational-leadership/) y [Lewin, Lippitt y White, experimento de 1939](https://doi.org/bg5p57).
+
+Se cotejaron 7628, 9616 y 10171 con el bloque 7 de ITIC Academy. [Blake y Mouton, The Managerial Grid](https://eric.ed.gov/?id=ED023049), [Harvard Program on Negotiation, ZOPA](https://www.pon.harvard.edu/wp-content/uploads/images/posts/Negotiation-The-Game-Has-Changed-PON-Live-Presentation-and-Notes-1.pdf#page=17) y [Herzberg, One More Time](https://hbr.org/2003/01/one-more-time-how-do-you-motivate-employees).
