@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.063 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.049 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27355,3 +27355,5 @@ Se cotejaron 8735, 8736, 8741, 8743, 8956, 8999, 9627, 9780, 9871, 9886, 11026, 
 Se cotejaron 4346, 8707, 8712, 8714, 8742, 10988, 11671, 11679, 11696, 11821, 11837, 11861, 11917 y 11958 con el bloque 22 de ITIC Academy. Se registró el encaje en autenticación, continuidad, política de seguridad, auditoría y guías del ENS. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191) y [CCN-STIC 806](https://www.ccn-cert.cni.es/es/800-guia-esquema-nacional-de-seguridad/511-ccn-stic-806-plan-de-adecuacion-al-ens/file.html).
 
 Se cotejaron 157, 4341, 4342, 7532, 7649, 8685, 8802, 8914, 9155, 9374, 9375 y 9600 con el bloque 20 de ITIC Academy. Se reformuló 4342 porque su enunciado adelantaba la respuesta. [BOE, Real Decreto 4/2010 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331).
+
+Se cotejaron 9969, 10081, 10226, 10329, 10354, 11000, 11015, 11032, 11103, 11160, 11349, 11397, 11485 y 11865 con el bloque 20 de ITIC Academy. Se registró el encaje en interoperabilidad semántica y temporal, interconexión, estándares, inventarios administrativos y conservación. [BOE, Real Decreto 4/2010 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331).

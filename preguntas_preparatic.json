@@ -507624,9 +507624,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Interoperabilidad semántica."
       },
       "etiquetas": [],
       "revision": {
@@ -511747,9 +511747,9 @@
         "A2": [
           "A2-I-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Función de la Red SARA."
       },
       "etiquetas": [],
       "revision": {
@@ -517052,9 +517052,9 @@
         "A2": [
           "A2-I-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Conexión de redes y nodos de interoperabilidad."
       },
       "etiquetas": [],
       "revision": {
@@ -520813,9 +520813,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Sincronización con la hora oficial."
       },
       "etiquetas": [],
       "revision": {
@@ -521725,9 +521725,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Plazos de conservación documental."
       },
       "etiquetas": [],
       "revision": {
@@ -545015,9 +545015,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Interoperabilidad temporal."
       },
       "etiquetas": [],
       "revision": {
@@ -545549,9 +545549,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Red de comunicaciones de las administraciones."
       },
       "etiquetas": [],
       "revision": {
@@ -546163,9 +546163,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Referencia oficial para fecha y hora."
       },
       "etiquetas": [],
       "revision": {
@@ -548702,9 +548702,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Selección de estándares fuera del catálogo."
       },
       "etiquetas": [],
       "revision": {
@@ -550768,9 +550768,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Inventario de órganos y oficinas y Directorio Común."
       },
       "etiquetas": [],
       "revision": {
@@ -557665,9 +557665,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Plan de direccionamiento e interconexión."
       },
       "etiquetas": [],
       "revision": {
@@ -559412,9 +559412,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Acceso a la información a lo largo del tiempo."
       },
       "etiquetas": [],
       "revision": {
@@ -562639,9 +562639,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Estándares y elección de aplicaciones por los ciudadanos."
       },
       "etiquetas": [],
       "revision": {
@@ -576422,9 +576422,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20, Interoperabilidad de Sistemas. Inventario de procedimientos y servicios en SIA."
       },
       "etiquetas": [],
       "revision": {
