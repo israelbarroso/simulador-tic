@@ -286,9 +286,9 @@
             "A1-22"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6. Metas para 2025 y objetivos para 2026 de transformación del sector público."
         },
         "etiquetas": [
           "España Digital 2026",

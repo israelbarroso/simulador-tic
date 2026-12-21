@@ -14891,9 +14891,9 @@
         "A2": [
           "A2-I-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Dependencia de la Comisión Sectorial de Administración Electrónica."
       },
       "etiquetas": [
         "CSAE",
@@ -29532,9 +29532,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6. Meta de disponibilidad de servicios públicos mediante aplicaciones móviles."
       },
       "etiquetas": [
         "España Digital 2025",
@@ -30075,9 +30075,9 @@
         "A2": [
           "A2-I-6"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6. Meta de preparación del espectro radioeléctrico para 5G."
       },
       "etiquetas": [
         "España Digital 2025",
@@ -30622,9 +30622,9 @@
           "A1-22"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6. Metas para 2025 y objetivos para 2026 de transformación del sector público."
       },
       "etiquetas": [
         "España Digital 2026",
@@ -32126,9 +32126,9 @@
         "A2": [
           "A2-I-10"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6. Dotación anunciada en julio de 2022 para digitalizar las administraciones públicas."
       },
       "etiquetas": [
         "PRTR",
