@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.617 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.612 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27467,3 +27467,5 @@ Se cotejaron 143, 8681, 9924, 9994, 11210 y 11220 con el bloque 3 de ITIC Academ
 Se cotejaron 145, 4374, 9181, 9183, 9196 y 9406 con el bloque 5 de ITIC Academy. [BOE, Ley 9/2017 de Contratos del Sector Público](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902).
 
 Se cotejaron 9723, 9965, 10289, 10325, 10414, 10703, 10981 y 11003 con el bloque 5 de ITIC Academy. [BOE, Ley 9/2017 de Contratos del Sector Público](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902).
+
+Se cotejaron 11012, 11303, 11362, 11613 y 11798 con los bloques 3, 5 y 20 de ITIC Academy. En 11798 se precisó que la solicitud de inscripción debe tener fecha anterior a la fecha final de presentación de ofertas. [BOE, Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) y [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).

@@ -130,19 +130,19 @@
         "opciones": [
           "Cuando el licitador haya anunciado que solicitará la inscripción.",
           "Cuando presente la solicitud de inscripción tras el cierre de la licitación.",
-          "Cuando acredite que presentó la solicitud con la documentación preceptiva antes de que terminara el plazo de ofertas.",
+          "Cuando acredite que presentó la solicitud con la documentación preceptiva en fecha anterior a la fecha final de presentación de ofertas.",
           "Cuando conste únicamente su perfil en la plataforma de contratación."
         ],
         "respuesta_correcta": 2,
-        "comentarios": "La ley admite acreditar la solicitud previa mediante su acuse de recibo y una declaración responsable sobre la documentación y la ausencia de requerimiento de subsanación.",
+        "comentarios": "La ley admite acreditar la solicitud previa mediante su acuse de recibo y una declaración responsable sobre la documentación y la ausencia de requerimiento de subsanación. El artículo exige que la fecha de solicitud sea anterior a la fecha final de presentación de ofertas.",
         "clasificacion": {
           "A1": [
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5. Admisión con solicitud previa de inscripción (art. 159.4.a LCSP)."
         },
         "etiquetas": [],
         "revision": {
