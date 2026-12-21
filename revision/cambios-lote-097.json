@@ -96,9 +96,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Horizonte Europa como sucesor de Horizonte 2020 (Reglamento 2021/695)."
         },
         "etiquetas": [
           "Horizonte 2020",

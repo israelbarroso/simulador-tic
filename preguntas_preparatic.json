@@ -32699,9 +32699,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Horizonte Europa como sucesor de Horizonte 2020 (Reglamento 2021/695)."
       },
       "etiquetas": [
         "Horizonte 2020",
@@ -472522,9 +472522,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Mecanismo Conectar Europa (Reglamento 2021/1153)."
       },
       "etiquetas": [
         "Comisión Europea, programas y fondos de financiación 2021–2027"
@@ -473345,9 +473345,9 @@
           "A1-14"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Introducción del efectivo en euros (Reglamento 974/98)."
       },
       "etiquetas": [
         "BCE, introducción inicial del euro"
@@ -473459,9 +473459,9 @@
           "A1-14"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Adopción del euro en España (Decisión 98/317/CE)."
       },
       "etiquetas": [
         "Decisión 98/317/CE del Consejo, artículo 1"
@@ -473571,9 +473571,9 @@
           "A1-14"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Finalidad del Fondo de Transición Justa (Reglamento 2021/1056)."
       },
       "etiquetas": [
         "Reglamento (UE) 2021/1056 consolidado, artículos 1 y 2"
