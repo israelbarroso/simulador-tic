@@ -477739,9 +477739,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Régimen histórico de identificación basada en registros distribuidos."
       },
       "etiquetas": [
         "Real Decreto-ley 14/2019, artículo 3.3"
@@ -553078,9 +553078,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Jerarquía de disposiciones administrativas."
       },
       "etiquetas": [],
       "revision": {
@@ -580414,9 +580414,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Distinción entre procedimiento común y régimen jurídico del sector público."
       },
       "etiquetas": [],
       "revision": {
@@ -584373,9 +584373,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Expedición de copias auténticas electrónicas."
       },
       "etiquetas": [],
       "revision": {
