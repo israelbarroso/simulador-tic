@@ -31534,7 +31534,7 @@
       "id": 776,
       "bloque": 0,
       "tema": 0,
-      "texto": "De conformidad con lo establecido en la Ley 38/2003, de 17 de noviembre, General de Subvenciones, en la Administración General del Estado la concesión de subvenciones de cuantía superior a 12 millones de euros será competencia de:",
+      "texto": "Según la regla general del artículo 10 de la Ley 38/2003, ¿quién puede conceder en la Administración General del Estado una subvención superior a 12 millones de euros y qué autorización previa se exige?",
       "opciones": [
         "Los Ministros y Secretarios de Estado.",
         "El Consejo de Ministros.",
@@ -31548,9 +31548,9 @@
           "A1-13"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y subvenciones. Competencia y autorización previa para subvenciones superiores a 12 millones de euros (art. 10 LGS)."
       },
       "etiquetas": [
         "Ley 38/2003",
@@ -485003,9 +485003,9 @@
           "A1-13"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y subvenciones. Obligaciones de los beneficiarios (art. 14 LGS)."
       },
       "etiquetas": [
         "derecho público"
@@ -488415,9 +488415,9 @@
           "A1-13"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y subvenciones. Aprobación de las bases reguladoras mediante orden ministerial (art. 17.1 LGS)."
       },
       "etiquetas": [
         "Ley 38/2003, art. 17.1"
@@ -488602,9 +488602,9 @@
           "A1-13"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y subvenciones. Plazo supletorio para presentar la cuenta justificativa (art. 30.2 LGS)."
       },
       "etiquetas": [
         "subvenciones"
@@ -489312,9 +489312,9 @@
           "A1-13"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y subvenciones. Identificación de la Ley General de Subvenciones (Ley 38/2003)."
       },
       "etiquetas": [
         "derecho público"
@@ -550657,9 +550657,9 @@
           "A1-13"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 5,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 5, presupuestos y subvenciones. Concurrencia competitiva como procedimiento ordinario (art. 22.1 LGS)."
       },
       "etiquetas": [],
       "revision": {
