@@ -218194,9 +218194,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Límite de miembros del Parlamento Europeo (art. 14.2 TUE)."
       },
       "etiquetas": [
         "Parlamento Europeo",
@@ -218251,9 +218251,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Obligatoriedad y aplicabilidad directa de los reglamentos (art. 288 TFUE)."
       },
       "etiquetas": [
         "reglamento europeo",
@@ -218299,9 +218299,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Carácter no vinculante de recomendaciones y dictámenes (art. 288 TFUE)."
       },
       "etiquetas": [
         "recomendaciones",
@@ -221539,9 +221539,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Iniciativa de convocatoria del Consejo (art. 237 TFUE)."
       },
       "etiquetas": [
         "Consejo de la Unión Europea",
@@ -446332,14 +446332,14 @@
       "comentarios": "Corregida A. La Asamblea Legislativa elige al presidente de entre sus miembros y el Rey lo nombra.",
       "clasificacion": {
         "A1": [
-          "A1-5"
+          "A1-3"
         ],
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Nombramiento del presidente autonómico por el Rey (art. 152.1 CE)."
       },
       "etiquetas": [
         "Constitución",
@@ -458428,9 +458428,9 @@
           "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2, Unión Europea. Sedes de trabajo del Parlamento Europeo (Protocolo n.º 6)."
       },
       "etiquetas": [
         "Parlamento Europeo",

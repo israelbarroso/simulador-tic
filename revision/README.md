@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.736 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.730 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27427,3 +27427,5 @@ Se cotejaron 9582, 11440, 11442, 11443, 11444, 11447, 11448, 11449, 11450 y 1145
 Se cotejaron 8532, 9933, 11452, 11453, 11455 y 11630 con el bloque 1 de ITIC Academy. Se asignó A1-2 al Poder Judicial y A1-4 a los órganos superiores de la AGE. [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229), [Ley Orgánica del Poder Judicial](https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666), [Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a55) y [convocatoria A1](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938).
 
 Se cotejaron 132, 133, 134, 136, 764, 765 y 766 con el bloque 2 de ITIC Academy. Se asignó A1-5 a la pregunta 764 sobre el Comité Europeo de las Regiones. [EUR-Lex, Tratado de la Unión Europea](https://eur-lex.europa.eu/eli/treaty/teu_2016/oj?locale=es), [Tratado de Funcionamiento de la Unión Europea](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/oj?locale=es) y [Europa 2020](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:52010DC2020).
+
+Se cotejaron 4326, 4327, 4328, 4385 y 8676 con el bloque 2 de ITIC Academy. La pregunta 8365 se cotejó con el bloque 1 y se reasignó a A1-3. [EUR-Lex, Tratados y protocolos](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ%3AC%3A2016%3A202%3AFULL) y [BOE, Constitución Española](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152).

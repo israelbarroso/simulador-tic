@@ -256,14 +256,14 @@
         "comentarios": "Corregida A. La Asamblea Legislativa elige al presidente de entre sus miembros y el Rey lo nombra.",
         "clasificacion": {
           "A1": [
-            "A1-5"
+            "A1-3"
           ],
           "A2": [
             "A2-I-3"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Nombramiento del presidente autonómico por el Rey (art. 152.1 CE)."
         },
         "etiquetas": [
           "Constitución",

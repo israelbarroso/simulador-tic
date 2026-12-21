@@ -36,9 +36,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Límite de miembros del Parlamento Europeo (art. 14.2 TUE)."
         },
         "etiquetas": [
           "Parlamento Europeo",
@@ -110,9 +110,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Obligatoriedad y aplicabilidad directa de los reglamentos (art. 288 TFUE)."
         },
         "etiquetas": [
           "reglamento europeo",
@@ -175,9 +175,9 @@
             "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2, Unión Europea. Carácter no vinculante de recomendaciones y dictámenes (art. 288 TFUE)."
         },
         "etiquetas": [
           "recomendaciones",
