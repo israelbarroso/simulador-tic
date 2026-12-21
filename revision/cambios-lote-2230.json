@@ -84,14 +84,12 @@
         "comentarios": "El artículo 122.3 fija un período de cinco años para los veinte vocales.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Mandato de los vocales del CGPJ (art. 122.3 CE)."
         },
         "etiquetas": [],
         "revision": {
@@ -138,14 +136,12 @@
         "comentarios": "Quien preside el Tribunal Supremo preside también el Consejo General del Poder Judicial.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Presidencia del CGPJ (art. 122.3 CE)."
         },
         "etiquetas": [],
         "revision": {
@@ -246,14 +242,12 @@
         "comentarios": "La Constitución exige motivación en todos los casos y establece que las sentencias se pronuncien en audiencia pública.",
         "clasificacion": {
           "A1": [
-            "A1-4"
+            "A1-2"
           ],
-          "A2": [
-            "A2-I-2"
-          ],
-          "bloque_academia": null,
+          "A2": [],
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Motivación y publicidad de las sentencias (art. 120.3 CE)."
         },
         "etiquetas": [],
         "revision": {

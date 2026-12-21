@@ -452886,14 +452886,12 @@
       "comentarios": "A. La Ley Orgánica del Poder Judicial es la Ley Orgánica 6/1985, de 1 de julio.",
       "clasificacion": {
         "A1": [
-          "A1-3"
+          "A1-2"
         ],
-        "A2": [
-          "A2-I-1"
-        ],
-        "bloque_academia": null,
+        "A2": [],
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Ley Orgánica 6/1985, del Poder Judicial."
       },
       "etiquetas": [
         "Poder Judicial"
@@ -506319,9 +506317,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Órganos superiores de la organización central de la AGE (art. 55.3.a de la Ley 40/2015)."
       },
       "etiquetas": [],
       "revision": {
@@ -561406,14 +561404,12 @@
       "comentarios": "El artículo 122.3 fija un período de cinco años para los veinte vocales.",
       "clasificacion": {
         "A1": [
-          "A1-4"
+          "A1-2"
         ],
-        "A2": [
-          "A2-I-2"
-        ],
-        "bloque_academia": null,
+        "A2": [],
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Mandato de los vocales del CGPJ (art. 122.3 CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -561443,14 +561439,12 @@
       "comentarios": "Quien preside el Tribunal Supremo preside también el Consejo General del Poder Judicial.",
       "clasificacion": {
         "A1": [
-          "A1-4"
+          "A1-2"
         ],
-        "A2": [
-          "A2-I-2"
-        ],
-        "bloque_academia": null,
+        "A2": [],
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Presidencia del CGPJ (art. 122.3 CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -561517,14 +561511,12 @@
       "comentarios": "La Constitución exige motivación en todos los casos y establece que las sentencias se pronuncien en audiencia pública.",
       "clasificacion": {
         "A1": [
-          "A1-4"
+          "A1-2"
         ],
-        "A2": [
-          "A2-I-2"
-        ],
-        "bloque_academia": null,
+        "A2": [],
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Motivación y publicidad de las sentencias (art. 120.3 CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -567916,9 +567908,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Órganos superiores de la organización central de la AGE (art. 55.3.a de la Ley 40/2015)."
       },
       "etiquetas": [],
       "revision": {
