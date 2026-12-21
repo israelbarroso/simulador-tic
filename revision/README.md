@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.625 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.617 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27465,3 +27465,5 @@ Se cotejaron 140, 142, 773, 10173, 10293, 10545, 10689 y 11211 con el bloque 3 d
 Se cotejaron 143, 8681, 9924, 9994, 11210 y 11220 con el bloque 3 de ITIC Academy. [BOE, Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).
 
 Se cotejaron 145, 4374, 9181, 9183, 9196 y 9406 con el bloque 5 de ITIC Academy. [BOE, Ley 9/2017 de Contratos del Sector Público](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902).
+
+Se cotejaron 9723, 9965, 10289, 10325, 10414, 10703, 10981 y 11003 con el bloque 5 de ITIC Academy. [BOE, Ley 9/2017 de Contratos del Sector Público](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902).
