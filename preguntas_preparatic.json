@@ -495795,9 +495795,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Condición de alto cargo en los órganos de la AGE."
       },
       "etiquetas": [
         "AGE"
@@ -497914,9 +497914,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Composición de las unidades administrativas."
       },
       "etiquetas": [],
       "revision": {
@@ -499542,9 +499542,9 @@
         "A2": [
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Consulta del directorio de soluciones reutilizables."
       },
       "etiquetas": [],
       "revision": {
@@ -499653,9 +499653,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Órganos directivos de la AGE."
       },
       "etiquetas": [],
       "revision": {
@@ -507033,9 +507033,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Órganos superiores de la organización central."
       },
       "etiquetas": [],
       "revision": {
@@ -509683,9 +509683,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Plazo de audiencia en responsabilidad patrimonial."
       },
       "etiquetas": [],
       "revision": {
@@ -511343,9 +511343,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Recusación y recurso contra el acto final."
       },
       "etiquetas": [],
       "revision": {
@@ -511489,9 +511489,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Requisitos de idoneidad de directores generales."
       },
       "etiquetas": [],
       "revision": {
@@ -512547,9 +512547,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Asistencia jurídica y control financiero de delegaciones."
       },
       "etiquetas": [],
       "revision": {
@@ -512692,9 +512692,9 @@
           "A2-I-6",
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Identificación administrativa por sello electrónico."
       },
       "etiquetas": [],
       "revision": {
@@ -515072,9 +515072,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Duración inicial de los convenios."
       },
       "etiquetas": [],
       "revision": {
@@ -516132,9 +516132,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Objeto de las encomiendas de gestión."
       },
       "etiquetas": [],
       "revision": {
