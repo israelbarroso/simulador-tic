@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.305 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.293 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27317,3 +27317,5 @@ Se cotejaron 211, 212, 306, 363, 370, 422, 428, 435, 436, 437, 438 y 700 con MÉ
 Se cotejaron 704, 840, 841, 842, 879, 880, 888, 891, 894, 897, 898 y 903 con procesos y técnicas de MÉTRICA v3 del bloque 38 de ITIC Academy. Las fichas conservan las referencias de cada proceso y actividad. [PAe, técnicas de MÉTRICA v3](https://administracionelectronica.gob.es/content/dam/pae/pae-home/documentos/documentacion/metodologias-y-guias/metricav3/METRICA_V3_Tecnicas.pdf).
 
 Se cotejaron 908, 910, 915, 927, 929, 932, 939, 940, 954, 964, 967 y 971 con MÉTRICA v3 en los bloques 38 y 39 de ITIC Academy. Se registró el encaje de planificación, prototipos, diagramas de flujo de datos, diseño, documentación, aseguramiento de calidad y regresión. [PAe, introducción a MÉTRICA v3](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3Afa21fe9d-7790-4cb4-be89-023b6f8fe954/METRICA_V3_Introduccion.pdf).
+
+Se cotejaron 975, 977, 981, 988, 4249, 4250, 5033, 5039, 5046, 5082, 6488 y 6591 con MÉTRICA v3 en los bloques 38 y 39 de ITIC Academy. Se registró el encaje de planificación, diseño, seguimiento, documentación y pruebas. [PAe, Planificación de Sistemas de Información](https://administracionelectronica.gob.es/pae_Home/dam/jcr%3A8d2cfee5-5617-4dea-8cf8-7b7a0131de84/METRICA_V3_Panificacion_de_Sistemas_de_Informacion.pdf).
