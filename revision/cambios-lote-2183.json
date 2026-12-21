@@ -252,9 +252,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 3, procedimiento administrativo y régimen jurídico. Silencio desestimatorio en responsabilidad patrimonial (art. 24.1 de la Ley 39/2015)."
         },
         "etiquetas": [],
         "revision": {
