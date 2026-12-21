@@ -267,9 +267,9 @@
           "A2": [
             "A2-I-1"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Publicación y entrada en vigor de la Constitución."
         },
         "etiquetas": [
           "Constitución Española",
@@ -340,9 +340,9 @@
           "A2": [
             "A2-I-1"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Suspensión del derecho de huelga en el estado de excepción."
         },
         "etiquetas": [
           "Constitución Española",
