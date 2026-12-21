@@ -446220,9 +446220,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Órganos directivos de organismos públicos."
       },
       "etiquetas": [
         "organismos públicos",
@@ -455105,9 +455105,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Forma escrita de la recusación."
       },
       "etiquetas": [
         "recusación"
@@ -456714,9 +456714,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Condición de alto cargo."
       },
       "etiquetas": [
         "altos cargos"
@@ -457450,9 +457450,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Dirección de la actuación administrativa."
       },
       "etiquetas": [
         "organización administrativa"
@@ -463111,9 +463111,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Abstención y recusación."
       },
       "etiquetas": [
         "abstención",
@@ -468817,9 +468817,9 @@
           "A1-6"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Órganos superiores y directivos como altos cargos."
       },
       "etiquetas": [
         "altos cargos"
@@ -476746,9 +476746,9 @@
           "A1-4"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Categoría de los secretarios generales técnicos."
       },
       "etiquetas": [
         "Ley 40/2015, artículo 65.2"
@@ -486547,9 +486547,9 @@
           "A1-6"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Adscripción orgánica de las Delegaciones del Gobierno."
       },
       "etiquetas": [
         "Delegaciones del Gobierno"
@@ -486586,9 +486586,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Principios generales de actuación."
       },
       "etiquetas": [
         "principios administrativos"
@@ -489461,9 +489461,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Distinción entre convenios y protocolos generales."
       },
       "etiquetas": [
         "Ley 40/2015, art. 47.1"
@@ -494719,9 +494719,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Inicio de la prescripción de infracciones."
       },
       "etiquetas": [
         "Prescripción"
@@ -494871,9 +494871,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. División funcional y gestión territorial integrada."
       },
       "etiquetas": [
         "AGE"
