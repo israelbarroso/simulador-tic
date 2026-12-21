@@ -141,14 +141,14 @@
         "comentarios": "El artículo 87.1.j del TREBEP establece la situación de servicios especiales.",
         "clasificacion": {
           "A1": [
-            "A1-13"
+            "A1-24"
           ],
           "A2": [
-            "A2-I-6"
+            "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 7,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Servicios especiales por empleo en organizaciones internacionales (art. 87.1.j TREBEP)."
         },
         "etiquetas": [],
         "revision": {

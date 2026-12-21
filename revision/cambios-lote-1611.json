@@ -204,12 +204,14 @@
         "comentarios": "Corregida A. No existe una regla general de cese al año. Las restantes causas figuran en el artículo 10.3.",
         "clasificacion": {
           "A1": [
-            "A1-10"
+            "A1-24"
           ],
-          "A2": [],
-          "bloque_academia": null,
+          "A2": [
+            "A2-I-8"
+          ],
+          "bloque_academia": 7,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Causas de finalización del nombramiento interino (art. 10 TREBEP)."
         },
         "etiquetas": [
           "TREBEP",

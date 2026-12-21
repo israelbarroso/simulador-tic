@@ -446103,12 +446103,14 @@
       "comentarios": "Corregida A. No existe una regla general de cese al año. Las restantes causas figuran en el artículo 10.3.",
       "clasificacion": {
         "A1": [
-          "A1-10"
+          "A1-24"
         ],
-        "A2": [],
-        "bloque_academia": null,
+        "A2": [
+          "A2-I-8"
+        ],
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Causas de finalización del nombramiento interino (art. 10 TREBEP)."
       },
       "etiquetas": [
         "TREBEP",
@@ -506852,14 +506854,14 @@
       "comentarios": "Los programas temporales pueden durar hasta tres años. Las leyes de Función Pública de desarrollo pueden ampliar ese límite hasta doce meses.",
       "clasificacion": {
         "A1": [
-          "A1-13"
+          "A1-24"
         ],
         "A2": [
-          "A2-I-6"
+          "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Nombramiento interino para programas temporales (art. 10.1.c TREBEP)."
       },
       "etiquetas": [],
       "revision": {
@@ -508765,14 +508767,14 @@
       "comentarios": "El artículo 4 incluye al personal del Banco de España entre los colectivos cuya legislación específica debe disponer la aplicación directa del TREBEP.",
       "clasificacion": {
         "A1": [
-          "A1-13"
+          "A1-24"
         ],
         "A2": [
-          "A2-I-6"
+          "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Aplicación directa condicionada al personal del Banco de España (art. 4.h TREBEP)."
       },
       "etiquetas": [],
       "revision": {
@@ -509609,14 +509611,14 @@
       "comentarios": "El artículo 87.1.j del TREBEP establece la situación de servicios especiales.",
       "clasificacion": {
         "A1": [
-          "A1-13"
+          "A1-24"
         ],
         "A2": [
-          "A2-I-6"
+          "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Servicios especiales por empleo en organizaciones internacionales (art. 87.1.j TREBEP)."
       },
       "etiquetas": [],
       "revision": {
@@ -578944,9 +578946,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Situaciones administrativas del personal funcionario de carrera (art. 85.1 TREBEP)."
       },
       "etiquetas": [],
       "revision": {
