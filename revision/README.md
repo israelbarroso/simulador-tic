@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.032 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.021 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27361,3 +27361,5 @@ Se cotejaron 9969, 10081, 10226, 10329, 10354, 11000, 11015, 11032, 11103, 11160
 Se cotejaron 5067, 9597, 9658, 11471 y 11977 con el bloque 20 de ITIC Academy. Se comprobaron la autorización para exceptuar la política de firma, la aprobación y publicación de normas técnicas y la clasificación de controles de auditoría. [BOE, Real Decreto 4/2010 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331) y [PAe, Esquema Nacional de Interoperabilidad](https://administracionelectronica.gob.es/estrategias/interoperabilidad/esquema-nacional-eni).
 
 Se cotejaron 141, 162, 660, 661, 767, 772, 4330, 4332, 4553, 5021, 5024 y 7509 con el bloque 3 de ITIC Academy. Se corrigió el nombre de la Plataforma de Intermediación de Datos en la pregunta 162. [BOE, Ley 39/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) y [PAe, Intermediación de datos](https://administracionelectronica.gob.es/pae_Home/pae_Estrategias/Racionaliza_y_Comparte/elementos_comunes/Intermediacion_de_datos.html).
+
+Se cotejaron 7625, 8363, 8403, 8534, 8541, 8680, 8941, 8943, 9144, 9361 y 9445 con el bloque 3 de ITIC Academy. Se precisó en 8941 la distinción entre dictar electrónicamente una resolución y el medio para notificarla. [BOE, Ley 39/2015 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565).

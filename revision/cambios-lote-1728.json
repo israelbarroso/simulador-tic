@@ -26,7 +26,7 @@
         "opciones": [
           "Siempre",
           "La resolución puede no dictarse electrónicamente pero la notificación siempre debe ser electrónica",
-          "La resolución debe dictarse electrónicamente pero la notificación no siempre es obligatorio practicarla por medios electrónicos",
+          "La resolución debe dictarse electrónicamente, pero su notificación puede practicarse por otros medios cuando la ley lo permite.",
           "No es obligatorio ni dictar ni notificar la resolución electrónicamente"
         ],
         "respuesta_correcta": 2,
@@ -38,9 +38,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Forma de la resolución y de su notificación."
         },
         "etiquetas": [
           "resolución y notificación"
@@ -54,7 +54,7 @@
               "referencia": "Ley 39/2015, artículos 88.4 y 41"
             }
           ],
-          "observaciones": "C. La resolución se dicta electrónicamente. La notificación es preferentemente electrónica y es obligatoria por esa vía cuando el interesado está obligado a recibirla así, con las excepciones del artículo 41."
+          "observaciones": "C. La resolución se dicta electrónicamente. La notificación es preferentemente electrónica y es obligatoria por esa vía cuando el interesado está obligado a recibirla así, con las excepciones del artículo 41. Se precisó la redacción de la opción correcta."
         }
       }
     },
@@ -150,9 +150,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Derechos del interesado y trámite de audiencia."
         },
         "etiquetas": [
           "derechos del interesado"

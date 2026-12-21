@@ -404455,9 +404455,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Competencia en responsabilidad patrimonial."
       },
       "etiquetas": [
         "responsabilidad patrimonial",
@@ -446260,9 +446260,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Obligación reglamentaria de relación electrónica."
       },
       "etiquetas": [
         "personas físicas",
@@ -447879,9 +447879,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Digitalización en oficinas de asistencia."
       },
       "etiquetas": [
         "registro electrónico",
@@ -452973,9 +452973,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Sujetos obligados a relacionarse electrónicamente."
       },
       "etiquetas": [
         "relación electrónica"
@@ -453234,9 +453234,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Rechazo de notificaciones electrónicas."
       },
       "etiquetas": [
         "notificación electrónica"
@@ -458587,9 +458587,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Disponibilidad del registro electrónico."
       },
       "etiquetas": [
         "registro electrónico",
@@ -468844,7 +468844,7 @@
       "opciones": [
         "Siempre",
         "La resolución puede no dictarse electrónicamente pero la notificación siempre debe ser electrónica",
-        "La resolución debe dictarse electrónicamente pero la notificación no siempre es obligatorio practicarla por medios electrónicos",
+        "La resolución debe dictarse electrónicamente, pero su notificación puede practicarse por otros medios cuando la ley lo permite.",
         "No es obligatorio ni dictar ni notificar la resolución electrónicamente"
       ],
       "respuesta_correcta": 2,
@@ -468856,9 +468856,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Forma de la resolución y de su notificación."
       },
       "etiquetas": [
         "resolución y notificación"
@@ -468872,7 +468872,7 @@
             "referencia": "Ley 39/2015, artículos 88.4 y 41"
           }
         ],
-        "observaciones": "C. La resolución se dicta electrónicamente. La notificación es preferentemente electrónica y es obligatoria por esa vía cuando el interesado está obligado a recibirla así, con las excepciones del artículo 41."
+        "observaciones": "C. La resolución se dicta electrónicamente. La notificación es preferentemente electrónica y es obligatoria por esa vía cuando el interesado está obligado a recibirla así, con las excepciones del artículo 41. Se precisó la redacción de la opción correcta."
       }
     },
     {
@@ -468934,9 +468934,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Derechos del interesado y trámite de audiencia."
       },
       "etiquetas": [
         "derechos del interesado"
@@ -476709,9 +476709,9 @@
           "A2-I-8",
           "A2-I-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Requisitos para las copias auténticas."
       },
       "etiquetas": [
         "Ley 39/2015, artículo 27.3"
@@ -484928,9 +484928,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Nulidad de disposiciones administrativas."
       },
       "etiquetas": [
         "derecho público"
@@ -488086,9 +488086,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación Administrativa. Solicitud de responsabilidad patrimonial."
       },
       "etiquetas": [
         "Ley 39/2015, art. 67.2"
