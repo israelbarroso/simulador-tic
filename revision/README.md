@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.126 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.115 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27345,3 +27345,5 @@ Se cotejaron 25 preguntas de MÉTRICA v3, entre los identificadores 11882 y 1211
 Se cotejaron 54, 106, 161, 235, 871, 3591, 5070, 7638, 8598, 8607, 8700 y 8704 con el bloque 22 de ITIC Academy. Se registró el encaje en principios, requisitos, continuidad, incidentes y evaluación de la conformidad del ENS. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191).
 
 Se cotejaron 8710, 8715, 8717, 8722, 8727, 8738, 9749 y 10687 con el bloque 22 de ITIC Academy. Se corrigió la referencia de 8727 al artículo 33.7, que regula la notificación de los prestadores privados al INCIBE-CERT. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191#a3-5).
+
+Se cotejaron 160, 671, 798, 5080, 8372, 8686, 8695, 8696, 8699, 8701 y 8709 con el bloque 22 de ITIC Academy. Se registró el encaje en ámbito, categorización, medidas operacionales y auditoría del ENS. [BOE, Real Decreto 311/2022 consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191) y [CCN-CERT, guías de la serie 800](https://www.ccn-cert.cni.es/es/seguridad-al-dia/novedades-ccn-cert/13082-actualizacion-de-cinco-guias-ccn-stic-de-la-serie-800-conforme-al-real-decreto-311-2022-y-a-los-nuevos-retos-de-la-ciberseguridad.html).
