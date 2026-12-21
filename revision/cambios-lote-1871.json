@@ -22,7 +22,7 @@
         "id": 9656,
         "bloque": 0,
         "tema": 0,
-        "texto": "Según el artículo 16.2 del RD 806/2014, ¿qué clase de informe debe emitirse sobre la declaración de contratación centralizada de suministros, obras y servicios en materia TIC?",
+        "texto": "Según el artículo 16.2 del derogado RD 806/2014, ¿qué clase de informe debe emitirse sobre la declaración de contratación centralizada de suministros, obras y servicios en materia TIC?",
         "opciones": [
           "Facultativo.",
           "Solo estadístico.",
@@ -30,7 +30,7 @@
           "Exclusivamente posterior a la adjudicación."
         ],
         "respuesta_correcta": 2,
-        "comentarios": "El artículo 16.2 exige un informe preceptivo sobre la declaración de contratación centralizada en materia TIC.",
+        "comentarios": "El artículo 16.2 exige un informe preceptivo sobre la declaración de contratación centralizada en materia TIC. El Real Decreto 1125/2024 derogó esta norma. Su artículo 14.4 fija en cinco días hábiles el plazo máximo del informe técnico que regula.",
         "clasificacion": {
           "A1": [
             "A1-11"
@@ -38,9 +38,9 @@
           "A2": [
             "A2-I-10"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Carácter del informe de contratación centralizada en el derogado RD 806/2014."
         },
         "etiquetas": [
           "Contratación TIC"
@@ -78,7 +78,7 @@
         "id": 9657,
         "bloque": 0,
         "tema": 0,
-        "texto": "¿Cuál es el plazo ordinario máximo que fija el artículo 17.3 del RD 806/2014 para emitir el informe técnico tras registrarse la documentación completa del expediente?",
+        "texto": "¿Cuál es el plazo ordinario máximo que fija el artículo 17.3 del derogado RD 806/2014 para emitir el informe técnico tras registrarse la documentación completa del expediente?",
         "opciones": [
           "Quince días naturales.",
           "Diez días hábiles posteriores al día de registro.",
@@ -86,7 +86,7 @@
           "Un mes desde la adjudicación."
         ],
         "respuesta_correcta": 1,
-        "comentarios": "El plazo ordinario es de diez días hábiles. Si hay causa justificada y el informe es determinante, debe comunicarse el nuevo plazo, que no puede superar cinco días hábiles.",
+        "comentarios": "El plazo ordinario es de diez días hábiles. Si hay causa justificada y el informe es determinante, debe comunicarse el nuevo plazo, que no puede superar cinco días hábiles. El Real Decreto 1125/2024 derogó esta norma. Su artículo 14.4 fija en cinco días hábiles el plazo máximo del informe técnico que regula.",
         "clasificacion": {
           "A1": [
             "A1-11"
@@ -94,9 +94,9 @@
           "A2": [
             "A2-I-10"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, presupuestos y contratación pública. Plazo de emisión del informe técnico en el derogado RD 806/2014."
         },
         "etiquetas": [
           "Contratación TIC"

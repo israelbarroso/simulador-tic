@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.603 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.598 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27473,3 +27473,5 @@ Se cotejaron 11012, 11303, 11362, 11613 y 11798 con los bloques 3, 5 y 20 de ITI
 Se cotejaron 8395, 11684, 12049 y 12050 con el bloque 5 de ITIC Academy. [BOE, Real Decreto 1125/2024](https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935) y [Orden HAC/1517/2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26605).
 
 Se cotejaron 4555, 9194 y 10793 con el bloque 5 de ITIC Academy, y 9776 y 10712 con el bloque 20. [DGRCC, aplicación AUNA](https://contratacioncentralizada.gob.es/es/web/dgrcc/sistemas-de-tramitacion-electronica), [SDA 25/2022](https://contratacioncentralizada.gob.es/es-ES/web/dgrcc/-/ficha-sda-suministro-de-software) y [Centro de Transferencia de Tecnología, FACe](https://administracionelectronica.gob.es/ctt/face).
+
+Se cotejaron 7626, 9649, 9656, 9657 y 11213 con el bloque 5 de ITIC Academy. En 9656 y 9657 se explicitó que el RD 806/2014 está derogado. [BOE, LO 3/2007](https://www.boe.es/eli/es/lo/2007/03/22/3), [Orden HAC/1517/2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26605), [RD 806/2014](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-9741), [RD 1125/2024](https://www.boe.es/buscar/act.php?id=BOE-A-2024-22935) y [TRLCSP de 2011](https://www.boe.es/eli/es/rdlg/2011/11/14/3).
