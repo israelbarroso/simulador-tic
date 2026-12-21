@@ -307,7 +307,7 @@
         "id": 5020,
         "bloque": 0,
         "tema": 0,
-        "texto": "A tenor del artículo 48 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, ¿a partir de qué importe puede diferirse el vencimiento de la obligación de pago del precio de compra de bienes inmuebles adquiridos directamente?",
+        "texto": "Según el artículo 48.1 de la Ley 47/2003, General Presupuestaria, ¿qué importe debe superar el precio de compra de un inmueble adquirido directamente para que pueda aplazarse el pago?",
         "opciones": [
           "Cuatro millones de euros.",
           "Seis millones de euros.",
@@ -315,15 +315,15 @@
           "Cinco millones de euros."
         ],
         "respuesta_correcta": 1,
-        "comentarios": "Respuesta B: seis millones de euros. El art. 48.1 LGP dice «exceda de seis millones», de modo que el umbral es estrictamente superior, no igual o superior. Si se difiere, el pago inicial al otorgar la escritura no puede ser inferior al 25 % y el resto puede distribuirse en los cuatro ejercicios siguientes sujeto a los límites del art. 47. Se corrige la concordancia del enunciado. Clasificación A1-12; sin tema A2 específico.",
+        "comentarios": "El importe debe exceder de seis millones de euros. El desembolso inicial al firmar la escritura debe alcanzar al menos el 25 % del precio. El resto puede distribuirse en los cuatro ejercicios siguientes dentro de los límites del artículo 47.",
         "clasificacion": {
           "A1": [
             "A1-12"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Pago aplazado por adquisición directa de inmuebles."
         },
         "etiquetas": [
           "Ley 47/2003",
@@ -353,7 +353,7 @@
               "referencia": "ITIC Academy, bloque 05 «Contratación, presupuestos, convenios, subvenciones y compra TIC», versión 2026.2 (01/10/2026), tema A1-12 sobre presupuestos y ejecución del gasto; el bloque declara que no tiene equivalente A2."
             }
           ],
-          "observaciones": "Respuesta B: seis millones de euros. El art. 48.1 LGP dice «exceda de seis millones», de modo que el umbral es estrictamente superior, no igual o superior. Si se difiere, el pago inicial al otorgar la escritura no puede ser inferior al 25 % y el resto puede distribuirse en los cuatro ejercicios siguientes sujeto a los límites del art. 47. Se corrige la concordancia del enunciado. Clasificación A1-12; sin tema A2 específico."
+          "observaciones": "El importe debe exceder de seis millones de euros. El desembolso inicial al firmar la escritura debe alcanzar al menos el 25 % del precio. El resto puede distribuirse en los cuatro ejercicios siguientes dentro de los límites del artículo 47."
         }
       }
     }

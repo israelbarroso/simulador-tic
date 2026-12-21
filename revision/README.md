@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.876 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.873 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27393,3 +27393,5 @@ Se cotejaron 9973, 10003, 10203, 10204, 10417, 10547, 10666, 10667, 10688 y 1078
 Se cotejaron 10815, 10861, 10979, 11028, 11108, 11142, 11143, 11215, 11219 y 11579 con el bloque 5 de ITIC Academy. Se registró el encaje en tipología contractual, recursos, garantías, racionalización y subasta electrónica. [BOE, Ley 9/2017 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902).
 
 Se cotejaron 8622, 11659, 11694, 11702 y 11976 con el bloque 5 de ITIC Academy. Se registró el encaje en autorizaciones, recurso especial, principios de contratación y regulación armonizada. [BOE, Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) y [Real Decreto-ley 36/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-17340).
+
+Se cotejaron 5020, 8539 y 8634 con el bloque 5 de ITIC Academy. Se precisó en 5020 que el precio debe superar los seis millones de euros para que pueda aplazarse el pago. [BOE, Ley 47/2003 consolidada](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a48).
