@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.473 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.467 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27525,3 +27525,5 @@ Se cotejaron 757, 760, 11345 y 11364 con el bloque 6 de ITIC Academy. Se reclasi
 Se cotejaron 3605 y 11302 con el bloque 6 de ITIC Academy y 10274 con el bloque 49, Servicios Comunes. Se reclasificó la pregunta sobre dependencia en A1-16 y A2-I-5. [BOE, Ley 10/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-11472), [Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a26) y [PAe, informe REINA](https://administracionelectronica.gob.es/pae_Home/pae_OBSAE/pae_Informes/pae_InformeREINA.html).
 
 Se cotejaron 11257, 11258 y 11278 con el bloque 7 de ITIC Academy. [EIPA, Centro Europeo de Recursos CAF](https://www.eipa.eu/caf-resource-centre/), [Hood, A Public Management for All Seasons?](https://doi.org/10.1111/j.1467-9299.1991.tb00779.x) y [BOE, Ley 3/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-3444#a11).
+
+Se cotejaron 4552, 4647, 10959, 11099, 11933 y 12014 con el bloque 7 de ITIC Academy. [Maslow, teoría de la motivación](https://psychclassics.yorku.ca/Maslow/motivation.htm?frame=0), [Center for Leadership Studies, liderazgo situacional](https://situational.com/situational-leadership/) y [Lewin, Lippitt y White, experimento de 1939](https://doi.org/bg5p57).
