@@ -7656,9 +7656,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en XML. Validación mediante DTD."
       },
       "etiquetas": [
         "XML",
@@ -16496,9 +16496,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en XML. Enlaces XML con XLink."
       },
       "etiquetas": [
         "XML",
@@ -344667,9 +344667,9 @@
           "A2-II-9",
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en XML. Transformación XSLT y selección XPath."
       },
       "etiquetas": [
         "XML",
@@ -398430,9 +398430,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en XML. Reglas y plantillas XSLT."
       },
       "etiquetas": [
         "XSLT",
@@ -445652,9 +445652,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en XML. Valores de atributos delimitados por comillas."
       },
       "etiquetas": [
         "XML",
@@ -469938,9 +469938,9 @@
         "A2": [
           "A2-II-9"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en XML. Procesamiento SAX sin árbol DOM completo."
       },
       "etiquetas": [
         "Oracle, XML Programming Best Practices"
@@ -479292,9 +479292,9 @@
         "A2": [
           "A2-III-12"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 30,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 30, Tecnologías de Sistemas de la Información. Encaje general en XML. Procesamiento SAX mediante eventos."
       },
       "etiquetas": [
         "Oracle, Simple API for XML"

@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.442 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 4.435 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27289,3 +27289,5 @@ Se cotejaron 3918, 4366, 9354, 9488, 9555, 9854, 10152, 10212, 10671, 11352, 114
 Se cotejaron 103, 5085, 6736, 8381, 9492, 9499, 9511, 9513, 9515, 9519 y 10839 con desarrollo web del bloque 30 de ITIC Academy. Se comprobaron la normalización de ECMAScript, las promesas, los entornos de ejecución, la transformación de código, JSON y Fetch. [TC39](https://ecma-international.org/technical-committees/tc39/), [ECMA-262](https://tc39.es/ecma262/), [Node.js](https://nodejs.org/en/about), [RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html) y [Fetch](https://fetch.spec.whatwg.org/).
 
 Se cotejaron 5058, 5101, 5104, 6577, 6742, 7685, 8812, 9433, 9504 y 9512 con desarrollo web del bloque 30 de ITIC Academy. Se comprobaron la sintaxis HTML, las referencias históricas a HTML 4 y XHTML, y el uso de CSS y consultas de medios. [HTML Living Standard](https://html.spec.whatwg.org/), [HTML 4.01](https://www.w3.org/TR/REC-html40/), [XHTML 1.0](https://www.w3.org/TR/xhtml1/) y [Media Queries](https://www.w3.org/TR/mediaqueries-4/).
+
+Se cotejaron 190, 409, 6578, 7523, 8348, 8969 y 9212 con XML en el bloque 30 de ITIC Academy. Se comprobaron validación, enlaces, transformación, sintaxis de atributos y análisis por eventos. [XML](https://www.w3.org/TR/xml/), [XLink](https://www.w3.org/TR/xlink11/), [XSLT](https://www.w3.org/TR/xslt-30/) y [SAX](https://docs.oracle.com/en/java/javase/25/docs/api/java.xml/org/xml/sax/package-summary.html).
