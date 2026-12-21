@@ -26286,9 +26286,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Personal de las entidades locales (art. 89 LBRL)."
       },
       "etiquetas": [
         "empleo-público",
@@ -26326,9 +26326,9 @@
         "A2": [
           "A2-I-1"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Transferencia o delegación de facultades estatales (art. 150.2 CE)."
       },
       "etiquetas": [
         "Comunidades-Autónomas",
@@ -26364,9 +26364,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Control del Pleno en municipios de gran población (art. 123.1.a LBRL)."
       },
       "etiquetas": [
         "régimen-local",
@@ -26442,9 +26442,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Clases de entidades locales (art. 3 LBRL)."
       },
       "etiquetas": [
         "régimen-local",
@@ -397586,9 +397586,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Deporte y ocio en el reparto competencial (arts. 148.1.19.ª y 149.1 CE)."
       },
       "etiquetas": [
         "Constitución Española",
@@ -476859,9 +476859,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Recursos de las haciendas locales (art. 142 CE)."
       },
       "etiquetas": [
         "Constitución Española, artículo 142"
@@ -488564,9 +488564,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Gobierno y administración de las provincias (art. 141.2 CE)."
       },
       "etiquetas": [
         "provincias"
@@ -497514,9 +497514,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Aprobación de los estatutos de autonomía (art. 81.1 CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -512510,9 +512510,9 @@
           "A1-3"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Comarcas y entidades locales territoriales (art. 3 LBRL)."
       },
       "etiquetas": [],
       "revision": {
@@ -518331,9 +518331,9 @@
           "A1-12"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1, Constitución y AGE. Operaciones de crédito de las comunidades autónomas (art. 157.1.e CE)."
       },
       "etiquetas": [],
       "revision": {

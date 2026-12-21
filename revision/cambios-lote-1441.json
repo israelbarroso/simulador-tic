@@ -178,9 +178,9 @@
             "A1-3"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1, Constitución y AGE. Deporte y ocio en el reparto competencial (arts. 148.1.19.ª y 149.1 CE)."
         },
         "etiquetas": [
           "Constitución Española",
