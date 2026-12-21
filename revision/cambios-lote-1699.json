@@ -36,9 +36,9 @@
             "A1-14"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Origen de la Ley de Desindexación en el Programa Nacional de Reformas de 2013 y 2014."
         },
         "etiquetas": [
           "desindexación"

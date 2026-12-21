@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.561 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.556 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27487,3 +27487,5 @@ Se cotejaron 9722, 9832, 10691, 10922, 11209 y 11260 con el bloque 5 de ITIC Aca
 Se cotejaron 135, 137, 7505, 8792, 9862, 9918, 10695 y 10700 con los bloques 1, 2 y 3 de ITIC Academy. Se asignó A1-5 a los reactivos sobre iniciativa y reglamentos de la UE. [BOE, Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a37), [Constitución](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86), [Código Civil](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1) y [EUR-Lex, Tratados de la UE](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ%3AC%3A2016%3A202%3AFULL).
 
 Se cotejaron 776, 9363, 9454, 9459, 9478 y 11157 con el bloque 5 de ITIC Academy. En 776 se delimitó la pregunta a la regla general de autorización previa. [BOE, Ley General de Subvenciones](https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977).
+
+Se cotejaron 4554, 8796, 8948, 9031 y 9034 con el bloque 6 de ITIC Academy. Se asignó A2-I-4 a los cuatro reactivos sobre la Agenda 2030. [Naciones Unidas, Agenda 2030](https://sdgs.un.org/2030agenda), [BOE, Ley 2/2015 de desindexación](https://www.boe.es/buscar/act.php?id=BOE-A-2015-3443) y [convocatoria A2 GSI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262).

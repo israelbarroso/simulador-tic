@@ -229487,9 +229487,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Clasificación oficial cotejada con BOE-A-2025-25938: A1-14; A2-I-4. No se asigna bloque de Academy sin correspondencia específica documentada."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Áreas de importancia crítica de la Agenda 2030."
       },
       "etiquetas": [
         "temario oficial",
@@ -463226,9 +463226,9 @@
           "A1-14"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Origen de la Ley de Desindexación en el Programa Nacional de Reformas de 2013 y 2014."
       },
       "etiquetas": [
         "desindexación"
@@ -469128,9 +469128,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Empleo pleno y trabajo decente (ODS 8)."
       },
       "etiquetas": [
         "Naciones Unidas, Objetivo de Desarrollo Sostenible 8"
@@ -472303,9 +472303,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Acceso a las TIC e Internet asequible (meta 9.c del ODS 9)."
       },
       "etiquetas": [
         "Asamblea General de la ONU, A/RES/70/1, meta 9.c"
@@ -472415,9 +472415,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Número de objetivos y metas de la Agenda 2030."
       },
       "etiquetas": [
         "Asamblea General de la ONU, A/RES/70/1, preámbulo"
