@@ -818,9 +818,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 3,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 3. Inderogabilidad singular de los reglamentos (art. 37.1 de la Ley 39/2015)."
         },
         "etiquetas": [
           "reglamentos"
@@ -929,9 +929,9 @@
           "A2": [
             "A2-I-3"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 1,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 1. Decreto-ley por extraordinaria y urgente necesidad (art. 86.1 CE)."
         },
         "etiquetas": [
           "decreto-ley"

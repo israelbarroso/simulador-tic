@@ -5472,9 +5472,9 @@
         "A2": [
           "A2-I-8"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Inderogabilidad singular de los reglamentos (art. 37.1 de la Ley 39/2015)."
       },
       "etiquetas": [
         "reglamentos"
@@ -5549,9 +5549,9 @@
         "A2": [
           "A2-I-3"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Decreto-ley por extraordinaria y urgente necesidad (art. 86.1 CE)."
       },
       "etiquetas": [
         "decreto-ley"
@@ -397425,9 +397425,9 @@
           "A1-7"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Función supletoria e informadora de los principios generales (art. 1.4 CC)."
       },
       "etiquetas": [
         "fuentes del derecho",
@@ -463073,9 +463073,9 @@
           "A1-7"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Fuentes del ordenamiento jurídico español (art. 1.1 CC)."
       },
       "etiquetas": [
         "fuentes del derecho"
@@ -503712,12 +503712,12 @@
       "comentarios": "El artículo 17.2 del TUE atribuye a la Comisión la iniciativa legislativa general y admite excepciones previstas en los Tratados.",
       "clasificacion": {
         "A1": [
-          "A1-7"
+          "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2. Iniciativa legislativa de la Comisión (art. 17.2 TUE)."
       },
       "etiquetas": [],
       "revision": {
@@ -505776,12 +505776,12 @@
       "comentarios": "El reglamento tiene alcance general y es directamente aplicable en los Estados miembros, sin necesidad de transposición.",
       "clasificacion": {
         "A1": [
-          "A1-7"
+          "A1-5"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 2,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 2. Obligatoriedad y aplicabilidad directa de los reglamentos europeos (art. 288 TFUE)."
       },
       "etiquetas": [],
       "revision": {
@@ -533966,9 +533966,9 @@
           "A1-7"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 1,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 1. Plazo de debate y votación del decreto-ley (art. 86.2 CE)."
       },
       "etiquetas": [],
       "revision": {
@@ -534141,9 +534141,9 @@
           "A1-7"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3. Fuentes del ordenamiento jurídico español (art. 1.1 CC)."
       },
       "etiquetas": [],
       "revision": {

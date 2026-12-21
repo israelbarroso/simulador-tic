@@ -141,12 +141,12 @@
         "comentarios": "El reglamento tiene alcance general y es directamente aplicable en los Estados miembros, sin necesidad de transposición.",
         "clasificacion": {
           "A1": [
-            "A1-7"
+            "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2. Obligatoriedad y aplicabilidad directa de los reglamentos europeos (art. 288 TFUE)."
         },
         "etiquetas": [],
         "revision": {

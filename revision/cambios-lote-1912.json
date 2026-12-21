@@ -87,12 +87,12 @@
         "comentarios": "El artículo 17.2 del TUE atribuye a la Comisión la iniciativa legislativa general y admite excepciones previstas en los Tratados.",
         "clasificacion": {
           "A1": [
-            "A1-7"
+            "A1-5"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 2,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 2. Iniciativa legislativa de la Comisión (art. 17.2 TUE)."
         },
         "etiquetas": [],
         "revision": {
