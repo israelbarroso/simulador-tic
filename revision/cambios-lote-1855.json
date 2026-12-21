@@ -146,9 +146,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Prórrogas contractuales."
         },
         "etiquetas": [
           "LCSP"
@@ -256,9 +256,9 @@
             "A1-11"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 5,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 5, Contratación, Presupuestos y Compra TIC. Estructura de la Ley de Contratos del Sector Público."
         },
         "etiquetas": [
           "LCSP"
