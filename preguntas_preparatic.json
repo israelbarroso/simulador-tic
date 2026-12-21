@@ -221040,9 +221040,9 @@
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Atención a la discriminación interseccional y múltiple (art. 2 de la LO 10/2022)."
       },
       "etiquetas": [
         "Ley Orgánica 10/2022",
@@ -538399,9 +538399,9 @@
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Titularidad de centros y servicios incorporados a la red del SAAD (art. 6.3 de la Ley 39/2006)."
       },
       "etiquetas": [],
       "revision": {
@@ -553119,9 +553119,9 @@
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Acceso a las telecomunicaciones en lenguas de signos españolas (art. 14.3 de la Ley 27/2007)."
       },
       "etiquetas": [],
       "revision": {
@@ -581826,7 +581826,7 @@
       "id": 12015,
       "bloque": 0,
       "tema": 0,
-      "texto": "¿Qué porcentaje mínimo de la plantilla de un centro especial de empleo debe estar integrado por personas trabajadoras con discapacidad según el artículo 43.2 del Real Decreto Legislativo 1/2013?",
+      "texto": "Según el artículo 43.2 del Real Decreto Legislativo 1/2013, ¿qué porcentaje mínimo de la plantilla de una empresa para la inclusión laboral de las personas con discapacidad debe estar integrado por personas trabajadoras con discapacidad?",
       "opciones": [
         "80 %.",
         "60 %.",
@@ -581834,7 +581834,7 @@
         "70 %."
       ],
       "respuesta_correcta": 3,
-      "comentarios": "El mínimo es el 70 %. En el cálculo se excluye al personal sin discapacidad dedicado a los servicios de ajuste personal y social.",
+      "comentarios": "El mínimo es del 70 %. Para el cálculo se excluye el personal sin discapacidad dedicado a los servicios de ajuste personal y social.",
       "clasificacion": {
         "A1": [
           "A1-16"
@@ -581842,9 +581842,9 @@
         "A2": [
           "A2-I-5"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 6,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 6, Economía, sociedad, empleo y transformación digital. Reserva de plantilla en empresas para la inclusión laboral (art. 43.2 del RDL 1/2013)."
       },
       "etiquetas": [],
       "revision": {

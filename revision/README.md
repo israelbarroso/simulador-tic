@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.514 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.510 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27505,3 +27505,5 @@ Se cotejaron 8661, 9182, 9678, 9679, 9691, 9752 y 9807 con el bloque 6 de ITIC A
 Se cotejaron 9683, 9806, 10587, 10588, 10910 y 11144 con el bloque 6 de ITIC Academy y el tema oficial A2-I-5. [BOE, Ley Orgánica 1/2004](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760), [Ley Orgánica 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115) y [Real Decreto-ley 6/2019](https://www.boe.es/buscar/act.php?id=BOE-A-2019-3244).
 
 Se cotejaron 4334, 7502, 8911, 10817 y 11883 con el bloque 6 de ITIC Academy. Se corrigió en 4334 la referencia al artículo 9 de la Ley Orgánica 1/2004. [BOE, LO 1/2004](https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760), [RDL 1/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632), [TREBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) y [LO 3/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115).
+
+Se cotejaron 4376, 10818, 11224 y 12015 con el bloque 6 de ITIC Academy. Se actualizó en 12015 la denominación de las empresas para la inclusión laboral. [BOE, LO 10/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630), [Ley 39/2006](https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990), [Ley 27/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-18476) y [RDL 1/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a43).
