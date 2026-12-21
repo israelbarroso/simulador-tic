@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.717 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.708 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27433,3 +27433,5 @@ Se cotejaron 4326, 4327, 4328, 4385 y 8676 con el bloque 2 de ITIC Academy. La p
 Se cotejaron 9170, 9175, 9178, 9586, 9684 y 9699 con el bloque 2 de ITIC Academy. [EUR-Lex, Tratados de la UE](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ%3AC%3A2016%3A202%3AFULL) y [Decisión 88/591 sobre el Tribunal de Primera Instancia](https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX%3A31988D0591).
 
 Se cotejaron 9705, 9710, 9711, 9718, 10292, 10379 y 10905 con el bloque 2 de ITIC Academy. [EUR-Lex, Tratados de la UE](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ%3AC%3A2016%3A202%3AFULL), [Decisión 2023/2061](https://eur-lex.europa.eu/eli/dec/2023/2061/oj/spa) y [Parlamento Europeo, grupos políticos](https://www.europarl.europa.eu/about-parliament/es/organisation-and-rules/organisation/political-groups).
+
+Se cotejaron 10820, 10971, 11122, 11156, 11343, 11361, 11480, 11612 y 11771 con el bloque 2 de ITIC Academy. [EUR-Lex, Tratados de la UE](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=OJ%3AC%3A2016%3A202%3AFULL), [Tratado de Maastricht](https://eur-lex.europa.eu/ES/legal-content/summary/treaty-of-maastricht-on-european-union.html) y [Reglamento 2020/2093](https://eur-lex.europa.eu/eli/reg/2020/2093/oj?locale=es).
