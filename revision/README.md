@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.435 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.427 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27541,3 +27541,5 @@ Se cotejaron 972 y 11859 con el bloque 7 de ITIC Academy, y 10193 y 10822 con el
 Se cotejaron 10188 y 10190 con el bloque 20 de ITIC Academy y 11858 con el bloque 3. [BOE, NTI de Documento Electrónico](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-13169), [NTI de Expediente Electrónico](https://www.boe.es/buscar/act.php?id=BOE-A-2011-13170) y [Ley 34/2002](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a40).
 
 Se cotejaron 785, 5019, 7630, 9576, 9620, 9717 y 10170 con el bloque 7 de ITIC Academy. [BOE, texto refundido del Estatuto Básico del Empleado Público](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719).
+
+Se cotejaron 9147, 9652, 10288, 10326, 10844, 10847, 11581 y 11954 con el bloque 7 de ITIC Academy. [BOE, texto refundido del Estatuto Básico del Empleado Público](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719).

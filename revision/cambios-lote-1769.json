@@ -92,9 +92,9 @@
           "A2": [
             "A2-I-8"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 7,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 7, Dirección pública, empleo, transparencia y unidad de mercado. Permiso por lactancia hasta que el menor cumpla doce meses (art. 48.f TREBEP)."
         },
         "etiquetas": [
           "TREBEP, artículo 48.f"
