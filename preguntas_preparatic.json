@@ -476905,9 +476905,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Publicidad del inventario de tratamientos de las administraciones autonómicas (arts. 31.2 y 77.1 LOPDGDD)."
       },
       "etiquetas": [
         "Ley Orgánica 3/2018, artículos 31.2 y 77.1.b"
