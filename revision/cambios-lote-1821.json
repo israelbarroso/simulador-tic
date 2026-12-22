@@ -141,12 +141,12 @@
         "comentarios": "B. El Plan Anual para el Fomento del Empleo Digno concreta los objetivos anuales de las políticas de empleo.",
         "clasificacion": {
           "A1": [
-            "A1-26"
+            "A1-17"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 6,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 6. Plan Anual para el Fomento del Empleo Digno (Ley 3/2023)."
         },
         "etiquetas": [
           "derecho público"
@@ -252,9 +252,9 @@
             "A1-26"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 7,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 7. Emprendedor de responsabilidad limitada (título I, capítulo II de la Ley 14/2013)."
         },
         "etiquetas": [
           "derecho público"

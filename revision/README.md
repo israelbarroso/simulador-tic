@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.412 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.408 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27549,3 +27549,5 @@ Se cotejaron 4335, 5018, 8949, 10544 y 11934 con el bloque 7 de ITIC Academy. Se
 Se cotejaron 8359, 9948, 10000, 10023 y 11935 con el bloque 7 de ITIC Academy y con los temas oficiales A1-24 y A2-I-8. [BOE, TREBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719), [convocatoria A1](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25938) y [convocatoria A2 GSI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262).
 
 Se cotejaron 151, 9168, 9409, 10262 y 10924 con los bloques 7 y 20 de ITIC Academy. [BOE, Ley 19/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a11), [Ley 37/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814#a8), [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a133) y [EUR-Lex, Libro Blanco de la Gobernanza Europea](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52001DC0428).
+
+Se cotejaron 9410, 9480 y 10075 con el bloque 7 de ITIC Academy. La pregunta 9408 se cotejó con el bloque 6 y se reasignó a A1-17. [BOE, Ley 3/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-5365), [Ley 14/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074) y [Ley 20/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12888).
