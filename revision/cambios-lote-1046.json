@@ -349,9 +349,9 @@
             "A2-II-11",
             "A2-IV-12"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 8,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 8, Protección de datos. Régimen histórico del acceso remoto a datos personales (art. 85 RD 1720/2007)."
         },
         "etiquetas": [
           "acceso remoto",
