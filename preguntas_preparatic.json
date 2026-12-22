@@ -477939,9 +477939,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Naturaleza de la AEPD (art. 44.1 LOPDGDD)."
       },
       "etiquetas": [
         "Estatuto de la AEPD, artículo 1"
@@ -478052,9 +478052,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Consentimiento de menores de catorce años (art. 7.2 LOPDGDD)."
       },
       "etiquetas": [
         "Ley Orgánica 3/2018, artículo 7"
@@ -511570,9 +511570,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Ámbito material (art. 2.1 LOPDGDD)."
       },
       "etiquetas": [],
       "revision": {
@@ -548637,9 +548637,9 @@
           "A1-27"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Exclusión publicitaria (art. 23.1 LOPDGDD)."
       },
       "etiquetas": [],
       "revision": {
@@ -550260,9 +550260,9 @@
           "A1-27"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Personalidad jurídica e independencia de la AEPD (art. 44.1 LOPDGDD)."
       },
       "etiquetas": [],
       "revision": {
