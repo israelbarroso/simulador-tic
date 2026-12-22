@@ -221094,9 +221094,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Acceso a la historia clínica y plazo de respuesta (arts. 12 y 15 RGPD y art. 18 Ley 41/2002)."
       },
       "etiquetas": [
         "RGPD",
@@ -221427,9 +221427,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Videovigilancia en el ejercicio de competencias públicas (art. 6 RGPD y art. 22 LOPDGDD)."
       },
       "etiquetas": [
         "videovigilancia",
@@ -502578,9 +502578,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Marco general del RGPD y de la LOPDGDD."
       },
       "etiquetas": [],
       "revision": {
