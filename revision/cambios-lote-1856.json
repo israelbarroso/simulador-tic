@@ -261,9 +261,9 @@
           "A2": [
             "A2-I-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 8,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 8, Protección de datos. Mandato de la Presidencia y del Adjunto (art. 48.5)."
         },
         "etiquetas": [
           "AEPD"

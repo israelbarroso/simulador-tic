@@ -469212,9 +469212,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Fin de la vía administrativa (art. 48.6)."
       },
       "etiquetas": [
         "Ley Orgánica 3/2018, artículo 48.6"
@@ -469251,9 +469251,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Actuaciones previas de investigación (art. 67.2)."
       },
       "etiquetas": [
         "LO 3/2018, artículo 67.2"
@@ -493035,9 +493035,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Consejo Consultivo (art. 49.5)."
       },
       "etiquetas": [
         "AEPD"
@@ -493418,9 +493418,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Mandato de la Presidencia y del Adjunto (art. 48.5)."
       },
       "etiquetas": [
         "AEPD"

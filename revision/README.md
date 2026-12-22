@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.397 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.393 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27555,3 +27555,5 @@ Se cotejaron 9410, 9480 y 10075 con el bloque 7 de ITIC Academy. La pregunta 940
 Se cotejaron 152, 153, 663, 786, 4336 y 5016 con el bloque 8 de ITIC Academy. Se asignó A2-I-7 a los cinco reactivos sobre el marco vigente. [EUR-Lex, RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa), [BOE, LO 3/2018](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673) y [RD 1720/2007](https://www.boe.es/buscar/doc.php?id=BOE-A-2008-979).
 
 Se cotejaron 8543, 8583, 9905, 9912 y 9949 con el bloque 8 de ITIC Academy y los temas A1-27 y A2-I-7. [BOE, Ley Orgánica 3/2018](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673) y [EUR-Lex, RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa).
+
+Se cotejaron 8950, 8951, 9575 y 9585 con el bloque 8 de ITIC Academy. [Ley Orgánica 3/2018, artículos 48, 49 y 67](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-10).
