@@ -87,14 +87,14 @@
         "comentarios": "El título II regula los principios de protección de datos. El título III regula los derechos de las personas.",
         "clasificacion": {
           "A1": [
-            "A1-16"
+            "A1-27"
           ],
           "A2": [
-            "A2-I-8"
+            "A2-I-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 8,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 8, Protección de datos. Principios de protección de datos (título II LOPDGDD)."
         },
         "etiquetas": [],
         "revision": {

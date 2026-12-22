@@ -191,14 +191,14 @@
         "comentarios": "El deber subsiste tras finalizar la relación con el responsable o encargado del tratamiento y complementa las obligaciones de secreto profesional.",
         "clasificacion": {
           "A1": [
-            "A1-16"
+            "A1-27"
           ],
           "A2": [
-            "A2-I-8"
+            "A2-I-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 8,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 8, Protección de datos. Persistencia del deber de confidencialidad (art. 5.3 LOPDGDD)."
         },
         "etiquetas": [],
         "revision": {

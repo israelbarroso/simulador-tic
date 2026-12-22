@@ -453317,9 +453317,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Duración del mandato de la Presidencia de la AEPD (art. 48.5 LOPDGDD)."
       },
       "etiquetas": [
         "AEPD"
@@ -454848,9 +454848,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Denominación ministerial literal del artículo 44.1 LOPDGDD."
       },
       "etiquetas": [
         "AEPD"
@@ -505303,14 +505303,14 @@
       "comentarios": "La salud, las convicciones religiosas y el origen racial se enumeran en el artículo 9.1. Un número de expediente que no revela esa información puede ser un dato personal ordinario.",
       "clasificacion": {
         "A1": [
-          "A1-16"
+          "A1-27"
         ],
         "A2": [
-          "A2-I-8"
+          "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Categorías especiales de datos personales (art. 9.1 RGPD)."
       },
       "etiquetas": [],
       "revision": {
@@ -505562,14 +505562,14 @@
       "comentarios": "El título II regula los principios de protección de datos. El título III regula los derechos de las personas.",
       "clasificacion": {
         "A1": [
-          "A1-16"
+          "A1-27"
         ],
         "A2": [
-          "A2-I-8"
+          "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Principios de protección de datos (título II LOPDGDD)."
       },
       "etiquetas": [],
       "revision": {
@@ -506893,14 +506893,14 @@
       "comentarios": "El deber subsiste tras finalizar la relación con el responsable o encargado del tratamiento y complementa las obligaciones de secreto profesional.",
       "clasificacion": {
         "A1": [
-          "A1-16"
+          "A1-27"
         ],
         "A2": [
-          "A2-I-8"
+          "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Persistencia del deber de confidencialidad (art. 5.3 LOPDGDD)."
       },
       "etiquetas": [],
       "revision": {
