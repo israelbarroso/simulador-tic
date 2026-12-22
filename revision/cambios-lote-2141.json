@@ -248,9 +248,9 @@
             "A1-27"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 8,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 8, Protección de datos. Cláusulas tipo para transferencias internacionales (art. 46.2.c RGPD)."
         },
         "etiquetas": [],
         "revision": {

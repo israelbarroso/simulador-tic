@@ -1,4 +1,4 @@
-Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.389 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
+Estado a 13 de diciembre de 2026. **12.123 preguntas revisadas individualmente y verificadas** (1.881 vigentes, 9.277 corregidas y 965 históricas). Cero pendientes de contenido y cero errores de inventario. Hay 3.384 preguntas sin bloque de academia consignado. El cotejo curricular sigue abierto. Los registros de lotes conservan los originales y documentan las correcciones. Publicación desde main mediante GitHub Actions.
 
 ## Lote 1580 — 20 de noviembre de 2026
 
@@ -27559,3 +27559,5 @@ Se cotejaron 8543, 8583, 9905, 9912 y 9949 con el bloque 8 de ITIC Academy y los
 Se cotejaron 8950, 8951, 9575 y 9585 con el bloque 8 de ITIC Academy. [Ley Orgánica 3/2018, artículos 48, 49 y 67](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a4-10).
 
 Se cotejaron 9584, 9653, 9719 y 9753 con el bloque 8 de ITIC Academy. [Reglamento (UE) 2016/679, artículos 4, 6, 30 y 35](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng).
+
+Se cotejaron 10269, 10327, 10560, 11010 y 11277 con el bloque 8 de ITIC Academy. [Reglamento (UE) 2016/679, artículos 22, 25, 30, 38 y 46](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng).

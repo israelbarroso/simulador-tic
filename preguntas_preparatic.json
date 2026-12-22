@@ -518634,9 +518634,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Fines en el registro de actividades (art. 30.1.b RGPD)."
       },
       "etiquetas": [],
       "revision": {
@@ -520748,9 +520748,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Independencia del delegado de protección de datos (art. 38.3 RGPD)."
       },
       "etiquetas": [],
       "revision": {
@@ -529131,9 +529131,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Estado de la técnica en la protección de datos desde el diseño (art. 25.1 RGPD)."
       },
       "etiquetas": [],
       "revision": {
@@ -545378,9 +545378,9 @@
           "A1-27"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Cláusulas tipo para transferencias internacionales (art. 46.2.c RGPD)."
       },
       "etiquetas": [],
       "revision": {
@@ -555042,9 +555042,9 @@
           "A1-27"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Decisiones individuales automatizadas (art. 22 RGPD)."
       },
       "etiquetas": [],
       "revision": {
