@@ -458042,9 +458042,9 @@
         "A2": [
           "A2-I-7"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 8,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 8, Protección de datos. Infracción grave por incumplir reiterada o sistemáticamente el deber de conservación (art. 10.1.b.i)."
       },
       "etiquetas": [
         "conservación de datos"
@@ -505966,9 +505966,9 @@
           "A1-51"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 3,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 3, Actuación administrativa y Administración digital. Operadores sujetos al deber de conservación (art. 2)."
       },
       "etiquetas": [],
       "revision": {
