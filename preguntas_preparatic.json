@@ -6092,9 +6092,9 @@
         "A2": [
           "A2-I-4"
         ],
-        "bloque_academia": null,
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7. Principios técnicos del Portal de Transparencia (art. 11 de la Ley 19/2013)."
       },
       "etiquetas": [
         "transparencia"
@@ -477630,10 +477630,12 @@
         "A1": [
           "A1-25"
         ],
-        "A2": [],
-        "bloque_academia": null,
+        "A2": [
+          "A2-I-9"
+        ],
+        "bloque_academia": 20,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 20. Cita de la fuente en la reutilización de información pública (art. 8 de la Ley 37/2007)."
       },
       "etiquetas": [
         "Ley 37/2007, artículo 8"
@@ -486741,9 +486743,9 @@
           "A1-25"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7. Cinco principios de la gobernanza europea (COM(2001) 428)."
       },
       "etiquetas": [
         "derecho público"
@@ -518373,9 +518375,9 @@
           "A1-25"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7. Cinco principios de la gobernanza europea (COM(2001) 428)."
       },
       "etiquetas": [],
       "revision": {
@@ -542253,9 +542255,9 @@
           "A1-25"
         ],
         "A2": [],
-        "bloque_academia": null,
+        "bloque_academia": 7,
         "estado": "revisada",
-        "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+        "nota": "ITIC Academy, bloque 7. Participación mediante la consulta pública previa (art. 133.1 de la Ley 39/2015)."
       },
       "etiquetas": [],
       "revision": {

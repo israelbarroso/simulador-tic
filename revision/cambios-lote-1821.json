@@ -198,9 +198,9 @@
             "A1-25"
           ],
           "A2": [],
-          "bloque_academia": null,
+          "bloque_academia": 7,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 7. Cinco principios de la gobernanza europea (COM(2001) 428)."
         },
         "etiquetas": [
           "derecho público"
