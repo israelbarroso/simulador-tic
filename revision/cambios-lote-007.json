@@ -94,9 +94,9 @@
           "A2": [
             "A2-I-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 8,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 8, Protección de datos. Datos genéticos y biométricos como categorías especiales (art. 9.1 RGPD)."
         },
         "etiquetas": [
           "RGPD",
@@ -151,9 +151,9 @@
           "A2": [
             "A2-I-7"
           ],
-          "bloque_academia": null,
+          "bloque_academia": 8,
           "estado": "revisada",
-          "nota": "Bloque de academia pendiente de cotejo. Una lista vacía no implica exclusión del programa."
+          "nota": "ITIC Academy, bloque 8, Protección de datos. Designación obligatoria del delegado en organismos públicos (art. 37.1.a RGPD)."
         },
         "etiquetas": [
           "RGPD",
